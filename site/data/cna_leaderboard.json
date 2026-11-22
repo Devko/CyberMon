@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-21T10:11:29Z",
+ "generated_at": "2026-11-22T10:16:39Z",
  "window_years": 3,
  "min_cves": 100,
  "cnas": [
@@ -312,11 +312,11 @@
   {
    "cna": "VulnCheck",
    "org": "VulnCheck",
-   "n": 12258,
+   "n": 12435,
    "avg_cvss": 7.2,
    "median_cvss": 7.1,
-   "pct_geq_9": 12.6,
-   "pct_geq_7": 58.7
+   "pct_geq_9": 12.4,
+   "pct_geq_7": 58.5
   },
   {
    "cna": "Zohocorp",
@@ -472,6 +472,15 @@
    "pct_geq_7": 39.7
   },
   {
+   "cna": "openjs",
+   "org": "openjs",
+   "n": 207,
+   "avg_cvss": 6.7,
+   "median_cvss": 7.4,
+   "pct_geq_9": 9.7,
+   "pct_geq_7": 54.1
+  },
+  {
    "cna": "Nozomi",
    "org": "Nozomi",
    "n": 272,
@@ -562,15 +571,6 @@
    "pct_geq_7": 41.4
   },
   {
-   "cna": "openjs",
-   "org": "openjs",
-   "n": 199,
-   "avg_cvss": 6.6,
-   "median_cvss": 7.4,
-   "pct_geq_9": 7.5,
-   "pct_geq_7": 53.3
-  },
-  {
    "cna": "jpcert",
    "org": "jpcert",
    "n": 665,
@@ -618,11 +618,11 @@
   {
    "cna": "Wordfence",
    "org": "Wordfence",
-   "n": 11092,
+   "n": 11170,
    "avg_cvss": 6.4,
    "median_cvss": 6.4,
    "pct_geq_9": 6.5,
-   "pct_geq_7": 28.3
+   "pct_geq_7": 28.4
   },
   {
    "cna": "adobe",
@@ -663,11 +663,11 @@
   {
    "cna": "EEF",
    "org": "EEF",
-   "n": 410,
+   "n": 412,
    "avg_cvss": 6.4,
    "median_cvss": 6.9,
-   "pct_geq_9": 5.9,
-   "pct_geq_7": 45.6
+   "pct_geq_9": 5.8,
+   "pct_geq_7": 45.9
   },
   {
    "cna": "dell",
@@ -744,11 +744,11 @@
   {
    "cna": "redhat",
    "org": "redhat",
-   "n": 2046,
+   "n": 2047,
    "avg_cvss": 6.4,
    "median_cvss": 6.5,
    "pct_geq_9": 4.1,
-   "pct_geq_7": 40.5
+   "pct_geq_7": 40.4
   },
   {
    "cna": "JetBrains",
@@ -789,7 +789,7 @@
   {
    "cna": "VulDB",
    "org": "VulDB",
-   "n": 15323,
+   "n": 15342,
    "avg_cvss": 6.1,
    "median_cvss": 5.3,
    "pct_geq_9": 3.1,
@@ -886,6 +886,15 @@
    "pct_geq_7": 5.6
   },
   {
+   "cna": "AMD",
+   "org": "AMD",
+   "n": 295,
+   "avg_cvss": 6.1,
+   "median_cvss": 6.4,
+   "pct_geq_9": 0.7,
+   "pct_geq_7": 40.3
+  },
+  {
    "cna": "ConcreteCMS",
    "org": "ConcreteCMS",
    "n": 138,
@@ -938,15 +947,6 @@
    "median_cvss": 7.8,
    "pct_geq_9": 0.4,
    "pct_geq_7": 90.9
-  },
-  {
-   "cna": "AMD",
-   "org": "AMD",
-   "n": 290,
-   "avg_cvss": 6.1,
-   "median_cvss": 6.4,
-   "pct_geq_9": 0.3,
-   "pct_geq_7": 40.3
   },
   {
    "cna": "Tanium",

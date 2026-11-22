@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-21T10:11:29Z",
+ "generated_at": "2026-11-22T10:16:39Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -159,12 +159,12 @@
   },
   {
    "year": 2026,
-   "published": 101946,
-   "named": 98576,
-   "ai": 3290,
+   "published": 102291,
+   "named": 98921,
+   "ai": 3291,
    "by_category": {
     "frameworks": 243,
-    "serving": 390,
+    "serving": 391,
     "platforms": 188,
     "apps": 2469
    },
@@ -198,7 +198,7 @@
   ]
  },
  "cwe": {
-  "n": 4515,
+  "n": 4516,
   "no_cwe": 9,
   "no_cwe_pct": 0.2,
   "baseline_no_cwe_pct": 9.7,
@@ -285,8 +285,8 @@
   }
  },
  "exploited": {
-  "n": 4515,
-  "baseline_n": 214352,
+  "n": 4516,
+  "baseline_n": 214696,
   "kev": 12,
   "kev_pct": 0.3,
   "kev_baseline_pct": 0.3,
@@ -534,7 +534,7 @@
  ],
  "product_count": 151,
  "cnas": {
-  "n": 4515,
+  "n": 4516,
   "cna_count": 42,
   "top": [
    {
@@ -554,7 +554,7 @@
    },
    {
     "cna": "VulDB",
-    "n": 445,
+    "n": 446,
     "pct": 9.9
    },
    {
@@ -570,7 +570,7 @@
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3290,
+  "current_ai": 3291,
   "current_share_pct": 3.2,
   "lead_label": "OpenClaw",
   "lead_n": 677,

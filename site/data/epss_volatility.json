@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-21T10:11:29Z",
+ "generated_at": "2026-11-22T10:16:39Z",
  "thresholds": {
   "lo": 0.001,
   "mid": 0.01,
@@ -135,16 +135,16 @@
    },
    {
     "week": "2026-W47",
-    "crossed_lo": 173,
-    "crossed_mid": 399,
-    "crossed_hi": 59,
-    "days": 4
+    "crossed_lo": 304,
+    "crossed_mid": 507,
+    "crossed_hi": 88,
+    "days": 5
    }
   ]
  },
  "gap": {
   "min_days": 3,
-  "trend_days": 98,
+  "trend_days": 99,
   "prob_moved_pct": 1.1,
   "pct_moved_pct": 97.4,
   "days": [
@@ -637,6 +637,11 @@
     "date": "2026-11-20",
     "prob_moved": 1.1,
     "pct_moved": 99.5
+   },
+   {
+    "date": "2026-11-21",
+    "prob_moved": 2.4,
+    "pct_moved": 98.2
    }
   ]
  },
@@ -677,6 +682,13 @@
     "old": 0.09098,
     "new": 0.93983,
     "delta": 0.84885
+   },
+   {
+    "cve": "CVE-2026-98432",
+    "observed_date": "2026-11-21",
+    "old": 0.00777,
+    "new": 0.8213,
+    "delta": 0.81353
    },
    {
     "cve": "CVE-2026-63077",
@@ -775,22 +787,15 @@
     "old": 0.30244,
     "new": 0.88139,
     "delta": 0.57895
-   },
-   {
-    "cve": "CVE-2024-57726",
-    "observed_date": "2026-08-17",
-    "old": 0.088,
-    "new": 0.66601,
-    "delta": 0.57801
    }
   ]
  },
  "catalog": {
   "state_model_version": "v2026.06.15",
-  "state_score_date": "2026-11-20",
-  "state_size": 410485,
-  "days_observed": 115,
-  "trend_days": 98,
+  "state_score_date": "2026-11-21",
+  "state_size": 410919,
+  "days_observed": 116,
+  "trend_days": 99,
   "resets_quarantined": 0,
   "gaps_quarantined": 6,
   "anomalies_quarantined": 11,
@@ -887,9 +892,9 @@
    }
   ],
   "crossed_totals": {
-   "lo": 1718,
-   "mid": 4464,
-   "hi": 909
+   "lo": 1849,
+   "mid": 4572,
+   "hi": 938
   },
   "first_observed": "2026-07-18"
  }

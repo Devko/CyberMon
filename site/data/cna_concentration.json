@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-21T10:11:29Z",
+ "generated_at": "2026-11-22T10:16:39Z",
  "years": [
   {
    "year": 1999,
@@ -223,7 +223,7 @@
    "newcomer_count": 80,
    "top5_share": 44.7,
    "top10_share": 66.6,
-   "hhi": 559.1
+   "hhi": 560.2
   }
  ],
  "rejection_leaderboard": {
@@ -250,9 +250,9 @@
    },
    {
     "cna": "AMD",
-    "total": 546,
+    "total": 551,
     "rejected": 99,
-    "rejected_rate_pct": 18.1
+    "rejected_rate_pct": 18.0
    },
    {
     "cna": "Fluid Attacks",
@@ -274,7 +274,7 @@
    },
    {
     "cna": "redhat",
-    "total": 3332,
+    "total": 3333,
     "rejected": 200,
     "rejected_rate_pct": 6.0
    },
@@ -418,9 +418,9 @@
    },
    {
     "cna": "VulnCheck",
-    "total": 12409,
+    "total": 12586,
     "rejected": 119,
-    "rejected_rate_pct": 1.0
+    "rejected_rate_pct": 0.9
    },
    {
     "cna": "snyk",
@@ -502,7 +502,7 @@
    },
    {
     "cna": "Wordfence",
-    "total": 12192,
+    "total": 12270,
     "rejected": 51,
     "rejected_rate_pct": 0.4
    },
@@ -592,7 +592,7 @@
    },
    {
     "cna": "VulDB",
-    "total": 18151,
+    "total": 18170,
     "rejected": 44,
     "rejected_rate_pct": 0.2
    },
@@ -694,7 +694,7 @@
    },
    {
     "cna": "WPScan",
-    "total": 5807,
+    "total": 5841,
     "rejected": 2,
     "rejected_rate_pct": 0.0
    },
@@ -796,7 +796,7 @@
    },
    {
     "cna": "EEF",
-    "total": 410,
+    "total": 412,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -921,6 +921,12 @@
     "rejected_rate_pct": 0.0
    },
    {
+    "cna": "openjs",
+    "total": 207,
+    "rejected": 0,
+    "rejected_rate_pct": 0.0
+   },
+   {
     "cna": "DEVOLUTIONS",
     "total": 206,
     "rejected": 0,
@@ -929,12 +935,6 @@
    {
     "cna": "synology",
     "total": 201,
-    "rejected": 0,
-    "rejected_rate_pct": 0.0
-   },
-   {
-    "cna": "openjs",
-    "total": 199,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -1637,14 +1637,14 @@
     "year": 2026,
     "cna_count": 423,
     "top5_share": 45.4,
-    "top10_share": 66.0,
-    "hhi": 580.7
+    "top10_share": 66.1,
+    "hhi": 582.2
    }
   ]
  },
  "projection": {
   "year": 2026,
   "newcomers": 90,
-  "elapsed": 0.89
+  "elapsed": 0.893
  }
 }

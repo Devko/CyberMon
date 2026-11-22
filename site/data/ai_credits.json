@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-21T10:11:29Z",
+ "generated_at": "2026-11-22T10:16:39Z",
  "kinds": {
   "llm": {
    "headline": {
@@ -390,27 +390,27 @@
  },
  "baseline": {
   "from_month": "2024-10",
-  "credited": 71953,
-  "scored": 71948,
-  "high_or_critical": 30829,
+  "credited": 72247,
+  "scored": 72208,
+  "high_or_critical": 30949,
   "high_or_critical_pct": 42.8,
   "poc": 1075,
   "poc_pct": 1.5,
   "kev": 96,
   "kev_pct": 0.1,
   "severity": {
-   "critical": 6990,
-   "high": 23839,
-   "medium": 38793,
-   "low": 2326,
-   "unscored": 5
+   "critical": 7003,
+   "high": 23946,
+   "medium": 38924,
+   "low": 2335,
+   "unscored": 39
   }
  },
  "profile": {
   "llm": {
    "n": 480,
    "median_cvss": 7.5,
-   "median_epss_pctile": 32.9,
+   "median_epss_pctile": 34.7,
    "epss_scored": 480,
    "recent_days": 90,
    "recent_pct": 66.5,
@@ -427,7 +427,7 @@
   "vendor": {
    "n": 805,
    "median_cvss": 6.5,
-   "median_epss_pctile": 26.4,
+   "median_epss_pctile": 26.9,
    "epss_scored": 805,
    "recent_days": 90,
    "recent_pct": 45.3,
@@ -442,19 +442,19 @@
    }
   },
   "baseline": {
-   "n": 71953,
+   "n": 72247,
    "median_cvss": 6.9,
-   "median_epss_pctile": 28.5,
-   "epss_scored": 71745,
+   "median_epss_pctile": 28.6,
+   "epss_scored": 72048,
    "recent_days": 90,
-   "recent_pct": 28.9,
+   "recent_pct": 29.2,
    "poc_pct": 1.5,
    "kev_pct": 0.1,
    "memory_pct": 9.7,
    "cna_scored_pct": 90.6,
    "top_cwe": {
     "cwe": "CWE-79",
-    "n": 13400,
+    "n": 13465,
     "pct": 18.6
    }
   }
@@ -473,7 +473,7 @@
      "pct": 31.8
     },
     "baseline": {
-     "n": 7012,
+     "n": 7025,
      "pct": 9.7
     }
    },
@@ -489,8 +489,8 @@
      "pct": 20.5
     },
     "baseline": {
-     "n": 25527,
-     "pct": 35.5
+     "n": 25608,
+     "pct": 35.4
     }
    },
    {
@@ -505,8 +505,8 @@
      "pct": 9.4
     },
     "baseline": {
-     "n": 18663,
-     "pct": 25.9
+     "n": 18769,
+     "pct": 26.0
     }
    },
    {
@@ -521,7 +521,7 @@
      "pct": 8.6
     },
     "baseline": {
-     "n": 6447,
+     "n": 6467,
      "pct": 9.0
     }
    },
@@ -553,7 +553,7 @@
      "pct": 13.9
     },
     "baseline": {
-     "n": 4742,
+     "n": 4755,
      "pct": 6.6
     }
    },
@@ -569,7 +569,7 @@
      "pct": 11.8
     },
     "baseline": {
-     "n": 7296,
+     "n": 7323,
      "pct": 10.1
     }
    },
@@ -585,8 +585,8 @@
      "pct": 0.2
     },
     "baseline": {
-     "n": 896,
-     "pct": 1.2
+     "n": 930,
+     "pct": 1.3
     }
    }
   ]
@@ -762,9 +762,9 @@
   },
   {
    "year": 2026,
-   "published": 101946,
-   "with_credits": 44421,
-   "pct": 43.6
+   "published": 102291,
+   "with_credits": 44715,
+   "pct": 43.7
   }
  ],
  "board": [
@@ -809,10 +809,10 @@
    "label": "Anthropic (Claude)",
    "group": "anthropic",
    "kind": "llm",
-   "cves": 577,
+   "cves": 578,
    "counted": 372,
    "system": 372,
-   "org": 103,
+   "org": 104,
    "fix": 102,
    "severity": {
     "critical": 55,

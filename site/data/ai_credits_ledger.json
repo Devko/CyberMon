@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-21T10:11:29Z",
+ "generated_at": "2026-11-22T10:16:39Z",
  "rows": [
   {
    "cve": "CVE-2024-9143",
@@ -26826,6 +26826,21 @@
      "tier": "org",
      "roles": [
       "finder"
+     ]
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-134311",
+   "published": "2026-11-21",
+   "cna": "VulnCheck",
+   "counts_for": [],
+   "matches": [
+    {
+     "finder": "anthropic",
+     "tier": "org",
+     "roles": [
+      "tool"
      ]
     }
    ]
