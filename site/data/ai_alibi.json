@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-22T10:16:39Z",
+ "generated_at": "2026-11-23T11:15:08Z",
  "eras": [
   {
    "id": "chatgpt",
@@ -291,7 +291,7 @@
      {
       "year": 2019,
       "value": 0.0,
-      "n": 780,
+      "n": 783,
       "provisional": false
      },
      {
@@ -303,13 +303,13 @@
      {
       "year": 2021,
       "value": 8.0,
-      "n": 247,
+      "n": 249,
       "provisional": false
      },
      {
       "year": 2022,
-      "value": 20.0,
-      "n": 220,
+      "value": 20.5,
+      "n": 222,
       "provisional": false
      },
      {
@@ -460,8 +460,8 @@
      },
      {
       "year": 2019,
-      "value": 73.2,
-      "n": 780,
+      "value": 73.3,
+      "n": 783,
       "provisional": false
      },
      {
@@ -473,13 +473,13 @@
      {
       "year": 2021,
       "value": 48.6,
-      "n": 247,
+      "n": 249,
       "provisional": false
      },
      {
       "year": 2022,
-      "value": 35.9,
-      "n": 220,
+      "value": 35.6,
+      "n": 222,
       "provisional": false
      },
      {
@@ -630,8 +630,8 @@
      },
      {
       "year": 2019,
-      "value": 46.0,
-      "n": 780,
+      "value": 45.8,
+      "n": 783,
       "provisional": false
      },
      {
@@ -642,14 +642,14 @@
      },
      {
       "year": 2021,
-      "value": 12.6,
-      "n": 247,
+      "value": 12.4,
+      "n": 249,
       "provisional": false
      },
      {
       "year": 2022,
-      "value": 16.4,
-      "n": 220,
+      "value": 16.2,
+      "n": 222,
       "provisional": false
      },
      {
@@ -680,7 +680,7 @@
   "unit": "days",
   "faster": "down",
   "horizon_days": 90,
-  "observed_through": "2026-08-24",
+  "observed_through": "2026-08-25",
   "first_year": 2000,
   "last_year": 2026,
   "years": [
@@ -801,7 +801,7 @@
    {
     "year": 2019,
     "value": 0.0,
-    "n": 557,
+    "n": 560,
     "provisional": false
    },
    {
@@ -813,13 +813,13 @@
    {
     "year": 2021,
     "value": 4.5,
-    "n": 186,
+    "n": 188,
     "provisional": false
    },
    {
     "year": 2022,
     "value": 7.0,
-    "n": 134,
+    "n": 135,
     "provisional": false
    },
    {
@@ -871,7 +871,7 @@
       "pre": {
        "value": 2.0,
        "years": 5,
-       "n": 2893
+       "n": 2898
       },
       "post": {
        "value": 9.0,
@@ -895,7 +895,7 @@
       "pre": {
        "value": 3.4,
        "years": 5,
-       "n": 2031
+       "n": 2037
       },
       "post": {
        "value": 11.0,
@@ -919,7 +919,7 @@
       "pre": {
        "value": 6.8,
        "years": 5,
-       "n": 827
+       "n": 830
       },
       "post": {
        "value": null,
@@ -952,7 +952,7 @@
       "pre": {
        "value": 1.8,
        "years": 5,
-       "n": 3916
+       "n": 3921
       },
       "post": {
        "value": 92.2,
@@ -974,16 +974,16 @@
        "n": 1902
       },
       "pre": {
-       "value": 6.0,
+       "value": 6.1,
        "years": 5,
-       "n": 2839
+       "n": 2846
       },
       "post": {
        "value": 169.0,
        "years": 1,
        "n": 155
       },
-      "era_shift": 163.0,
+      "era_shift": 162.9,
       "pct_banked": null,
       "shift_share_pct": null,
       "verdict": "insufficient"
@@ -998,9 +998,9 @@
        "n": 1902
       },
       "pre": {
-       "value": 42.7,
+       "value": 42.8,
        "years": 5,
-       "n": 1418
+       "n": 1422
       },
       "post": {
        "value": null,
@@ -1033,7 +1033,7 @@
       "pre": {
        "value": 68.7,
        "years": 5,
-       "n": 3916
+       "n": 3921
       },
       "post": {
        "value": 27.0,
@@ -1057,7 +1057,7 @@
       "pre": {
        "value": 59.7,
        "years": 5,
-       "n": 2839
+       "n": 2846
       },
       "post": {
        "value": 12.9,
@@ -1081,7 +1081,7 @@
       "pre": {
        "value": 40.8,
        "years": 5,
-       "n": 1418
+       "n": 1422
       },
       "post": {
        "value": null,
@@ -1112,18 +1112,18 @@
        "n": 1902
       },
       "pre": {
-       "value": 39.0,
+       "value": 38.9,
        "years": 5,
-       "n": 3916
+       "n": 3921
       },
       "post": {
        "value": 15.2,
        "years": 2,
        "n": 425
       },
-      "era_shift": -23.8,
-      "pct_banked": 70.4,
-      "shift_share_pct": -29.6,
+      "era_shift": -23.7,
+      "pct_banked": 70.5,
+      "shift_share_pct": -29.5,
       "verdict": "decelerated"
      },
      {
@@ -1136,16 +1136,16 @@
        "n": 1902
       },
       "pre": {
-       "value": 31.9,
+       "value": 31.8,
        "years": 5,
-       "n": 2839
+       "n": 2846
       },
       "post": {
        "value": 7.7,
        "years": 1,
        "n": 155
       },
-      "era_shift": -24.2,
+      "era_shift": -24.1,
       "pct_banked": null,
       "shift_share_pct": null,
       "verdict": "insufficient"
@@ -1160,9 +1160,9 @@
        "n": 1902
       },
       "pre": {
-       "value": 20.6,
+       "value": 20.5,
        "years": 5,
-       "n": 1418
+       "n": 1422
       },
       "post": {
        "value": null,

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-22T10:16:39Z",
- "as_of": "2026-11-22",
+ "generated_at": "2026-11-23T11:15:08Z",
+ "as_of": "2026-11-23",
  "ecosystems_read": [
   "GitHub Actions",
   "Go",
@@ -16,13 +16,13 @@
   "npm"
  ],
  "young_days": 90,
- "young_since": "2026-08-24",
+ "young_since": "2026-08-25",
  "min_n": 50,
  "catalog": {
   "advisories": 36744,
-  "with_cve": 33885,
-  "without_cve": 2859,
-  "without_cve_young": 109,
+  "with_cve": 33886,
+  "without_cve": 2858,
+  "without_cve_young": 102,
   "without_cve_pct": 7.8,
   "withdrawn_excluded": 1296,
   "not_reviewed": 0,
@@ -115,9 +115,9 @@
   {
    "year": 2026,
    "total": 12083,
-   "with_cve": 11413,
-   "without_cve": 670,
-   "without_cve_young": 109,
+   "with_cve": 11414,
+   "without_cve": 669,
+   "without_cve_young": 102,
    "without_cve_pct": 5.5,
    "partial": true
   }
@@ -486,9 +486,9 @@
   {
    "ecosystem": "Go",
    "total": 5003,
-   "with_cve": 4647,
-   "without_cve": 356,
-   "without_cve_young": 24,
+   "with_cve": 4648,
+   "without_cve": 355,
+   "without_cve_young": 21,
    "without_cve_pct": 7.1,
    "years": [
     {
@@ -566,10 +566,10 @@
     {
      "year": 2026,
      "total": 2251,
-     "with_cve": 2117,
-     "without_cve": 134,
-     "without_cve_young": 24,
-     "without_cve_pct": 6.0
+     "with_cve": 2118,
+     "without_cve": 133,
+     "without_cve_young": 21,
+     "without_cve_pct": 5.9
     }
    ]
   },
@@ -578,7 +578,7 @@
    "total": 1545,
    "with_cve": 1165,
    "without_cve": 380,
-   "without_cve_young": 14,
+   "without_cve_young": 10,
    "without_cve_pct": 24.6,
    "years": [
     {
@@ -658,7 +658,7 @@
      "total": 512,
      "with_cve": 391,
      "without_cve": 121,
-     "without_cve_young": 14,
+     "without_cve_young": 10,
      "without_cve_pct": 23.6
     }
    ]
@@ -1221,10 +1221,10 @@
   },
   {
    "level": "MODERATE",
-   "with_cve": 14927,
-   "without_cve": 1014,
+   "with_cve": 14928,
+   "without_cve": 1013,
    "with_cve_pct": 44.1,
-   "without_cve_pct": 35.5
+   "without_cve_pct": 35.4
   },
   {
    "level": "LOW",

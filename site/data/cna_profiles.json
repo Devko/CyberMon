@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-22T10:16:39Z",
+ "generated_at": "2026-11-23T11:15:08Z",
  "window": {
   "from": 2021,
   "to": 2025,
@@ -49,7 +49,7 @@
  },
  "rescore_log": {
   "first_observed": "2026-07-15",
-  "last_observed": "2026-11-21",
+  "last_observed": "2026-11-23",
   "rescores": 179
  },
  "summary": {
@@ -128,7 +128,7 @@
     "cwe": 787,
     "affected": 778,
     "kev": 144,
-    "exploit": 654
+    "exploit": 657
    },
    "score_bins": [
     2,
@@ -512,7 +512,7 @@
     "rejected_pct": 53,
     "rescores": 4,
     "kev_pct": 38,
-    "exploit_pct": 57
+    "exploit_pct": 58
    }
   },
   {
@@ -556,7 +556,7 @@
     "rejected_pct": 10,
     "rescores": 23,
     "kev_pct": 13,
-    "exploit_pct": 57
+    "exploit_pct": 58
    }
   },
   {
@@ -1524,7 +1524,7 @@
     "rejected_pct": 9,
     "rescores": 23,
     "kev_pct": 36,
-    "exploit_pct": 57
+    "exploit_pct": 58
    }
   },
   {
@@ -1932,7 +1932,7 @@
     "cwe": 202,
     "affected": 392,
     "kev": 1,
-    "exploit": 1
+    "exploit": 2
    },
    "score_bins": [
     0,
@@ -1954,7 +1954,7 @@
     "rejected_pct": 2.4,
     "rescores": 0,
     "kev_pct": 0.2,
-    "exploit_pct": 0.2
+    "exploit_pct": 0.3
    },
    "ranks": {
     "score_median": 28,
@@ -1964,7 +1964,7 @@
     "rejected_pct": 17,
     "rescores": 23,
     "kev_pct": 51,
-    "exploit_pct": 57
+    "exploit_pct": 53
    }
   },
   {
@@ -2096,7 +2096,7 @@
     "rejected_pct": 49,
     "rescores": 23,
     "kev_pct": 58,
-    "exploit_pct": 57
+    "exploit_pct": 58
    }
   },
   {
@@ -2272,7 +2272,7 @@
     "rejected_pct": 60,
     "rescores": 23,
     "kev_pct": 24,
-    "exploit_pct": 57
+    "exploit_pct": 58
    }
   },
   {

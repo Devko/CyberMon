@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-22T10:16:39Z",
+ "generated_at": "2026-11-23T11:15:08Z",
  "kinds": {
   "llm": {
    "headline": {
@@ -390,20 +390,20 @@
  },
  "baseline": {
   "from_month": "2024-10",
-  "credited": 72247,
-  "scored": 72208,
-  "high_or_critical": 30949,
+  "credited": 72442,
+  "scored": 72392,
+  "high_or_critical": 31018,
   "high_or_critical_pct": 42.8,
-  "poc": 1075,
+  "poc": 1081,
   "poc_pct": 1.5,
   "kev": 96,
   "kev_pct": 0.1,
   "severity": {
-   "critical": 7003,
-   "high": 23946,
-   "medium": 38924,
-   "low": 2335,
-   "unscored": 39
+   "critical": 7008,
+   "high": 24010,
+   "medium": 39029,
+   "low": 2345,
+   "unscored": 50
   }
  },
  "profile": {
@@ -427,10 +427,10 @@
   "vendor": {
    "n": 805,
    "median_cvss": 6.5,
-   "median_epss_pctile": 26.9,
+   "median_epss_pctile": 27.0,
    "epss_scored": 805,
    "recent_days": 90,
-   "recent_pct": 45.3,
+   "recent_pct": 44.1,
    "poc_pct": 2.1,
    "kev_pct": 0.4,
    "memory_pct": 31.8,
@@ -442,19 +442,19 @@
    }
   },
   "baseline": {
-   "n": 72247,
+   "n": 72442,
    "median_cvss": 6.9,
    "median_epss_pctile": 28.6,
-   "epss_scored": 72048,
+   "epss_scored": 72328,
    "recent_days": 90,
-   "recent_pct": 29.2,
+   "recent_pct": 29.0,
    "poc_pct": 1.5,
    "kev_pct": 0.1,
-   "memory_pct": 9.7,
+   "memory_pct": 9.8,
    "cna_scored_pct": 90.6,
    "top_cwe": {
     "cwe": "CWE-79",
-    "n": 13465,
+    "n": 13497,
     "pct": 18.6
    }
   }
@@ -473,8 +473,8 @@
      "pct": 31.8
     },
     "baseline": {
-     "n": 7025,
-     "pct": 9.7
+     "n": 7072,
+     "pct": 9.8
     }
    },
    {
@@ -489,7 +489,7 @@
      "pct": 20.5
     },
     "baseline": {
-     "n": 25608,
+     "n": 25657,
      "pct": 35.4
     }
    },
@@ -505,8 +505,8 @@
      "pct": 9.4
     },
     "baseline": {
-     "n": 18769,
-     "pct": 26.0
+     "n": 18797,
+     "pct": 25.9
     }
    },
    {
@@ -521,7 +521,7 @@
      "pct": 8.6
     },
     "baseline": {
-     "n": 6467,
+     "n": 6484,
      "pct": 9.0
     }
    },
@@ -537,7 +537,7 @@
      "pct": 3.7
     },
     "baseline": {
-     "n": 1370,
+     "n": 1374,
      "pct": 1.9
     }
    },
@@ -553,7 +553,7 @@
      "pct": 13.9
     },
     "baseline": {
-     "n": 4755,
+     "n": 4775,
      "pct": 6.6
     }
    },
@@ -569,7 +569,7 @@
      "pct": 11.8
     },
     "baseline": {
-     "n": 7323,
+     "n": 7342,
      "pct": 10.1
     }
    },
@@ -585,7 +585,7 @@
      "pct": 0.2
     },
     "baseline": {
-     "n": 930,
+     "n": 941,
      "pct": 1.3
     }
    }
@@ -762,9 +762,9 @@
   },
   {
    "year": 2026,
-   "published": 102291,
-   "with_credits": 44715,
-   "pct": 43.7
+   "published": 102488,
+   "with_credits": 44910,
+   "pct": 43.8
   }
  ],
  "board": [

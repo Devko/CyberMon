@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-22T10:16:39Z",
+ "generated_at": "2026-11-23T11:15:08Z",
  "current_year": 2026,
  "lister": {
   "name": "CSAF Lister des Bundesamts f\u00fcr Sicherheit in der Informationstechnik",
   "url": "https://wid.cert-bund.de/.well-known/csaf-aggregator/aggregator.json",
-  "last_updated": "2026-11-22T10:00:36.013+00:00",
+  "last_updated": "2026-11-23T11:53:21.626+00:00",
   "listed": 15,
   "providers": 14,
   "publishers": 1
@@ -17,160 +17,160 @@
  },
  "sources": [
   {
-   "name": "Red Hat Product Security",
-   "category": "vendor",
-   "role": "csaf_trusted_provider",
-   "kind": "provider",
-   "status": "measured",
-   "detail": "",
-   "measured_on": "2026-11-22",
-   "documents": 110353,
-   "undated": 0,
    "by_year": [
     {
-     "year": 1999,
-     "n": 9
+     "n": 9,
+     "year": 1999
     },
     {
-     "year": 2000,
-     "n": 97
+     "n": 97,
+     "year": 2000
     },
     {
-     "year": 2001,
-     "n": 173
+     "n": 173,
+     "year": 2001
     },
     {
-     "year": 2002,
-     "n": 320
+     "n": 320,
+     "year": 2002
     },
     {
-     "year": 2003,
-     "n": 429
+     "n": 429,
+     "year": 2003
     },
     {
-     "year": 2004,
-     "n": 506
+     "n": 506,
+     "year": 2004
     },
     {
-     "year": 2005,
-     "n": 728
+     "n": 728,
+     "year": 2005
     },
     {
-     "year": 2006,
-     "n": 556
+     "n": 556,
+     "year": 2006
     },
     {
-     "year": 2007,
-     "n": 947
+     "n": 947,
+     "year": 2007
     },
     {
-     "year": 2008,
-     "n": 1113
+     "n": 1113,
+     "year": 2008
     },
     {
-     "year": 2009,
-     "n": 1237
+     "n": 1237,
+     "year": 2009
     },
     {
-     "year": 2010,
-     "n": 1551
+     "n": 1551,
+     "year": 2010
     },
     {
-     "year": 2011,
-     "n": 1601
+     "n": 1601,
+     "year": 2011
     },
     {
-     "year": 2012,
-     "n": 1934
+     "n": 1934,
+     "year": 2012
     },
     {
-     "year": 2013,
-     "n": 2483
+     "n": 2483,
+     "year": 2013
     },
     {
-     "year": 2014,
-     "n": 2572
+     "n": 2572,
+     "year": 2014
     },
     {
-     "year": 2015,
-     "n": 2910
+     "n": 2910,
+     "year": 2015
     },
     {
-     "year": 2016,
-     "n": 3474
+     "n": 3474,
+     "year": 2016
     },
     {
-     "year": 2017,
-     "n": 3959
+     "n": 3959,
+     "year": 2017
     },
     {
-     "year": 2018,
-     "n": 3595
+     "n": 3595,
+     "year": 2018
     },
     {
-     "year": 2019,
-     "n": 3768
+     "n": 3768,
+     "year": 2019
     },
     {
-     "year": 2020,
-     "n": 4438
+     "n": 4438,
+     "year": 2020
     },
     {
-     "year": 2021,
-     "n": 4976
+     "n": 4976,
+     "year": 2021
     },
     {
-     "year": 2022,
-     "n": 6743
+     "n": 6743,
+     "year": 2022
     },
     {
-     "year": 2023,
-     "n": 6753
+     "n": 6753,
+     "year": 2023
     },
     {
-     "year": 2024,
-     "n": 8704
+     "n": 8704,
+     "year": 2024
     },
     {
-     "year": 2025,
-     "n": 9338
+     "n": 9338,
+     "year": 2025
     },
     {
-     "year": 2026,
-     "n": 35439
+     "n": 35439,
+     "year": 2026
     }
    ],
-   "first_year": 1999,
-   "last_year": 2026,
-   "mix": {
-    "vex": 77999,
-    "advisory": 32354,
-    "other": 0,
-    "unsampled": 0
-   },
-   "sample_n": 60,
+   "category": "vendor",
+   "detail": "robots.txt",
+   "documents": 110353,
    "fields": {
     "cvss": 96.7,
     "cwe": 83.3,
     "product_tree": 100.0,
     "remediation": 76.4
    },
+   "first_year": 1999,
+   "kind": "provider",
+   "last_year": 2026,
+   "measured_on": "2026-11-22",
+   "mix": {
+    "advisory": 32354,
+    "other": 0,
+    "unsampled": 0,
+    "vex": 77999
+   },
+   "name": "Red Hat Product Security",
+   "role": "csaf_trusted_provider",
    "sample_groups": {
-    "vex": {
-     "n": 30,
-     "cvss": 29,
-     "cwe": 25,
-     "product_tree": 30,
-     "remediation": 20
-    },
     "advisory": {
-     "n": 30,
      "cvss": 29,
      "cwe": 25,
+     "n": 30,
      "product_tree": 30,
      "remediation": 30
+    },
+    "vex": {
+     "cvss": 29,
+     "cwe": 25,
+     "n": 30,
+     "product_tree": 30,
+     "remediation": 20
     }
-   }
+   },
+   "sample_n": 60,
+   "status": "carried",
+   "undated": 0
   },
   {
    "name": "Bundesamt f\u00fcr Sicherheit in der Informationstechnik",
@@ -179,8 +179,8 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-11-22",
-   "documents": 14883,
+   "measured_on": "2026-11-23",
+   "documents": 14884,
    "undated": 0,
    "by_year": [
     {
@@ -237,7 +237,7 @@
     },
     {
      "year": 2026,
-     "n": 4626
+     "n": 4627
     }
    ],
    "first_year": 2013,
@@ -245,7 +245,7 @@
    "mix": {
     "vex": 0,
     "advisory": 0,
-    "other": 14883,
+    "other": 14884,
     "unsampled": 0
    },
    "sample_n": 30,
@@ -272,7 +272,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-11-22",
+   "measured_on": "2026-11-23",
    "documents": 4134,
    "undated": 0,
    "by_year": [
@@ -384,7 +384,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-11-22",
+   "measured_on": "2026-11-23",
    "documents": 877,
    "undated": 0,
    "by_year": [
@@ -484,7 +484,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-11-22",
+   "measured_on": "2026-11-23",
    "documents": 294,
    "undated": 0,
    "by_year": [
@@ -561,7 +561,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-11-22",
+   "measured_on": "2026-11-23",
    "documents": 88,
    "undated": 0,
    "by_year": [
@@ -610,7 +610,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-11-22",
+   "measured_on": "2026-11-23",
    "documents": 76,
    "undated": 0,
    "by_year": [
@@ -679,7 +679,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-11-22",
+   "measured_on": "2026-11-23",
    "documents": 67,
    "undated": 0,
    "by_year": [
@@ -748,7 +748,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-11-22",
+   "measured_on": "2026-11-23",
    "documents": 26,
    "undated": 0,
    "by_year": [
@@ -793,7 +793,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-11-22",
+   "measured_on": "2026-11-23",
    "documents": 24,
    "undated": 0,
    "by_year": [
@@ -850,7 +850,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-11-22",
+   "measured_on": "2026-11-23",
    "documents": 11,
    "undated": 0,
    "by_year": [
@@ -910,7 +910,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-11-22",
+   "measured_on": "2026-11-23",
    "documents": 6,
    "undated": 0,
    "by_year": [
@@ -966,7 +966,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-11-22",
+   "measured_on": "2026-11-23",
    "documents": 1,
    "undated": 0,
    "by_year": [
@@ -1185,21 +1185,21 @@
   },
   {
    "year": 2026,
-   "n": 40897,
+   "n": 40898,
    "providers": 13
   }
  ],
  "totals": {
   "listed": 15,
   "measured": 13,
-  "carried": 0,
+  "carried": 1,
   "unmeasured": 2,
-  "documents": 130840,
+  "documents": 130841,
   "undated": 0,
   "mix": {
    "vex": 78220,
    "advisory": 37503,
-   "other": 15117,
+   "other": 15118,
    "unsampled": 0
   },
   "vex_pct": 59.8,

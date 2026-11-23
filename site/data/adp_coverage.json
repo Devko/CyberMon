@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-22T10:16:39Z",
+ "generated_at": "2026-11-23T11:15:08Z",
  "min_n": 50,
  "months": [
   {
@@ -295,7 +295,7 @@
   }
  ],
  "headline": {
-  "total_published": 411168,
+  "total_published": 411365,
   "total_cisa": 225660,
   "pct_cisa": 54.9,
   "first_month": "2024-06",

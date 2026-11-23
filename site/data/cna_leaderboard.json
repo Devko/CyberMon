@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-22T10:16:39Z",
+ "generated_at": "2026-11-23T11:15:08Z",
  "window_years": 3,
  "min_cves": 100,
  "cnas": [
@@ -294,10 +294,10 @@
   {
    "cna": "Linux",
    "org": "Linux",
-   "n": 6581,
+   "n": 6706,
    "avg_cvss": 8.1,
    "median_cvss": 7.8,
-   "pct_geq_9": 13.0,
+   "pct_geq_9": 12.9,
    "pct_geq_7": 100.0
   },
   {
@@ -312,11 +312,11 @@
   {
    "cna": "VulnCheck",
    "org": "VulnCheck",
-   "n": 12435,
+   "n": 12560,
    "avg_cvss": 7.2,
    "median_cvss": 7.1,
-   "pct_geq_9": 12.4,
-   "pct_geq_7": 58.5
+   "pct_geq_9": 12.3,
+   "pct_geq_7": 58.2
   },
   {
    "cna": "Zohocorp",
@@ -519,11 +519,11 @@
   {
    "cna": "Patchstack",
    "org": "Patchstack",
-   "n": 17234,
+   "n": 17276,
    "avg_cvss": 6.7,
    "median_cvss": 6.5,
    "pct_geq_9": 8.7,
-   "pct_geq_7": 47.7
+   "pct_geq_7": 47.8
   },
   {
    "cna": "vmware",
@@ -744,7 +744,7 @@
   {
    "cna": "redhat",
    "org": "redhat",
-   "n": 2047,
+   "n": 2048,
    "avg_cvss": 6.4,
    "median_cvss": 6.5,
    "pct_geq_9": 4.1,
@@ -789,7 +789,7 @@
   {
    "cna": "VulDB",
    "org": "VulDB",
-   "n": 15342,
+   "n": 15358,
    "avg_cvss": 6.1,
    "median_cvss": 5.3,
    "pct_geq_9": 3.1,

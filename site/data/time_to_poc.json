@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-22T10:16:39Z",
+ "generated_at": "2026-11-23T11:15:08Z",
  "hero": {
   "matched": {
-   "dated_cves": 25095,
-   "matched_cves": 25052,
+   "dated_cves": 25102,
+   "matched_cves": 25059,
    "unmatched_cves": 43
   },
   "years": [
@@ -189,12 +189,12 @@
    },
    {
     "year": 2019,
-    "n": 780,
+    "n": 783,
     "median_days": 0.0,
     "p25_days": -36.0,
-    "p75_days": 9.2,
-    "pct_negative": 46.0,
-    "pct_within_week": 73.2
+    "p75_days": 9.0,
+    "pct_negative": 45.8,
+    "pct_within_week": 73.3
    },
    {
     "year": 2020,
@@ -207,21 +207,21 @@
    },
    {
     "year": 2021,
-    "n": 247,
+    "n": 249,
     "median_days": 8.0,
     "p25_days": 1.0,
     "p75_days": 76.0,
-    "pct_negative": 12.6,
+    "pct_negative": 12.4,
     "pct_within_week": 48.6
    },
    {
     "year": 2022,
-    "n": 220,
-    "median_days": 20.0,
+    "n": 222,
+    "median_days": 20.5,
     "p25_days": 4.0,
     "p75_days": 171.0,
-    "pct_negative": 16.4,
-    "pct_within_week": 35.9
+    "pct_negative": 16.2,
+    "pct_within_week": 35.6
    },
    {
     "year": 2023,
@@ -271,7 +271,7 @@
  "arming": {
   "horizon_days": 90,
   "ingestion_allowance_days": 365,
-  "observed_through": "2026-08-24",
+  "observed_through": "2026-08-25",
   "min_n": 30,
   "years": [
    {
@@ -428,10 +428,10 @@
    },
    {
     "year": 2019,
-    "n": 557,
+    "n": 560,
     "median_days": 0.0,
-    "pct_within_week": 80.1,
-    "pct_negative": 42.0,
+    "pct_within_week": 80.2,
+    "pct_negative": 41.8,
     "provisional": false
    },
    {
@@ -444,18 +444,18 @@
    },
    {
     "year": 2021,
-    "n": 186,
+    "n": 188,
     "median_days": 4.5,
-    "pct_within_week": 59.1,
-    "pct_negative": 11.3,
+    "pct_within_week": 59.0,
+    "pct_negative": 11.2,
     "provisional": false
    },
    {
     "year": 2022,
-    "n": 134,
+    "n": 135,
     "median_days": 7.0,
-    "pct_within_week": 53.7,
-    "pct_negative": 21.6,
+    "pct_within_week": 53.3,
+    "pct_negative": 21.5,
     "provisional": false
    },
    {
@@ -565,7 +565,7 @@
     "total": 23719,
     "with_poc": 72,
     "pct": 0.3,
-    "with_detection": 186
+    "with_detection": 187
    },
    {
     "bucket": "7.0-8.9",
@@ -592,9 +592,9 @@
  "catalog": {
   "exploitdb": {
    "entries": 47182,
-   "with_cve": 27434,
-   "cves": 25095,
-   "dated_cves": 25095
+   "with_cve": 27443,
+   "cves": 25102,
+   "dated_cves": 25102
   },
   "metasploit": {
    "modules": 7274,
@@ -606,12 +606,12 @@
    "disclosure_dated_cves": 3086
   },
   "nuclei": {
-   "templates": 4711,
-   "cves": 4711
+   "templates": 4744,
+   "cves": 4744
   },
-  "exploit_cves": 26016,
-  "union_cves": 29892,
-  "dated_cves": 25095,
-  "matched_in_corpus": 25970
+  "exploit_cves": 26023,
+  "union_cves": 29927,
+  "dated_cves": 25102,
+  "matched_in_corpus": 25977
  }
 }

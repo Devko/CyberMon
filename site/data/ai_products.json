@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-22T10:16:39Z",
+ "generated_at": "2026-11-23T11:15:08Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -159,14 +159,14 @@
   },
   {
    "year": 2026,
-   "published": 102291,
-   "named": 98921,
-   "ai": 3291,
+   "published": 102488,
+   "named": 99118,
+   "ai": 3294,
    "by_category": {
     "frameworks": 243,
     "serving": 391,
-    "platforms": 188,
-    "apps": 2469
+    "platforms": 189,
+    "apps": 2471
    },
    "top_product": {
     "label": "OpenClaw",
@@ -185,7 +185,7 @@
    },
    {
     "year": 2024,
-    "pct": 9.9
+    "pct": 9.8
    },
    {
     "year": 2025,
@@ -198,7 +198,7 @@
   ]
  },
  "cwe": {
-  "n": 4516,
+  "n": 4519,
   "no_cwe": 9,
   "no_cwe_pct": 0.2,
   "baseline_no_cwe_pct": 9.7,
@@ -213,7 +213,7 @@
    {
     "cwe": "CWE-918",
     "name": "Server-side request forgery (SSRF)",
-    "n": 361,
+    "n": 362,
     "pct": 8.0,
     "baseline_pct": 1.6
    },
@@ -285,8 +285,8 @@
   }
  },
  "exploited": {
-  "n": 4516,
-  "baseline_n": 214696,
+  "n": 4519,
+  "baseline_n": 214890,
   "kev": 12,
   "kev_pct": 0.3,
   "kev_baseline_pct": 0.3,
@@ -295,10 +295,10 @@
   "poc_pct": 0.7,
   "poc_baseline_pct": 0.4,
   "poc_expected": 16.8,
-  "nuclei": 120,
+  "nuclei": 121,
   "nuclei_pct": 2.7,
   "nuclei_baseline_pct": 0.8,
-  "nuclei_expected": 35.8,
+  "nuclei_expected": 36.5,
   "kev_cves": [
    {
     "cve": "CVE-2025-3248",
@@ -403,13 +403,13 @@
    "key": "mcp_servers",
    "label": "Named MCP servers",
    "category": "apps",
-   "n": 158,
-   "all_years": 158,
+   "n": 159,
+   "all_years": 159,
    "first_year": 2025,
    "kev": 0,
    "poc": 1,
    "top_cna": "GitHub_M",
-   "top_cna_pct": 53.8
+   "top_cna_pct": 53.5
   },
   {
    "key": "flowise",
@@ -534,7 +534,7 @@
  ],
  "product_count": 151,
  "cnas": {
-  "n": 4516,
+  "n": 4519,
   "cna_count": 42,
   "top": [
    {
@@ -544,7 +544,7 @@
    },
    {
     "cna": "VulnCheck",
-    "n": 1127,
+    "n": 1130,
     "pct": 25.0
    },
    {
@@ -570,7 +570,7 @@
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3291,
+  "current_ai": 3294,
   "current_share_pct": 3.2,
   "lead_label": "OpenClaw",
   "lead_n": 677,
