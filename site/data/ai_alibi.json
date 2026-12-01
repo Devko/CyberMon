@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:38:34Z",
+ "generated_at": "2026-12-01T19:54:19Z",
  "eras": [
   {
    "id": "chatgpt",
@@ -1779,8 +1779,8 @@
      },
      {
       "month": "2026-11",
-      "index": 61.5,
-      "sources": 4
+      "index": 50.8,
+      "sources": 5
      }
     ]
    }
@@ -1805,7 +1805,7 @@
    "term_id": "agentic_ai",
    "label": "Agentic AI",
    "index_first": 0.0,
-   "index_last": 61.5,
+   "index_last": 50.8,
    "month_first": "2022-01",
    "month_last": "2026-11",
    "clock_min": 5.5,

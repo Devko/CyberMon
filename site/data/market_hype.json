@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:38:34Z",
+ "generated_at": "2026-12-01T19:54:19Z",
  "window_months": 60,
  "sources": [
   "gdelt",
@@ -10592,6 +10592,11 @@
       "month": "2026-10",
       "n": 959,
       "index": 29.4
+     },
+     {
+      "month": "2026-11",
+      "n": 360,
+      "index": 11.0
      }
     ],
     "hn": [
@@ -11663,13 +11668,18 @@
      },
      {
       "month": "2026-11",
-      "n": 279,
-      "index": 84.5
+      "n": 269,
+      "index": 81.5
      }
     ]
    },
    "yoy": {
-    "gdelt": null,
+    "gdelt": {
+     "latest_month": "2026-11",
+     "pct_change": 97.8,
+     "n_latest_12m": 25718,
+     "n_prior_12m": 12999
+    },
     "hn": {
      "latest_month": "2026-11",
      "pct_change": 99.5,
@@ -11690,12 +11700,17 @@
     },
     "edgar": {
      "latest_month": "2026-11",
-     "pct_change": 240.6,
-     "n_latest_12m": 2725,
+     "pct_change": 239.4,
+     "n_latest_12m": 2715,
      "n_prior_12m": 800
     }
    },
-   "divergence": null
+   "divergence": {
+    "gdelt_index_avg3m": 31.4,
+    "arxiv_index_avg3m": 55.6,
+    "research_vs_media_index": 24.2,
+    "direction": "research_leads"
+   }
   },
   {
    "id": "ransomware",
@@ -13127,12 +13142,12 @@
      },
      {
       "month": "2025-12",
-      "n": 777,
-      "index": 33.6
+      "n": 778,
+      "index": 33.7
      },
      {
       "month": "2026-01",
-      "n": 740,
+      "n": 739,
       "index": 32.0
      },
      {
@@ -20606,9 +20621,9 @@
    "pct_change": -66.9
   },
   "top_divergence": {
-   "term_id": "ransomware",
-   "label": "Ransomware",
-   "research_vs_media_index": 23.9,
+   "term_id": "agentic_ai",
+   "label": "Agentic AI",
+   "research_vs_media_index": 24.2,
    "direction": "research_leads"
   }
  }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:38:34Z",
+ "generated_at": "2026-12-01T19:54:19Z",
  "hero": {
   "matched": {
    "dated_cves": 27932,
@@ -579,7 +579,7 @@
    {
     "bucket": "9.0-10.0",
     "total": 3870,
-    "with_poc": 130,
+    "with_poc": 131,
     "pct": 3.4,
     "with_detection": 184
    }
@@ -599,21 +599,21 @@
    "dated_cves": 27932
   },
   "metasploit": {
-   "modules": 7278,
-   "with_cve": 3154,
-   "exploit_modules_with_cve": 2435,
-   "cves": 2605,
+   "modules": 7280,
+   "with_cve": 3156,
+   "exploit_modules_with_cve": 2437,
+   "cves": 2607,
    "other_cves": 650,
    "dated_cves": 0,
-   "disclosure_dated_cves": 3089
+   "disclosure_dated_cves": 3091
   },
   "nuclei": {
-   "templates": 4862,
-   "cves": 4862
+   "templates": 4871,
+   "cves": 4871
   },
-  "exploit_cves": 28650,
-  "union_cves": 32564,
+  "exploit_cves": 28652,
+  "union_cves": 32575,
   "dated_cves": 27932,
-  "matched_in_corpus": 28604
+  "matched_in_corpus": 28606
  }
 }
