@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-23T11:15:08Z",
+ "generated_at": "2026-12-01T15:38:34Z",
  "years": [
   {
    "year": 1999,
@@ -138,15 +138,15 @@
   },
   {
    "year": 2026,
-   "published": 102488,
-   "rejected": 359
+   "published": 107086,
+   "rejected": 367
   }
  ],
  "projection": {
   "year": 2026,
-  "published": 114398,
-  "rejected": 401,
-  "elapsed": 0.896
+  "published": 116676,
+  "rejected": 400,
+  "elapsed": 0.918
  },
  "without_linux": {
   "cna": "Linux",
@@ -288,15 +288,15 @@
    },
    {
     "year": 2026,
-    "published": 93711,
-    "rejected": 306
+    "published": 97043,
+    "rejected": 312
    }
   ],
   "projection": {
    "year": 2026,
-   "published": 104601,
-   "rejected": 342,
-   "elapsed": 0.896
+   "published": 105733,
+   "rejected": 340,
+   "elapsed": 0.918
   }
  }
 }

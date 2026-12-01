@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-23T11:15:08Z",
+ "generated_at": "2026-12-01T15:38:34Z",
  "thresholds": {
   "lo": 0.001,
   "mid": 0.01,
@@ -797,13 +797,13 @@
  },
  "catalog": {
   "state_model_version": "v2026.06.15",
-  "state_score_date": "2026-11-22",
-  "state_size": 411249,
-  "days_observed": 117,
+  "state_score_date": "2026-12-01",
+  "state_size": 416103,
+  "days_observed": 118,
   "trend_days": 100,
   "resets_quarantined": 0,
   "gaps_quarantined": 6,
-  "anomalies_quarantined": 11,
+  "anomalies_quarantined": 12,
   "anomaly_rule": {
    "factor": 5.0,
    "min_share_pct": 5.0,
@@ -894,6 +894,11 @@
     "date": "2026-11-17",
     "reason": "anomaly",
     "prob_moved_pct": 5.6
+   },
+   {
+    "date": "2026-12-01",
+    "reason": "anomaly",
+    "prob_moved_pct": 18.9
    }
   ],
   "crossed_totals": {

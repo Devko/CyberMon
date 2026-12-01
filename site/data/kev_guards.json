@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-23T11:15:08Z",
+ "generated_at": "2026-12-01T15:38:34Z",
  "min_n": 10,
  "min_vendor_entries": 5,
  "years": [
@@ -35,9 +35,9 @@
   },
   {
    "year": 2026,
-   "total": 306,
+   "total": 326,
    "security": 55,
-   "pct_security": 18.0
+   "pct_security": 16.9
   }
  ],
  "vendors": [
@@ -262,6 +262,16 @@
    "median_gap_days": 48.5
   },
   {
+   "vendor": "Mitel",
+   "entries": 12,
+   "dated_entries": 12,
+   "security_entries": 0,
+   "pct_security": 0.0,
+   "first_added": "2022-03-25",
+   "last_added": "2026-11-25",
+   "median_gap_days": 0.0
+  },
+  {
    "vendor": "Qualcomm",
    "entries": 12,
    "dated_entries": 12,
@@ -402,14 +412,14 @@
    "median_gap_days": 78.0
   },
   {
-   "vendor": "Mitel",
+   "vendor": "Drupal",
    "entries": 7,
    "dated_entries": 7,
    "security_entries": 0,
    "pct_security": 0.0,
-   "first_added": "2022-03-25",
-   "last_added": "2025-02-12",
-   "median_gap_days": 65.0
+   "first_added": "2021-11-03",
+   "last_added": "2026-11-27",
+   "median_gap_days": 71.0
   },
   {
    "vendor": "Sophos",
@@ -462,6 +472,16 @@
    "median_gap_days": 382.0
   },
   {
+   "vendor": "N-able",
+   "entries": 6,
+   "dated_entries": 6,
+   "security_entries": 0,
+   "pct_security": 0.0,
+   "first_added": "2025-08-13",
+   "last_added": "2026-11-23",
+   "median_gap_days": 35.0
+  },
+  {
    "vendor": "TP-Link",
    "entries": 6,
    "dated_entries": 6,
@@ -480,16 +500,6 @@
    "first_added": "2021-11-03",
    "last_added": "2025-05-15",
    "median_gap_days": 127.0
-  },
-  {
-   "vendor": "Drupal",
-   "entries": 5,
-   "dated_entries": 5,
-   "security_entries": 0,
-   "pct_security": 0.0,
-   "first_added": "2021-11-03",
-   "last_added": "2026-05-22",
-   "median_gap_days": 71.0
   },
   {
    "vendor": "Exim",
@@ -532,14 +542,14 @@
    "median_gap_days": 148.0
   },
   {
-   "vendor": "N-able",
+   "vendor": "OSGeo",
    "entries": 5,
    "dated_entries": 5,
    "security_entries": 0,
    "pct_security": 0.0,
-   "first_added": "2025-08-13",
-   "last_added": "2026-09-08",
-   "median_gap_days": 18.0
+   "first_added": "2024-06-26",
+   "last_added": "2026-11-27",
+   "median_gap_days": 185.0
   },
   {
    "vendor": "PaperCut",
@@ -579,15 +589,15 @@
    "pct_known": 35.1
   },
   "other": {
-   "total": 1565,
-   "known": 282,
-   "pct_known": 18.0
+   "total": 1585,
+   "known": 283,
+   "pct_known": 17.9
   }
  },
  "catalog": {
-  "total": 1790,
+  "total": 1810,
   "security": 225,
-  "pct_security": 12.6,
+  "pct_security": 12.4,
   "classifier_version": 2,
   "classifier_rules": 35
  }

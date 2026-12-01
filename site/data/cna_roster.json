@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-23T11:15:08Z",
+ "generated_at": "2026-12-01T15:38:34Z",
  "roster_size": {
   "min_n": 2,
-  "current": 571,
-  "net_change": 41,
+  "current": 570,
+  "net_change": 40,
   "first_observed": "2026-07-18",
   "series": [
    {
@@ -489,6 +489,10 @@
    {
     "date": "2026-11-23",
     "size": 571
+   },
+   {
+    "date": "2026-12-01",
+    "size": 570
    }
   ]
  },
@@ -528,23 +532,30 @@
     "departed": 0,
     "renamed": 0,
     "scope_changed": 5
+   },
+   {
+    "month": "2026-12",
+    "onboarded": 0,
+    "departed": 1,
+    "renamed": 0,
+    "scope_changed": 0
    }
   ],
   "totals": {
    "onboarded": 42,
-   "departed": 1,
+   "departed": 2,
    "renamed": 2,
    "scope_changed": 18
   },
-  "events_total": 63,
+  "events_total": 64,
   "first_observed": "2026-07-21"
  },
  "roster_mix": {
-  "total": 571,
+  "total": 570,
   "by_type": [
    {
     "label": "Vendor",
-    "n": 462
+    "n": 461
    },
    {
     "label": "Open Source",
@@ -556,7 +567,7 @@
    },
    {
     "label": "Hosted Service",
-    "n": 41
+    "n": 40
    },
    {
     "label": "CERT",
@@ -582,7 +593,7 @@
   "by_role": [
    {
     "label": "CNA",
-    "n": 568
+    "n": 567
    },
    {
     "label": "Root",
@@ -608,7 +619,7 @@
   "by_tlr": [
    {
     "label": "mitre",
-    "n": 477
+    "n": 476
    },
    {
     "label": "CISA",
@@ -630,7 +641,7 @@
    },
    {
     "label": "ENISA",
-    "n": 30
+    "n": 29
    },
    {
     "label": "redhat",
@@ -671,16 +682,16 @@
     "n": 17
    },
    {
-    "label": "France",
-    "n": 15
-   },
-   {
     "label": "Japan",
     "n": 15
    },
    {
     "label": "Spain",
     "n": 15
+   },
+   {
+    "label": "France",
+    "n": 14
    },
    {
     "label": "Australia",
@@ -837,13 +848,13 @@
   ]
  },
  "headline": {
-  "roster_total": 571,
+  "roster_total": 570,
   "top_type": "Vendor",
-  "top_type_n": 462,
+  "top_type_n": 461,
   "country_count": 44,
   "root_count": 7,
-  "mitre_n": 477,
+  "mitre_n": 476,
   "cisa_n": 92,
-  "assigning_n": 570
+  "assigning_n": 569
  }
 }

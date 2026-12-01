@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-23T11:15:08Z",
+ "generated_at": "2026-12-01T15:38:34Z",
  "min_n": 10,
  "months": [
   {
@@ -441,10 +441,26 @@
    "text": 1,
    "removed": 0,
    "total": 3
+  },
+  {
+   "month": "2026-11",
+   "due_date": 0,
+   "ransomware_flag": 0,
+   "text": 0,
+   "removed": 0,
+   "total": 0
+  },
+  {
+   "month": "2026-12",
+   "due_date": 0,
+   "ransomware_flag": 1,
+   "text": 0,
+   "removed": 0,
+   "total": 1
   }
  ],
  "flips": {
-  "total": 317,
+  "total": 318,
   "reversals": 0,
   "by_month": [
    {
@@ -616,22 +632,37 @@
     "month": "2026-09",
     "flips": 9,
     "cumulative": 317
+   },
+   {
+    "month": "2026-10",
+    "flips": 0,
+    "cumulative": 317
+   },
+   {
+    "month": "2026-11",
+    "flips": 0,
+    "cumulative": 317
+   },
+   {
+    "month": "2026-12",
+    "flips": 1,
+    "cumulative": 318
    }
   ],
   "lag": {
-   "n": 317,
+   "n": 318,
    "median_days": 626.0,
    "p25_days": 363.0,
    "p75_days": 768.0
   },
   "step_month": "2023-12",
   "step_month_flips": 206,
-  "total_after_step": 111,
+  "total_after_step": 112,
   "lag_post_step": {
-   "n": 111,
-   "median_days": 432.0,
-   "p25_days": 114.5,
-   "p75_days": 1098.0
+   "n": 112,
+   "median_days": 416.0,
+   "p25_days": 103.8,
+   "p75_days": 1089.0
   }
  },
  "board": {
@@ -788,32 +819,32 @@
   ]
  },
  "catalog": {
-  "entries": 1790,
+  "entries": 1810,
   "removed_total": 9,
-  "events_total": 4437,
-  "edits_total": 2949,
-  "additions_excluded": 1488,
+  "events_total": 4458,
+  "edits_total": 2950,
+  "additions_excluded": 1508,
   "first_observed": "2021-12-23",
-  "last_observed": "2026-11-23",
+  "last_observed": "2026-12-01",
   "backfill_captures": 53
  },
  "headline": {
-  "edits_total": 2949,
-  "edits_per_100_entries": 164.7,
-  "pct_flag_flips": 4.0
+  "edits_total": 2950,
+  "edits_per_100_entries": 163.0,
+  "pct_flag_flips": 4.1
  },
  "flag_lag": {
   "step_month": "2023-12",
   "excluded_step": 206,
   "n_capture": 78,
-  "n_daily": 33,
+  "n_daily": 34,
   "unusable": 0,
   "went_back": 0,
   "overall": {
-   "n": 111,
-   "median_days": 432.0,
-   "p25_days": 114.5,
-   "p75_days": 1098.0
+   "n": 112,
+   "median_days": 416.0,
+   "p25_days": 103.8,
+   "p75_days": 1089.0
   },
   "buckets": [
    {
@@ -821,7 +852,7 @@
     "lo": 0,
     "hi": 30,
     "capture": 5,
-    "daily": 4
+    "daily": 5
    },
    {
     "label": "31-90d",
@@ -915,11 +946,11 @@
    {
     "year": 2026,
     "capture": 7,
-    "daily": 10,
-    "n": 17,
-    "median_days": 34.0,
-    "p25_days": 24.0,
-    "p75_days": 53.0
+    "daily": 11,
+    "n": 18,
+    "median_days": 32.0,
+    "p25_days": 21.8,
+    "p75_days": 52.2
    }
   ]
  }

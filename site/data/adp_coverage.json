@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-23T11:15:08Z",
+ "generated_at": "2026-12-01T15:38:34Z",
  "min_n": 50,
  "months": [
   {
@@ -40,8 +40,8 @@
   },
   {
    "month": "2024-10",
-   "enriched": 10591,
-   "ssvc": 10591,
+   "enriched": 10590,
+   "ssvc": 10590,
    "cvss": 1421,
    "cwe": 1309,
    "legacy": 4138,
@@ -121,11 +121,11 @@
   },
   {
    "month": "2025-07",
-   "enriched": 3148,
-   "ssvc": 3148,
+   "enriched": 3147,
+   "ssvc": 3147,
    "cvss": 541,
    "cwe": 502,
-   "legacy": 117,
+   "legacy": 116,
    "backfill": false
   },
   {
@@ -229,8 +229,8 @@
   },
   {
    "month": "2026-07",
-   "enriched": 9464,
-   "ssvc": 9464,
+   "enriched": 9463,
+   "ssvc": 9463,
    "cvss": 2062,
    "cwe": 2323,
    "legacy": 107,
@@ -256,36 +256,36 @@
   },
   {
    "month": "2026-10",
-   "enriched": 17363,
-   "ssvc": 17363,
-   "cvss": 2344,
-   "cwe": 3496,
+   "enriched": 17361,
+   "ssvc": 17361,
+   "cvss": 2343,
+   "cwe": 3495,
    "legacy": 1078,
    "backfill": false
   },
   {
    "month": "2026-11",
-   "enriched": 15815,
-   "ssvc": 15815,
-   "cvss": 2621,
-   "cwe": 2507,
-   "legacy": 782,
+   "enriched": 18546,
+   "ssvc": 18546,
+   "cvss": 2905,
+   "cwe": 2712,
+   "legacy": 789,
    "backfill": false
   }
  ],
  "adds": {
-  "total": 225660,
-  "ssvc": 225659,
+  "total": 228386,
+  "ssvc": 228385,
   "pct_ssvc": 100.0,
-  "cvss": 47701,
-  "pct_cvss": 21.1,
-  "cwe": 45069,
-  "pct_cwe": 20.0
+  "cvss": 47984,
+  "pct_cvss": 21.0,
+  "cwe": 45273,
+  "pct_cwe": 19.8
  },
  "providers": [
   {
    "provider": "CISA-ADP",
-   "n": 225660,
+   "n": 228386,
    "pct": 54.9
   },
   {
@@ -295,13 +295,13 @@
   }
  ],
  "headline": {
-  "total_published": 411365,
-  "total_cisa": 225660,
+  "total_published": 415963,
+  "total_cisa": 228386,
   "pct_cisa": 54.9,
   "first_month": "2024-06",
   "last_month": "2026-11",
-  "peak_month": "2026-10",
-  "peak_enriched": 17363,
+  "peak_month": "2026-11",
+  "peak_enriched": 18546,
   "sole_enricher": "CISA-ADP",
   "backfill_month_count": 3
  }

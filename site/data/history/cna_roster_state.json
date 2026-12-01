@@ -1,6 +1,6 @@
 {
  "baseline_date": "2026-07-18",
- "last_observed": "2026-11-23",
+ "last_observed": "2026-12-01",
  "orgs": {
   "2N": {
    "cna_id": "CNA-2025-0060",
@@ -2634,13 +2634,6 @@
    "scope": "3d0105c6d72d",
    "type": "Open Source"
   },
-  "Tacit": {
-   "cna_id": "CNA-2026-0051",
-   "country": "France",
-   "org": "Tacit",
-   "scope": "ebb31664555e",
-   "type": "Hosted Service + Vendor"
-  },
   "Tanium": {
    "cna_id": "CNA-2025-0059",
    "country": "USA",
@@ -4484,6 +4477,10 @@
   [
    "2026-11-23",
    571
+  ],
+  [
+   "2026-12-01",
+   570
   ]
  ],
  "version": 1

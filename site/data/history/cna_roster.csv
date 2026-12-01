@@ -62,3 +62,4 @@ observed_date,short_name,change_type,org,country,type,from_short_name
 2026-11-18,Bull,scope_changed,Bull SAS,France,Vendor,
 2026-11-18,CERTVDE,scope_changed,CERT@VDE,Germany,CERT,
 2026-11-18,Tcpdump,scope_changed,Tcpdump Group,Canada,Open Source + Vendor,
+2026-12-01,Tacit,departed,Tacit,France,Hosted Service + Vendor,

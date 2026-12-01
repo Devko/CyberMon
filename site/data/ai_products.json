@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-23T11:15:08Z",
+ "generated_at": "2026-12-01T15:38:34Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -159,14 +159,14 @@
   },
   {
    "year": 2026,
-   "published": 102488,
-   "named": 99118,
-   "ai": 3294,
+   "published": 107086,
+   "named": 103676,
+   "ai": 3378,
    "by_category": {
-    "frameworks": 243,
-    "serving": 391,
-    "platforms": 189,
-    "apps": 2471
+    "frameworks": 256,
+    "serving": 407,
+    "platforms": 190,
+    "apps": 2525
    },
    "top_product": {
     "label": "OpenClaw",
@@ -185,96 +185,96 @@
    },
    {
     "year": 2024,
-    "pct": 9.8
+    "pct": 9.7
    },
    {
     "year": 2025,
-    "pct": 15.3
+    "pct": 15.0
    },
    {
     "year": 2026,
-    "pct": 72.9
+    "pct": 73.4
    }
   ]
  },
  "cwe": {
-  "n": 4519,
+  "n": 4603,
   "no_cwe": 9,
   "no_cwe_pct": 0.2,
-  "baseline_no_cwe_pct": 9.7,
+  "baseline_no_cwe_pct": 10.3,
   "top": [
    {
     "cwe": "CWE-22",
     "name": "Path traversal",
-    "n": 367,
+    "n": 372,
     "pct": 8.1,
-    "baseline_pct": 2.8
+    "baseline_pct": 2.7
    },
    {
     "cwe": "CWE-918",
     "name": "Server-side request forgery (SSRF)",
-    "n": 362,
+    "n": 366,
     "pct": 8.0,
     "baseline_pct": 1.6
    },
    {
     "cwe": "CWE-502",
     "name": "Deserialization of untrusted data",
-    "n": 234,
+    "n": 240,
     "pct": 5.2,
     "baseline_pct": 1.2
    },
    {
     "cwe": "CWE-94",
     "name": "Code injection",
-    "n": 222,
-    "pct": 4.9,
+    "n": 223,
+    "pct": 4.8,
     "baseline_pct": 1.2
    },
    {
     "cwe": "CWE-863",
     "name": "Incorrect authorization",
-    "n": 205,
+    "n": 208,
     "pct": 4.5,
-    "baseline_pct": 1.8
+    "baseline_pct": 1.9
    },
    {
     "cwe": "CWE-862",
     "name": "Missing authorization",
-    "n": 203,
+    "n": 207,
     "pct": 4.5,
     "baseline_pct": 5.0
    },
    {
     "cwe": "CWE-79",
     "name": "Cross-site scripting",
-    "n": 152,
-    "pct": 3.4,
-    "baseline_pct": 10.9
+    "n": 153,
+    "pct": 3.3,
+    "baseline_pct": 11.0
    },
    {
     "cwe": "CWE-639",
     "name": "Authz bypass via user-controlled key",
-    "n": 145,
+    "n": 148,
     "pct": 3.2,
     "baseline_pct": 1.8
    },
    {
     "cwe": "CWE-78",
     "name": "OS command injection",
-    "n": 145,
+    "n": 146,
     "pct": 3.2,
     "baseline_pct": 2.1
    },
    {
     "cwe": "CWE-306",
     "name": "Missing authentication",
-    "n": 124,
+    "n": 125,
     "pct": 2.7,
     "baseline_pct": 1.5
    }
   ],
-  "top_share_pct": 47.8,
+  "top_share_pct": 47.5,
   "ai_specific": {
    "ids": [
     "CWE-1039",
@@ -285,20 +285,20 @@
   }
  },
  "exploited": {
-  "n": 4519,
-  "baseline_n": 214890,
+  "n": 4603,
+  "baseline_n": 219404,
   "kev": 12,
   "kev_pct": 0.3,
   "kev_baseline_pct": 0.3,
-  "kev_expected": 12.4,
+  "kev_expected": 12.8,
   "poc": 32,
   "poc_pct": 0.7,
-  "poc_baseline_pct": 0.4,
-  "poc_expected": 16.8,
-  "nuclei": 121,
-  "nuclei_pct": 2.7,
-  "nuclei_baseline_pct": 0.8,
-  "nuclei_expected": 36.5,
+  "poc_baseline_pct": 1.6,
+  "poc_expected": 72.3,
+  "nuclei": 127,
+  "nuclei_pct": 2.8,
+  "nuclei_baseline_pct": 0.9,
+  "nuclei_expected": 39.4,
   "kev_cves": [
    {
     "cve": "CVE-2025-3248",
@@ -403,13 +403,13 @@
    "key": "mcp_servers",
    "label": "Named MCP servers",
    "category": "apps",
-   "n": 159,
-   "all_years": 159,
+   "n": 163,
+   "all_years": 163,
    "first_year": 2025,
    "kev": 0,
    "poc": 1,
    "top_cna": "GitHub_M",
-   "top_cna_pct": 53.5
+   "top_cna_pct": 53.4
   },
   {
    "key": "flowise",
@@ -427,13 +427,13 @@
    "key": "vllm",
    "label": "vLLM",
    "category": "serving",
-   "n": 139,
-   "all_years": 139,
+   "n": 143,
+   "all_years": 143,
    "first_year": 2025,
    "kev": 0,
    "poc": 0,
    "top_cna": "GitHub_M",
-   "top_cna_pct": 51.1
+   "top_cna_pct": 49.7
   },
   {
    "key": "nvidia_nemo",
@@ -472,6 +472,18 @@
    "top_cna_pct": 52.2
   },
   {
+   "key": "claw_family",
+   "label": "Other OpenClaw-style agents (NemoClaw, PicoClaw, GoClaw, NanoClaw)",
+   "category": "apps",
+   "n": 87,
+   "all_years": 87,
+   "first_year": 2026,
+   "kev": 0,
+   "poc": 0,
+   "top_cna": "VulDB",
+   "top_cna_pct": 73.6
+  },
+  {
    "key": "lollms",
    "label": "LoLLMs",
    "category": "apps",
@@ -482,18 +494,6 @@
    "poc": 0,
    "top_cna": "@huntr_ai",
    "top_cna_pct": 98.8
-  },
-  {
-   "key": "claw_family",
-   "label": "Other OpenClaw-style agents (NemoClaw, PicoClaw, GoClaw, NanoClaw)",
-   "category": "apps",
-   "n": 84,
-   "all_years": 84,
-   "first_year": 2026,
-   "kev": 0,
-   "poc": 0,
-   "top_cna": "VulDB",
-   "top_cna_pct": 72.6
   },
   {
    "key": "anythingllm",
@@ -534,46 +534,46 @@
  ],
  "product_count": 151,
  "cnas": {
-  "n": 4519,
+  "n": 4603,
   "cna_count": 42,
   "top": [
    {
     "cna": "GitHub_M",
-    "n": 1268,
-    "pct": 28.1
+    "n": 1297,
+    "pct": 28.2
    },
    {
     "cna": "VulnCheck",
-    "n": 1130,
-    "pct": 25.0
+    "n": 1141,
+    "pct": 24.8
    },
    {
     "cna": "@huntr_ai",
     "n": 703,
-    "pct": 15.6
+    "pct": 15.3
    },
    {
     "cna": "VulDB",
-    "n": 446,
-    "pct": 9.9
+    "n": 468,
+    "pct": 10.2
    },
    {
     "cna": "nvidia",
-    "n": 234,
-    "pct": 5.2
+    "n": 236,
+    "pct": 5.1
    }
   ],
-  "top3_pct": 68.6
+  "top3_pct": 68.2
  },
  "headline": {
   "latest_year": 2025,
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3294,
+  "current_ai": 3378,
   "current_share_pct": 3.2,
   "lead_label": "OpenClaw",
   "lead_n": 677,
-  "lead_pct": 15.0
+  "lead_pct": 14.7
  }
 }

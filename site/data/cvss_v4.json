@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-23T11:15:08Z",
+ "generated_at": "2026-12-01T15:38:34Z",
  "since_month": "2023-11",
  "container": "cna",
  "classes": [
@@ -283,27 +283,27 @@
   },
   {
    "month": "2026-09",
-   "published": 14928,
+   "published": 14927,
    "v4_only": 1477,
    "both": 2911,
    "v3_only": 6900,
-   "neither": 3640
+   "neither": 3639
   },
   {
    "month": "2026-10",
-   "published": 17050,
+   "published": 17049,
    "v4_only": 1581,
    "both": 3759,
    "v3_only": 7965,
-   "neither": 3745
+   "neither": 3744
   },
   {
    "month": "2026-11",
-   "published": 12644,
-   "v4_only": 1351,
-   "both": 2908,
-   "v3_only": 6104,
-   "neither": 2281
+   "published": 17244,
+   "v4_only": 1864,
+   "both": 4085,
+   "v3_only": 7327,
+   "neither": 3968
   }
  ],
  "years": [
@@ -339,62 +339,62 @@
   },
   {
    "year": 2026,
-   "published": 102488,
-   "v4_only": 11955,
-   "both": 20596,
-   "v3_only": 48697,
-   "neither": 21240,
-   "neither_adp": 15788,
-   "v4_cnas": 289
+   "published": 107086,
+   "v4_only": 12468,
+   "both": 21773,
+   "v3_only": 49920,
+   "neither": 22925,
+   "neither_adp": 16068,
+   "v4_cnas": 292
   }
  ],
  "adopters": {
   "window_from": "2023-11",
   "min_v4": 50,
-  "window_published": 195678,
-  "window_v4": 48560,
-  "adopter_count": 330,
-  "top_share_pct": 80.2,
+  "window_published": 200276,
+  "window_v4": 50250,
+  "adopter_count": 333,
+  "top_share_pct": 80.0,
   "cnas": [
    {
     "cna": "VulDB",
-    "published": 15623,
-    "v4": 14236,
+    "published": 16020,
+    "v4": 14633,
     "v4_only": 2,
-    "v4_share_pct": 91.1,
+    "v4_share_pct": 91.3,
     "v4_only_share_pct": 0.0
    },
    {
     "cna": "VulnCheck",
-    "published": 12582,
-    "v4": 12502,
+    "published": 13232,
+    "v4": 13152,
     "v4_only": 1162,
     "v4_share_pct": 99.4,
-    "v4_only_share_pct": 9.2
+    "v4_only_share_pct": 8.8
    },
    {
     "cna": "GitHub_M",
-    "published": 18699,
-    "v4": 5931,
-    "v4_only": 5927,
-    "v4_share_pct": 31.7,
-    "v4_only_share_pct": 31.7
+    "published": 18825,
+    "v4": 5958,
+    "v4_only": 5954,
+    "v4_share_pct": 31.6,
+    "v4_only_share_pct": 31.6
    },
    {
     "cna": "icscert",
-    "published": 1169,
-    "v4": 953,
+    "published": 1170,
+    "v4": 954,
     "v4_only": 117,
     "v4_share_pct": 81.5,
     "v4_only_share_pct": 10.0
    },
    {
     "cna": "INCIBE",
-    "published": 1098,
-    "v4": 675,
-    "v4_only": 674,
-    "v4_share_pct": 61.5,
-    "v4_only_share_pct": 61.4
+    "published": 1111,
+    "v4": 688,
+    "v4_only": 687,
+    "v4_share_pct": 61.9,
+    "v4_only_share_pct": 61.8
    },
    {
     "cna": "intel",
@@ -406,27 +406,43 @@
    },
    {
     "cna": "siemens",
-    "published": 744,
-    "v4": 624,
+    "published": 746,
+    "v4": 626,
     "v4_only": 0,
     "v4_share_pct": 83.9,
     "v4_only_share_pct": 0.0
    },
    {
     "cna": "CERT-PL",
-    "published": 638,
-    "v4": 586,
-    "v4_only": 586,
-    "v4_share_pct": 91.8,
-    "v4_only_share_pct": 91.8
+    "published": 648,
+    "v4": 596,
+    "v4_only": 596,
+    "v4_share_pct": 92.0,
+    "v4_only_share_pct": 92.0
    },
    {
     "cna": "jpcert",
-    "published": 918,
-    "v4": 507,
+    "published": 927,
+    "v4": 516,
     "v4_only": 0,
-    "v4_share_pct": 55.2,
+    "v4_share_pct": 55.7,
     "v4_only_share_pct": 0.0
+   },
+   {
+    "cna": "Joomla",
+    "published": 590,
+    "v4": 472,
+    "v4_only": 472,
+    "v4_share_pct": 80.0,
+    "v4_only_share_pct": 80.0
+   },
+   {
+    "cna": "EEF",
+    "published": 454,
+    "v4": 454,
+    "v4_only": 454,
+    "v4_share_pct": 100.0,
+    "v4_only_share_pct": 100.0
    },
    {
     "cna": "juniper",
@@ -437,20 +453,20 @@
     "v4_only_share_pct": 0.0
    },
    {
-    "cna": "EEF",
-    "published": 412,
-    "v4": 412,
-    "v4_only": 412,
-    "v4_share_pct": 100.0,
-    "v4_only_share_pct": 100.0
+    "cna": "apache",
+    "published": 2144,
+    "v4": 351,
+    "v4_only": 289,
+    "v4_share_pct": 16.4,
+    "v4_only_share_pct": 13.5
    },
    {
-    "cna": "Joomla",
-    "published": 511,
-    "v4": 393,
-    "v4_only": 393,
-    "v4_share_pct": 76.9,
-    "v4_only_share_pct": 76.9
+    "cna": "CIRCL",
+    "published": 349,
+    "v4": 348,
+    "v4_only": 347,
+    "v4_share_pct": 99.7,
+    "v4_only_share_pct": 99.4
    },
    {
     "cna": "qnap",
@@ -459,106 +475,90 @@
     "v4_only": 347,
     "v4_share_pct": 74.6,
     "v4_only_share_pct": 74.6
-   },
-   {
-    "cna": "apache",
-    "published": 2041,
-    "v4": 343,
-    "v4_only": 282,
-    "v4_share_pct": 16.8,
-    "v4_only_share_pct": 13.8
-   },
-   {
-    "cna": "mongodb",
-    "published": 364,
-    "v4": 320,
-    "v4_only": 2,
-    "v4_share_pct": 87.9,
-    "v4_only_share_pct": 0.5
    }
   ]
  },
  "compare": {
-  "n": 31135,
+  "n": 32312,
   "median_delta": 0.0,
-  "same_band": 21808,
-  "v4_higher": 4846,
-  "v4_lower": 4481,
-  "same_band_pct": 70.0,
+  "same_band": 22643,
+  "v4_higher": 5056,
+  "v4_lower": 4613,
+  "same_band_pct": 70.1,
   "v4_higher_pct": 15.6,
-  "v4_lower_pct": 14.4,
+  "v4_lower_pct": 14.3,
   "bins": [
    {
     "center": -3.0,
     "lo": -10.0,
     "hi": -2.8,
-    "n": 169
+    "n": 173
    },
    {
     "center": -2.5,
     "lo": -2.7,
     "hi": -2.3,
-    "n": 247
+    "n": 260
    },
    {
     "center": -2.0,
     "lo": -2.2,
     "hi": -1.8,
-    "n": 328
+    "n": 339
    },
    {
     "center": -1.5,
     "lo": -1.7,
     "hi": -1.3,
-    "n": 537
+    "n": 551
    },
    {
     "center": -1.0,
     "lo": -1.2,
     "hi": -0.8,
-    "n": 4786
+    "n": 4895
    },
    {
     "center": -0.5,
     "lo": -0.7,
     "hi": -0.3,
-    "n": 6390
+    "n": 6577
    },
    {
     "center": 0.0,
     "lo": -0.2,
     "hi": 0.2,
-    "n": 4129
+    "n": 4294
    },
    {
     "center": 0.5,
     "lo": 0.3,
     "hi": 0.7,
-    "n": 4857
+    "n": 5061
    },
    {
     "center": 1.0,
     "lo": 0.8,
     "hi": 1.2,
-    "n": 4295
+    "n": 4495
    },
    {
     "center": 1.5,
     "lo": 1.3,
     "hi": 1.7,
-    "n": 3511
+    "n": 3709
    },
    {
     "center": 2.0,
     "lo": 1.8,
     "hi": 2.2,
-    "n": 560
+    "n": 587
    },
    {
     "center": 2.5,
     "lo": 2.3,
     "hi": 2.7,
-    "n": 1253
+    "n": 1298
    },
    {
     "center": 3.0,
@@ -571,42 +571,42 @@
   "cnas": [
    {
     "cna": "VulDB",
-    "n": 14258,
+    "n": 14655,
     "median_delta": -0.4,
-    "same_band_pct": 61.0,
-    "v4_higher_pct": 14.4,
+    "same_band_pct": 61.1,
+    "v4_higher_pct": 14.3,
     "v4_lower_pct": 24.6
    },
    {
     "cna": "VulnCheck",
-    "n": 11341,
+    "n": 11991,
     "median_delta": 0.6,
-    "same_band_pct": 77.5,
-    "v4_higher_pct": 16.7,
-    "v4_lower_pct": 5.8
+    "same_band_pct": 77.2,
+    "v4_higher_pct": 17.1,
+    "v4_lower_pct": 5.7
    },
    {
     "cna": "icscert",
-    "n": 837,
+    "n": 838,
     "median_delta": 0.4,
-    "same_band_pct": 82.4,
+    "same_band_pct": 82.5,
     "v4_higher_pct": 12.1,
     "v4_lower_pct": 5.5
    },
    {
     "cna": "siemens",
-    "n": 659,
+    "n": 661,
     "median_delta": 0.1,
-    "same_band_pct": 84.4,
-    "v4_higher_pct": 12.9,
+    "same_band_pct": 84.3,
+    "v4_higher_pct": 13.0,
     "v4_lower_pct": 2.7
    },
    {
     "cna": "jpcert",
-    "n": 507,
+    "n": 516,
     "median_delta": 0.6,
-    "same_band_pct": 85.6,
-    "v4_higher_pct": 9.9,
+    "same_band_pct": 85.9,
+    "v4_higher_pct": 9.7,
     "v4_lower_pct": 4.5
    },
    {
@@ -627,22 +627,22 @@
    },
    {
     "cna": "mongodb",
-    "n": 318,
+    "n": 339,
     "median_delta": 0.6,
-    "same_band_pct": 56.3,
-    "v4_higher_pct": 35.5,
-    "v4_lower_pct": 8.2
+    "same_band_pct": 57.5,
+    "v4_higher_pct": 34.8,
+    "v4_lower_pct": 7.7
    }
   ]
  },
  "headline": {
   "current_year": 2026,
-  "current_month": "2026-11",
-  "v4_share_current_pct": 31.8,
-  "v4_current": 32551,
-  "published_current": 102488,
+  "current_month": "2026-12",
+  "v4_share_current_pct": 32.0,
+  "v4_current": 34241,
+  "published_current": 107086,
   "latest_year": 2025,
   "v4_share_latest_pct": 25.8,
-  "v4_cnas_current": 289
+  "v4_cnas_current": 292
  }
 }

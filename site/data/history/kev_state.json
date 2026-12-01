@@ -11996,6 +11996,28 @@
    "ransom": "Unknown",
    "vendor": "Ruckus Wireless"
   },
+  "CVE-2023-25914": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-25",
+   "desc": "c6200a881055",
+   "due": "2026-11-28",
+   "name": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
+   "notes": "e2279f33ce15",
+   "product": "AK-SM 800A Series",
+   "ransom": "Unknown",
+   "vendor": "Danfoss"
+  },
+  "CVE-2023-25915": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-25",
+   "desc": "63d05b7cf66a",
+   "due": "2026-11-28",
+   "name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
+   "notes": "e7e1e5bf5ff8",
+   "product": "AK-SM 800A Series",
+   "ransom": "Unknown",
+   "vendor": "Danfoss"
+  },
   "CVE-2023-26083": {
    "action": "975dbe03c141",
    "added": "2023-04-07",
@@ -13445,7 +13467,7 @@
    "name": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
    "notes": "303cee15be8a",
    "product": "DiskStation Manager (DSM)",
-   "ransom": "Unknown",
+   "ransom": "Known",
    "vendor": "Synology"
   },
   "CVE-2024-1086": {
@@ -16429,6 +16451,17 @@
    "ransom": "Unknown",
    "vendor": "Broadcom"
   },
+  "CVE-2025-41450": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-25",
+   "desc": "6ad7df505df7",
+   "due": "2026-12-09",
+   "name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
+   "notes": "5d2f25ad44d4",
+   "product": "AK-SM 800A Series",
+   "ransom": "Unknown",
+   "vendor": "Danfoss"
+  },
   "CVE-2025-42599": {
    "action": "f09df147152e",
    "added": "2025-04-28",
@@ -17408,6 +17441,17 @@
    "ransom": "Unknown",
    "vendor": "GPUStack"
   },
+  "CVE-2026-103406": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-25",
+   "desc": "157173bed39c",
+   "due": "2026-11-28",
+   "name": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+   "notes": "3d8d9c6c0f4f",
+   "product": "Juniper Session Smart Conductor and Session Smart Router",
+   "ransom": "Unknown",
+   "vendor": "Hewlett Packard Enterprise (HPE)"
+  },
   "CVE-2026-104286": {
    "action": "ba0d649eb29b",
    "added": "2026-10-01",
@@ -17650,6 +17694,17 @@
    "ransom": "Unknown",
    "vendor": "WordPress"
   },
+  "CVE-2026-120705": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-27",
+   "desc": "4d37979cbd1f",
+   "due": "2026-11-30",
+   "name": "OSGeo GeoServer XML Injection Vulnerability",
+   "notes": "2a7a18dd3ee1",
+   "product": "GeoServer",
+   "ransom": "Unknown",
+   "vendor": "OSGeo"
+  },
   "CVE-2026-123039": {
    "action": "ba0d649eb29b",
    "added": "2026-11-13",
@@ -17705,6 +17760,17 @@
    "ransom": "Unknown",
    "vendor": "Microsoft"
   },
+  "CVE-2026-125160": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-30",
+   "desc": "fbdca5b7b334",
+   "due": "2026-12-14",
+   "name": "TYPO3 CMS Information Disclosure Vulnerability",
+   "notes": "315a84946e20",
+   "product": "TYPO3 CMS",
+   "ransom": "Unknown",
+   "vendor": "TYPO3"
+  },
   "CVE-2026-125350": {
    "action": "ba0d649eb29b",
    "added": "2026-11-10",
@@ -17738,6 +17804,17 @@
    "ransom": "Unknown",
    "vendor": "Ivanti"
   },
+  "CVE-2026-129243": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-27",
+   "desc": "70215447e1a6",
+   "due": "2026-11-30",
+   "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+   "notes": "4fb2c98ec9b0",
+   "product": "GeoServer",
+   "ransom": "Unknown",
+   "vendor": "OSGeo"
+  },
   "CVE-2026-129448": {
    "action": "ba0d649eb29b",
    "added": "2026-11-20",
@@ -17749,6 +17826,116 @@
    "ransom": "Unknown",
    "vendor": "Apache"
   },
+  "CVE-2026-131914": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-24",
+   "desc": "3ffb7ff4ee0c",
+   "due": "2026-11-27",
+   "name": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
+   "notes": "17ff474f8ae8",
+   "product": "AntiCsrf",
+   "ransom": "Unknown",
+   "vendor": "Idunno"
+  },
+  "CVE-2026-132165": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-24",
+   "desc": "f5a28986605e",
+   "due": "2026-11-27",
+   "name": "Drupal Core Remote Code Execution Vulnerability",
+   "notes": "89e462e702c1",
+   "product": "Core",
+   "ransom": "Unknown",
+   "vendor": "Drupal"
+  },
+  "CVE-2026-132224": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-24",
+   "desc": "bada132b4332",
+   "due": "2026-11-27",
+   "name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
+   "notes": "5409b58c558e",
+   "product": "Web Experimentation",
+   "ransom": "Unknown",
+   "vendor": "Optimizely"
+  },
+  "CVE-2026-133275": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-25",
+   "desc": "665671e62276",
+   "due": "2026-11-28",
+   "name": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "notes": "cbf8c1532f31",
+   "product": "MiCollab",
+   "ransom": "Unknown",
+   "vendor": "Mitel"
+  },
+  "CVE-2026-133303": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-25",
+   "desc": "f6d483c9978d",
+   "due": "2026-11-28",
+   "name": "Mitel MiCollab XML Injection Vulnerability",
+   "notes": "1812b3b5f166",
+   "product": "MiCollab",
+   "ransom": "Unknown",
+   "vendor": "Mitel"
+  },
+  "CVE-2026-133311": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-25",
+   "desc": "d79c7c4dece1",
+   "due": "2026-12-09",
+   "name": "Mitel MiCollab Weak Authentication Vulnerability",
+   "notes": "0cf4abafb537",
+   "product": "MiCollab",
+   "ransom": "Unknown",
+   "vendor": "Mitel"
+  },
+  "CVE-2026-133323": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-25",
+   "desc": "94e55481c9b2",
+   "due": "2026-11-28",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "notes": "2de28820ad3f",
+   "product": "MiCollab",
+   "ransom": "Unknown",
+   "vendor": "Mitel"
+  },
+  "CVE-2026-133324": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-25",
+   "desc": "8158f7f7b21b",
+   "due": "2026-11-28",
+   "name": "Mitel MiCollab Not Failing Securely Vulnerability",
+   "notes": "0bc66ded248d",
+   "product": "MiCollab",
+   "ransom": "Unknown",
+   "vendor": "Mitel"
+  },
+  "CVE-2026-133469": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-25",
+   "desc": "45cfc9086ac2",
+   "due": "2026-11-28",
+   "name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+   "notes": "06400d9bfe22",
+   "product": "Xen Orchestra",
+   "ransom": "Unknown",
+   "vendor": "Vates"
+  },
+  "CVE-2026-133968": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-23",
+   "desc": "7dd1aa269a69",
+   "due": "2026-11-26",
+   "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
+   "notes": "277fc782fec1",
+   "product": "MONAI Label",
+   "ransom": "Unknown",
+   "vendor": "Project MONAI"
+  },
   "CVE-2026-1340": {
    "action": "f09df147152e",
    "added": "2026-04-08",
@@ -17759,6 +17946,28 @@
    "product": "Endpoint Manager Mobile (EPMM)",
    "ransom": "Unknown",
    "vendor": "Ivanti"
+  },
+  "CVE-2026-134624": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-23",
+   "desc": "dd166c035db3",
+   "due": "2026-11-26",
+   "name": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
+   "notes": "efd43fa9dba0",
+   "product": "MailAssure",
+   "ransom": "Unknown",
+   "vendor": "N-able"
+  },
+  "CVE-2026-136716": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-27",
+   "desc": "84e35d3059cc",
+   "due": "2026-11-30",
+   "name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+   "notes": "3968877e151b",
+   "product": "Core",
+   "ransom": "Unknown",
+   "vendor": "Drupal"
   },
   "CVE-2026-15409": {
    "action": "ba0d649eb29b",
@@ -19025,6 +19234,17 @@
    "ransom": "Unknown",
    "vendor": "WordPress"
   },
+  "CVE-2026-61500": {
+   "action": "ba0d649eb29b",
+   "added": "2026-11-30",
+   "desc": "fa1d78efaead",
+   "due": "2026-12-03",
+   "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+   "notes": "f4aacef686ad",
+   "product": "HTTP File Server (HFS)",
+   "ransom": "Unknown",
+   "vendor": "Rejetto"
+  },
   "CVE-2026-63030": {
    "action": "ba0d649eb29b",
    "added": "2026-07-21",
@@ -19697,7 +19917,7 @@
    "vendor": "GitLab"
   }
  },
- "last_observed": "2026-11-23",
+ "last_observed": "2026-12-01",
  "removed": {
   "CVE-2021-4043": {
    "added": "2024-09-30",
