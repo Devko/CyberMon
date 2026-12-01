@@ -580,6 +580,102 @@ rows. Original entry:
   nothing is drawn before monitoring began, and the page says which
   histories start when.
 
+## Probed 2026-11-09 — security reports to open-source projects
+
+### Report Load — what open-source security inboxes receive
+- **Origin:** the owner's idea (2026-11-09): measure the effort and false
+  positives that AI-generated security reports cause open-source projects.
+  The probe narrowed it. Whether a report was AI-written cannot be seen from
+  outside, and no project publishes hours. What can be counted: how reports
+  were closed at the one large project that discloses all of them (curl),
+  which of those curl itself labeled AI slop, how many valid reports other
+  programs resolved, and what maintainers wrote in their security policies.
+- **Thesis (provisional):** at curl the rejected reports came first and the
+  valid ones followed. The resolved share of curl's reports fell to 3.8% in
+  2025 Q4; in 2026 Q2–Q3, after the bounty ended, volume stayed high and the
+  resolved share was 22.4% and 30.7%. curl-assigned CVEs: 9 in all of 2025,
+  46 in 2026 Q1–Q3 (cvelistV5, 2026-10-03). HackerOne's stated reason for
+  pausing the Internet Bug Bounty (effective 2026-03-27, its policy page) is
+  discovery outpacing remediation, a problem with valid reports, not junk.
+- **Signals (probe numbers):**
+  1. *curl's outcome mix per quarter*, 2025 Q1 onward. Reports / resolved:
+     2025 Q1 15/2, Q2 31/3, Q3 52/3, Q4 79/3; 2026 Q1 62/4, Q2 116/26,
+     Q3 101/31, Q4 to Nov 9 65/15. All 687 curl entries: not-applicable 282,
+     informative 222, resolved 163, duplicate 12, spam 8.
+  2. *Reports curl labeled AI slop*: Stenberg's gist (49 HackerOne links,
+     updated 2026-10-28). All 49 match the hacktivity pull: not-applicable 42,
+     spam 6, informative 1. 37 of curl's 166 rejected 2025 reports (22%).
+     The list ends in 2026 Q1 with the bounty, and its header says other
+     suspicious reports are left out: a lower bound, never "the AI share".
+  3. *Valid reports per program per year* (resolved or bounty-awarded
+     entries, listed even when undisclosed), 2025 → 2026 to date: Nextcloud
+     178 → 370, curl 11 → 76, Node.js 16 → 63, Rails 10 → 25, phpBB 1 → 23,
+     Django 7 → 15, RubyGems 3 → 10, Ruby 7 → 6, Kubernetes 20 → 15, IBB
+     33 → 0. Compare each program only with itself.
+  4. *Policy clauses*: module 30's universe, SECURITY.md at the repo root,
+     `.github/` or `docs/`, or inherited from the owner's `.github` repo.
+     972 packages on GitHub (867 repos); 477 have a policy; 17 mention AI
+     (npm 0, PyPI 8, crates 5, RubyGems 4). Dated by the first commit whose
+     text matches: 14 of 15 policy files dated, the earliest 2025-06-30
+     (diff-lcs), the other 13 in 2026. Stances differ: most reject fully
+     AI-generated reports; fastapi/typer, rustls and pydantic ask for
+     disclosure or a human check; puma added "AI reports are welcome"
+     on 2026-10-30. A stance column needs a written coding rule first.
+  5. *Program state* (HackerOne `submission_state`, read 2026-11-09): IBB,
+     Django, phpBB and ownCloud paused; nodejs-ecosystem disabled; curl open
+     without a bounty. A snapshot only; keep it as a collector (the CNA
+     roster pattern). Dated history may come from
+     `hackerone.com/<handle>/policy_versions` (not probed).
+- **Sources:** HackerOne's public GraphQL endpoint
+  (`https://hackerone.com/graphql`, no login):
+  `search(index: CompleteHacktivityReportIndex, query_string:
+  "team_handle:<h>")` with `submitted_at disclosed disclosed_at
+  latest_disclosable_action report { substate } team { handle }`, and
+  `team(handle:) { submission_state offers_bounties }`. `robots.txt` on
+  hackerone.com allows everything; the general and community terms have no
+  clause against automated reads of public pages (community terms A.3.3
+  forbid bypassing access controls, which this does not). It is not the
+  documented API (`api.hackerone.com` needs a token), so the schema can
+  change without notice. GitHub GraphQL with the pipeline token for policy
+  files. cvelistV5 (already ingested) for curl-assigned CVEs. The gist has
+  no license: publish counts and a link, never its text.
+- **Landmines found:**
+  - `query_string: "team:curl"` matches the team *name*; the handle filter
+    is `team_handle:`. `team_handle:nodejs` also returns nodejs-ecosystem
+    entries, so filter on `team.handle` after the fetch.
+  - Hacktivity shows an undisclosed report only once it is resolved or
+    paid (`BugResolved` / `BountyAwarded`). Rejected reports appear only if
+    the program discloses them, so the rejected share is measurable at curl
+    alone. Everywhere else hacktivity is a count of valid reports, never a
+    denominator.
+  - curl's complete disclosure starts in 2025: the median submit-to-disclose
+    lag for rejected reports is 22 days for 2024 submissions, 1 day for 2025
+    and 2 days for 2026, and its 2019–2020 rejections were disclosed in a
+    2021 batch. Earlier quarters are a partial sample; the series starts
+    2025 Q1.
+  - `cve_ids` on a hacktivity entry lists CVEs the report *mentions*
+    (2013-era ones, and 84 rejected reports carry some), not CVEs it
+    produced. Join to cvelistV5 by assigner instead.
+  - `substate` is the report's current state and can change; snapshot it
+    each run.
+- **What it cannot say:** how many reports were AI-written; maintainer
+  hours; anything about projects outside HackerOne or outside module 30's
+  list. Effort figures (Stenberg's estimates) stay in prose, with a test that
+  keeps them out of the payload, as in module 21.
+- **Not checked:** per-report fields such as `report_tags` and
+  `intake_agent_closed` (the session's permission check stopped per-report
+  reads, and the module would publish counts only); `policy_versions`;
+  Google's open-source VRP status; why Nextcloud's valid reports doubled
+  (nothing labels them).
+- **Feasibility:** medium. Two fetchers (HackerOne GraphQL, GitHub policy
+  files), one committed history CSV (policy clauses plus program states),
+  module 30's universe and cvelistV5 reused. Main risk: the undocumented
+  GraphQL schema; pin the query in a fixture test and fail loudly when a
+  field disappears. Keep it apart from module 22: that page is about who is
+  credited; this one is about what arrives in the inbox.
+- **Declined:** a headline "AI false-positive rate"; hours as data; storing
+  or publishing report text.
+
 ## Fresh candidates — probed 2026-07-18
 
 Six ideas probed live this round (every endpoint fetched, not taken from
