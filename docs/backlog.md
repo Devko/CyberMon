@@ -89,6 +89,55 @@ verified and either disclosed in the page copy or left as the owner's call.
   now ranked among ecosystems with 1,000+ advisories, so GitHub Actions
   (14 of 55) no longer trips it.
 
+## Maintenance — retroactive CVE assignments (red nightlies 2026-11-24..12-01)
+
+Every nightly from 2026-11-24 to 12-01 failed the claims audit (nine
+claims); nothing deployed. Two causes:
+
+- **Exploit-DB's 2026-11-23 batch** updated 2,920 entries and added 2,841
+  CVE links. 1,983 of the linked CVEs are VulnCheck's: ids with an old year
+  (CVE-2019-25605) reserved and published in 2025–26 for years-old
+  exploits. The 2025 time-to-PoC cohort went from 197 CVEs at +38 days to
+  651 at −1,545, and 2026 from 124 at +41 to 1,683 at −2,290. The same
+  records inflated 2025 exploit coverage and quadrupled the AI Credits
+  baseline's exploit-corpus rate (vendor expected 8.5 → 33.9).
+- **Drift:** EPSS scores of 11-25 lifted 11,819 CVEs over 1% under the same
+  model label (931 of them from the batch), and Critical-rated CVEs under
+  1% fell from 65.5% to 55.6%. The vendor person-credit share reached 56.8%.
+
+**Decision (2026-12-01):** `metrics.is_retroactive_record` — the id was
+reserved two or more calendar years after the year it carries
+(`RETROACTIVE_RESERVATION_GAP_YEARS`, after `ADP_LEGACY_GAP_YEARS`). Such
+records leave the time-to-PoC hero and arming series (counted in
+`hero.matched.retroactive_cves`, 2,683 on 12-01), both sides of the
+coverage chart (`coverage.retroactive_excluded`, 3,631 in 2025) and the AI
+Credits baseline. The test reads only the record's own dates, never the
+exploit date. Copy rewritten with guards: exploits headline and home card
+("after the CVE record" since 2022, was "two weeks or more"), cohort sizes
+("one to four hundred"), critical vs medium coverage ("more than five
+times", was ten; now ×9.4), EPSS ("More than half", was "more than six in
+ten"), vendor credits ("more than half", was "four or five in ten").
+
+Declined:
+- **Keep the hero raw and rewrite the copy around it.** The 2025 and 2026
+  medians would then measure a CNA's cataloguing campaign. The arming
+  docstring already called such gaps "a cataloguing event, not a fast one".
+- **Publication year minus id year ≥ 2** (no new field needed). It also
+  drops ~7,750 ids reserved on time and published years later (MITRE, Red
+  Hat, IBM; 629 with Exploit-DB entries) and shrinks the 2020 cohort from
+  652 to 465. Cutoffs of 3 or 4 let VulnCheck's two-year backfills through:
+  2025 median 2–3 days, medium coverage 0.46% against "half a percent".
+- **Reserved later than the id year at all (gap ≥ 1).** Catches January
+  reservations of last year's ids for December disclosures, weeks apart.
+- **An assigner list (VulnCheck).** MITRE, VulDB and the Linux CNA assign
+  retroactively too, and a name list goes stale silently.
+
+Thin margins to watch: 2021's median is 1 day (no claim rests on it since
+the "Since 2021 … positive" sentence was cut); 2022 sits at 7 and 2025 at 8
+days against the "after the record" floor of 0; the 2021 cohort is 388
+against the 450 ceiling. Pre-existing, not from this change: the January
+rehearsal fails `check_patch_tuesday_multiple` on committed data too.
+
 ## Maintenance — one upstream outage costs the whole night — RESOLVED
 
 Filed and fixed 2026-08-30, after abuse.ch served `503 certificate has expired`

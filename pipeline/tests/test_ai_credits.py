@@ -427,3 +427,16 @@ def test_contract_rejects_inconsistent_output(mutate):
     mutate(obj)
     with pytest.raises(ContractViolation):
         contract.validate("ai_credits.json", obj)
+
+
+def test_baseline_leaves_out_retroactive_records():
+    # A VulnCheck record for a 2019 exploit, published 2026, credits the
+    # exploit's author and is listed in an exploit corpus by construction.
+    col = _collector()
+    col(CveFacts(cve_id="CVE-2019-25605", state="PUBLISHED", year=2026,
+                 cna="VulnCheck", date_published="2026-03-01",
+                 date_reserved="2026-02-20"),
+        _record(("Exploit Author", "finder")))
+    obj = acm.build_ai_credits(col, GENERATED_AT)
+    assert obj["baseline"]["credited"] == 5          # unchanged
+    assert obj["coverage"][0]["with_credits"] == 6   # still a credited record

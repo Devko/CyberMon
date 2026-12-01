@@ -94,30 +94,27 @@ def _judged_medians(d: dict) -> dict[int, float]:
                                      min_n=CURRENT_COHORT_MIN_N)}
 
 
-def check_two_weeks_or_more_since_2022(d: dict) -> None:
+def check_after_the_record_since_2022(d: dict) -> None:
     _require_exploit_dated_clock(d)
     # editorial.js (exploits.html hero): headline "Since 2022, the median
-    # first public exploit has come two weeks or more after the CVE record."
-    # and caption "Since 2021 the median has been positive." (2026-10-03:
-    # 2021-2026 medians 8, 20, 15.5, 166.5, 38, 41 days; the thin margin is
-    # 2023's 15.5 against 14. A late Exploit-DB entry for an old CVE adds a
-    # long gap, so a complete year's median mostly moves up.) The caption
-    # repeated the headline's "since 2022 ... two weeks or more" until
-    # 2026-11-04.
+    # first public exploit has come after the CVE record." Every judged
+    # median since 2022 above zero. (2026-12-01, retroactive ids left out:
+    # 2022-2026 medians 7, 20, 132.5, 8, 37.5 days; 2021 sits at 1.)
+    # Until 2026-12-01 the headline said "two weeks or more" and the caption
+    # "Since 2021 the median has been positive" (10-03: 2021-2026 at 8, 20,
+    # 15.5, 166.5, 38, 41). Exploit-DB's 2026-11-23 batch linked about
+    # 2,800 CVEs; the ones with on-time ids put 2022 at 7 and 2025 at 8
+    # days, and 2021 at 1.
     medians = _judged_medians(d)
-    recent = {y: m for y, m in medians.items() if y >= 2021}
-    assert len([y for y in recent if y < GENERATION_YEAR]) >= 4, (
-        f"too few complete years since 2021 to judge: {sorted(recent)}")
-    assert all(m > 0 for m in recent.values()), (
-        f"'Since 2021 the median has been positive' vs "
-        f"{sorted(recent.items())}")
-    since_2022 = {y: m for y, m in recent.items() if y >= 2022}
+    since_2022 = {y: m for y, m in medians.items() if y >= 2022}
+    assert len([y for y in since_2022 if y < GENERATION_YEAR]) >= 4, (
+        f"too few complete years since 2022 to judge: {sorted(since_2022)}")
     for y, m in sorted(since_2022.items()):
-        claims_support.record(m, lo=14, unit="days", note=str(y))
-    assert all(m >= 14 for m in since_2022.values()), (
-        f"'since 2022 it has been two weeks or more' needs every judged "
-        f"median since 2022 at 14 days or more; data says "
-        f"{sorted(since_2022.items())}")
+        claims_support.record(m, lo=0, unit="days", note=str(y))
+    assert all(m > 0 for m in since_2022.values()), (
+        f"'Since 2022, the median first public exploit has come after the "
+        f"CVE record' needs every judged median since 2022 above zero; data "
+        f"says {sorted(since_2022.items())}")
 
 
 def check_only_2024_above_three_months(d: dict) -> None:
@@ -222,8 +219,12 @@ def check_overwhelming_majority_uncovered(d: dict) -> None:
 
 def check_criticals_several_times_middle(d: dict) -> None:
     # editorial.js (exploits.html #3): "Critical-rated records have it at
-    # more than ten times the rate of medium-rated records". (Live 2026-07:
-    # 8.3% vs 1.0%; 2026-09-23: 5.0% vs 0.3%; 2026-11-04: 5.01% vs 0.30%.)
+    # more than five times the rate of medium-rated records". (Live 2026-07:
+    # 8.3% vs 1.0%; 2026-09-23: 5.0% vs 0.3%; 2026-11-04: 5.01% vs 0.30%;
+    # 2026-12-01, retroactive ids left out: 3.36% vs 0.36%, x9.4.) Was
+    # "more than ten times" until 2026-12-01: retroactive ids made 138 of
+    # the 268 critical-rated records with exploit code and 70 of the 152
+    # medium-rated ones, so leaving them out lowers the critical bar more.
     # Exact counts, not the published one-decimal pct: the 2026 records
     # give medium about 0.07%, which rounds to 0.1 and would read as 0.0
     # if it fell below 0.05.
@@ -233,9 +234,10 @@ def check_criticals_several_times_middle(d: dict) -> None:
     assert critical and medium, "both buckets must survive the min-n gate"
     assert medium["with_poc"] > 0, "middle-bucket coverage vanished entirely"
     ratio = _coverage_pct(critical) / _coverage_pct(medium)
-    assert ratio > 10, (
-        f"'more than ten times the rate of medium-rated records' needs "
-        f"the critical/medium coverage ratio above 10; data says "
+    claims_support.record(ratio, lo=5, unit="x")
+    assert ratio > 5, (
+        f"'more than five times the rate of medium-rated records' needs "
+        f"the critical/medium coverage ratio above 5; data says "
         f"{_coverage_pct(critical):.2f}% vs {_coverage_pct(medium):.2f}% "
         f"(x{ratio:.1f})"
     )
@@ -295,14 +297,20 @@ def check_few_percent_ever_get_a_poc(d: dict) -> None:
 
 def check_newest_cohorts_are_a_few_hundred(d: dict) -> None:
     _require_exploit_dated_clock(d)
-    # editorial.js (exploits.html hero): "Read those newest years with
-    # care: one to three hundred CVEs each". (2026-09-21: 2021-2025
-    # cohorts run 154-270 CVEs against 2,000+ in the late 2000s.)
+    # editorial.js (exploits.html hero): "The cohorts since 2021 hold one
+    # to four hundred CVEs each", against 2,000+ in the late 2000s. Was
+    # "one to three hundred" (100-349) until 2026-12-01, when Exploit-DB's
+    # 11-23 batch took 2021-2025 from 154-270 CVEs (09-21) to 190-388. The
+    # floor stays at 100 because 2026 joins the complete years in January
+    # with about 140 (136 on 12-01).
     recent = [r for r in d["hero"]["years"]
               if 2021 <= r["year"] < GENERATION_YEAR]
     assert recent, "no complete years since 2021"
-    assert all(100 <= r["n"] < 350 for r in recent), (
-        f"'one to three hundred CVEs each' vs "
+    for r in recent:
+        claims_support.record(r["n"], lo=100, hi=450, unit="CVEs",
+                              note=str(r["year"]))
+    assert all(100 <= r["n"] < 450 for r in recent), (
+        f"'one to four hundred CVEs each' vs "
         f"{[(r['year'], r['n']) for r in recent]}"
     )
 
@@ -322,20 +330,15 @@ def check_channel_thinned(d: dict) -> None:
 
 CLAIMS = [
     (
-        "one to three hundred CVEs each",
+        "one to four hundred CVEs each",
         "time_to_poc.json",
         check_newest_cohorts_are_a_few_hundred,
     ),
     (
-        "Since 2022, the median first public exploit has come two weeks or "
-        "more after the CVE record.",
+        "Since 2022, the median first public exploit has come after the CVE "
+        "record.",
         "time_to_poc.json",
-        check_two_weeks_or_more_since_2022,
-    ),
-    (
-        "Since 2021 the median has been positive.",
-        "time_to_poc.json",
-        check_two_weeks_or_more_since_2022,
+        check_after_the_record_since_2022,
     ),
     (
         "Only the 2024 cohort has a median above three months.",
@@ -380,7 +383,7 @@ CLAIMS = [
         check_overwhelming_majority_uncovered,
     ),
     (
-        "Critical-rated records have it at more than ten times the rate of "
+        "Critical-rated records have it at more than five times the rate of "
         "medium-rated records",
         "time_to_poc.json",
         check_criticals_several_times_middle,

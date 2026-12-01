@@ -491,16 +491,18 @@ def check_top5_about_half_since_2021(d: dict) -> None:
 # and test_claims_calendar.py on 2026-10-03.
 
 
-def check_exploit_two_weeks_or_more_since_2022(d: dict) -> None:
-    # 2022-2026 medians 20 15.5 166.5 38 41 days (2026-10-03). The current
-    # year counts once it holds 100 dated CVEs: before that a few weeks of
+def check_exploit_after_the_cve_since_2022(d: dict) -> None:
+    # 2022-2026 medians 7 20 132.5 8 37.5 days (2026-12-01, retroactive ids
+    # left out; test_claims_poc.check_after_the_record_since_2022 has the
+    # history). Was "two weeks or more" until 2026-12-01. The current year
+    # counts once it holds 100 dated CVEs: before that a few weeks of
     # records, each with only days to attract code, set the median.
     rows = [r for r in d["hero"]["years"] if r["year"] >= 2022
             and claims_support.judged(r["year"], r["n"], min_n=100)]
     for r in rows:
-        claims_support.record(r["median_days"], lo=14, unit="days",
+        claims_support.record(r["median_days"], lo=0, unit="days",
                               note=str(r["year"]))
-    assert len(rows) >= 4 and all(r["median_days"] >= 14 for r in rows), \
+    assert len(rows) >= 4 and all(r["median_days"] > 0 for r in rows), \
         [(r["year"], r["median_days"]) for r in rows]
 
 
@@ -718,8 +720,8 @@ CLAIMS = [
      "cna_concentration.json", check_hundreds_of_cnas),
     ("since 2021 the five largest have issued about half",
      "cna_concentration.json", check_top5_about_half_since_2021),
-    ("Since 2022 the median public exploit has appeared two weeks or more after the CVE.",
-     "time_to_poc.json", check_exploit_two_weeks_or_more_since_2022),
+    ("Since 2022 the median public exploit has appeared after the CVE.",
+     "time_to_poc.json", check_exploit_after_the_cve_since_2022),
     ("CNAs change CVSS scores on published CVE records, mostly by adding a missing score.",
      "rescore_log.json", check_rescores_mostly_first_scores),
     ("CNA score changes (mostly first scores on existing records)",

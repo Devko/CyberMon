@@ -20,6 +20,11 @@ Module-specific rules beyond the shared helpers:
   disagrees with the dates it summarizes is a verdict nothing backs.
   ``arming.min_n`` is optional only because editions published before
   it existed lack it; when present every charted row must meet it.
+* ``hero.matched.retroactive_cves`` and ``coverage.retroactive_excluded``
+  (retroactively assigned records left out of the clock and the coverage
+  denominators) are optional for editions before 2026-12-01; when
+  present, the retroactive count is part of ``matched_cves`` and the
+  charted years can never hold more than the remainder.
 """
 from __future__ import annotations
 
@@ -83,6 +88,12 @@ def _validate_time_to_poc(obj: Any) -> None:
         _fail("time_to_poc.hero.matched",
               f"matched_cves ({m}) + unmatched_cves ({um}) must equal "
               f"dated_cves ({dated})")
+    retro = matched.get("retroactive_cves") if isinstance(matched, dict)         else None
+    if retro is not None:
+        _check_int(retro, "time_to_poc.hero.matched.retroactive_cves")
+        if retro > m:
+            _fail("time_to_poc.hero.matched.retroactive_cves",
+                  f"cannot exceed matched_cves ({m})")
 
     years = _check_list(_get(hero, "years", "time_to_poc.hero"),
                         "time_to_poc.hero.years")
@@ -103,6 +114,10 @@ def _validate_time_to_poc(obj: Any) -> None:
     _check_sorted(seen_years, "time_to_poc.hero.years")
     if len(set(seen_years)) != len(seen_years):
         _fail("time_to_poc.hero.years", "duplicate years")
+    if retro is not None and sum(r["n"] for r in years) > m - retro:
+        _fail("time_to_poc.hero.years",
+              f"charted n ({sum(r['n'] for r in years)}) exceeds the "
+              f"non-retroactive matched CVEs ({m - retro})")
 
     headline = _get(hero, "headline", "time_to_poc.hero")
     _check_int(_get(headline, "latest_year", "time_to_poc.hero.headline"),
@@ -216,6 +231,9 @@ def _validate_time_to_poc(obj: Any) -> None:
     cov = _get(obj, "coverage", "time_to_poc")
     _check_int(_get(cov, "window_year", "time_to_poc.coverage"),
                "time_to_poc.coverage.window_year", minimum=1990)
+    if isinstance(cov, dict) and "retroactive_excluded" in cov:
+        _check_int(cov["retroactive_excluded"],
+                   "time_to_poc.coverage.retroactive_excluded")
     buckets = _check_list(_get(cov, "buckets", "time_to_poc.coverage"),
                           "time_to_poc.coverage.buckets")
     labels = []

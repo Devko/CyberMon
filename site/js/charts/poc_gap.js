@@ -44,6 +44,8 @@ export function render(slots, data) {
         dated: fmtInt(m.dated_cves),
         matched: fmtInt(m.matched_cves),
         unmatched: fmtInt(m.unmatched_cves),
+        // editions before 2026-12-01 carry no retroactive count: none left out
+        retroactive: fmtInt(m.retroactive_cves || 0),
       });
     } else {
       noteEl.remove(); // never show a template with holes in it

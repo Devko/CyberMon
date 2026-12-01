@@ -38,8 +38,10 @@ and the AI cohorts are far younger than the baseline (``profile`` carries
 each population's share published in the last 90 days so the page can show
 that). The comparison is descriptive — not adjusted for publication age,
 target mix or crediting practice.
-``baseline`` publishes the same funnel for *every* credit-carrying CVE over
-the same window so the page compares like with like.
+``baseline`` publishes the same funnel for every credit-carrying CVE over
+the same window so the page compares like with like, retroactively assigned
+records excepted (metrics.is_retroactive_record): they are created from
+old exploits, so their exploit-corpus rate is not a baseline for anything.
 
 **Three more cuts ride the same rows.** ``weaknesses`` buckets each CVE's
 first-listed CWE into the committed families in ``ai_credits_data`` for
@@ -73,7 +75,8 @@ from .ai_credits_data import (CLAIMS, FINDERS, GROUPS, KINDS, TIERS,
                               WEAKNESS_KEYS, WEAKNESS_LABELS, classify,
                               counts_toward_headline, kind_of, stronger,
                               weakness_family)
-from .metrics import CveFacts, _pct, _r1, severity_bucket
+from .metrics import (CveFacts, _pct, _r1, is_retroactive_record,
+                      severity_bucket)
 
 COVERAGE_FROM_YEAR = 2018   # credits are near-absent from records before it
 TOP_CNAS = 3
@@ -202,7 +205,14 @@ class CreditCollector:
             epss_pctile=self.epss_percentiles.get(facts.cve_id),
             in_kev=facts.cve_id in self.kev_ids,
             has_poc=facts.cve_id in self.poc_ids)
-        self.credited.append(traits)
+        # The baseline compares AI-credited CVEs with other new records.
+        # A retroactive record (metrics.is_retroactive_record) credits the
+        # author of an old exploit it was created from, so it is listed in
+        # an exploit corpus by construction: about 2,000 such records
+        # quadrupled the baseline's exploit-corpus rate after Exploit-DB's
+        # 2026-11-23 batch. They stay out of the baseline.
+        if not is_retroactive_record(facts.cve_id, facts.date_reserved):
+            self.credited.append(traits)
         found: dict[str, str] = {}
         roles: dict[str, set[str]] = {}
         for text, role in credits:

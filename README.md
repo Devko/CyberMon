@@ -355,7 +355,7 @@ stage `pipeline/cna_roster.py`.
 
 ### 19 · Time to PoC — [exploits.html](https://cybermon.einblick.dev/exploits.html)
 
-*Since 2022 the median public exploit has appeared two weeks or more after the CVE.*
+*Since 2022 the median public exploit has appeared after the CVE.*
 
 Three charts joining public exploit trackers to the CVE corpus:
 

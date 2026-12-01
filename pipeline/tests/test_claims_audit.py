@@ -127,13 +127,18 @@ def check_inflation_2020_2025(d: dict) -> None:
 
 
 def check_epss_disconnect(d: dict) -> None:
-    # editorial.js (score vs. reality): "more than six in ten
-    # Critical-rated CVEs carry less than a 1% probability of exploitation"
+    # editorial.js (score vs. reality): "More than half of Critical-rated
+    # CVEs carry less than a 1% probability of exploitation". Was "More
+    # than six in ten" (60-70%) until 2026-12-01: the share sat at 65.3-65.5%
+    # through November, then EPSS scores of 2026-11-25 lifted 11,819 CVEs
+    # over 1% under the same model label (v2026.06.15; 931 of them newly
+    # linked in Exploit-DB) and it fell to 55.6-55.8%. Above 70% "more than
+    # half" would understate it.
     pct = d["headline"]["pct_critical_epss_below_1pct"]
-    claims_support.record(pct, lo=60, hi=70, unit="%")
-    assert 60 < pct <= 70, (
-        f"'six in ten Critical-rated CVEs carry less than a 1% probability' "
-        f"claims ~60%; data says {pct}%"
+    claims_support.record(pct, lo=50, hi=70, unit="%")
+    assert 50 < pct <= 70, (
+        f"'More than half of Critical-rated CVEs carry less than a 1% "
+        f"probability' needs 50-70%; data says {pct}%"
     )
 
 
@@ -558,7 +563,7 @@ CLAIMS = [
         check_inflation_2020_2025,
     ),
     (
-        "more than six in ten Critical-rated CVEs carry less than a 1% probability of exploitation",
+        "More than half of Critical-rated CVEs carry less than a 1% probability of exploitation",
         "score_vs_reality.json",
         check_epss_disconnect,
     ),

@@ -12,10 +12,11 @@ GENERATED_AT = "2026-07-09T00:00:00Z"
 
 
 def _facts(cve_id: str, date_published: str | None, year: int,
-           score: float | None = None, state: str = "PUBLISHED") -> CveFacts:
+           score: float | None = None, state: str = "PUBLISHED",
+           reserved: str | None = None) -> CveFacts:
     return CveFacts(cve_id=cve_id, state=state, year=year, cna="fixture",
                     cna_scores={} if score is None else {"v3": score},
-                    date_published=date_published)
+                    date_published=date_published, date_reserved=reserved)
 
 
 def _poc(edb_dates=None, msf_dates=None, nuclei=(), msf_other=(),
@@ -93,7 +94,8 @@ def test_undated_and_uncorpused_cves_count_as_unmatched():
                           "CVE-2099-0001": "2099-01-01"})
     out = _build([_facts("CVE-2020-0001", "2020-01-01", 2020)], poc)
     assert out["hero"]["matched"] == {"dated_cves": 2, "matched_cves": 1,
-                                     "unmatched_cves": 1}
+                                     "unmatched_cves": 1,
+                                     "retroactive_cves": 0}
 
 
 def test_rejected_record_still_joins_like_the_kev_precedent():
@@ -338,3 +340,56 @@ def test_contract_tolerates_editions_without_arming_min_n():
     obj = _two_cohorts()
     del obj["arming"]["min_n"]  # an edition published before the field
     contracts.validate("time_to_poc.json", obj)
+
+
+# ------------------------------------------- retroactive CVE assignments
+# CVE-2019-25605 is a real VulnCheck record: a 2019 Exploit-DB entry given
+# a 2019-vintage id, reserved and published in 2026. The rule itself
+# (metrics.is_retroactive_record) is tested in test_metrics.py; these check
+# what the joins do with its verdict.
+
+def _retro_case():
+    poc = _poc(edb_dates={"CVE-2019-25605": "2019-05-28",
+                          "CVE-2026-1000": "2026-03-01"})
+    facts = [_facts("CVE-2019-25605", "2026-01-10", 2026, score=9.8,
+                    reserved="2026-01-08"),
+             _facts("CVE-2026-1000", "2026-02-01", 2026, score=9.8,
+                    reserved="2026-01-20")]
+    return facts, poc
+
+
+def test_retroactive_record_is_matched_but_not_charted():
+    facts, poc = _retro_case()
+    out = _build(facts, poc)
+    assert out["hero"]["matched"] == {"dated_cves": 2, "matched_cves": 2,
+                                      "unmatched_cves": 0,
+                                      "retroactive_cves": 1}
+    [row] = out["hero"]["years"]
+    assert (row["year"], row["n"], row["median_days"]) == (2026, 1, 28.0)
+
+
+def test_retroactive_record_leaves_coverage_numerator_and_denominator():
+    poc = _poc(edb_dates={"CVE-2019-25605": "2019-05-28",
+                          "CVE-2025-1000": "2025-03-01"})
+    facts = [_facts("CVE-2019-25605", "2025-06-10", 2025, score=9.8,
+                    reserved="2025-06-01"),
+             _facts("CVE-2025-1000", "2025-02-01", 2025, score=9.8),
+             _facts("CVE-2025-1001", "2025-02-01", 2025, score=9.8)]
+    out = _build(facts, poc)
+    cov = out["coverage"]
+    assert cov["retroactive_excluded"] == 1
+    [row] = cov["buckets"]
+    assert (row["total"], row["with_poc"]) == (2, 1)
+
+
+def test_contract_bounds_the_retroactive_count():
+    from pipeline.contracts import ContractViolation, validate
+    facts, poc = _retro_case()
+    out = _build(facts, poc, generated_at="2026-12-01T00:00:00Z")
+    validate("time_to_poc.json", out)
+    out["hero"]["matched"]["retroactive_cves"] = 3   # > matched_cves
+    with pytest.raises(ContractViolation, match="retroactive_cves"):
+        validate("time_to_poc.json", out)
+    out["hero"]["matched"]["retroactive_cves"] = 2   # years now overfull
+    with pytest.raises(ContractViolation, match="non-retroactive"):
+        validate("time_to_poc.json", out)

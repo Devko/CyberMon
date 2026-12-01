@@ -2201,7 +2201,7 @@ Validator: `pipeline/roster_contracts.py` (registered into
 {
   "generated_at": "...",
   "hero": {
-    "matched": {"dated_cves": 25086, "matched_cves": 25043, "unmatched_cves": 43},
+    "matched": {"dated_cves": 27932, "matched_cves": 27889, "unmatched_cves": 43, "retroactive_cves": 2683},
     "years": [
       {"year": 2025, "n": 197, "median_days": 38.0, "p25_days": 7.0, "p75_days": 127.0, "pct_negative": 4.1, "pct_within_week": 25.9}
     ],
@@ -2218,6 +2218,7 @@ Validator: `pipeline/roster_contracts.py` (registered into
   },
   "coverage": {
     "window_year": 2025,
+    "retroactive_excluded": 3631,
     "buckets": [
       {"bucket": "9.0-10.0", "total": 4111, "with_poc": 205, "pct": 5.0, "with_detection": 182}
     ],
@@ -2362,8 +2363,15 @@ never re-bucket) and `Aggregator.detection_flood` (the same tally over
 `hero`: gap = first PoC date − `datePublished`, in days, grouped by CVE
 publication year; **negative gaps are kept** (the KEV-latency rule — a
 PoC predating the record is real signal: advisories shipping with
-exploits, or old exploits assigned CVEs years later, which is why early
-p25 values run to thousands of negative days). A year plots only with
+exploits, which is why early p25 values run to hundreds of negative
+days). **Retroactively assigned records are left out** (since
+2026-12-01): `metrics.is_retroactive_record` is true when the id's
+`dateReserved` is two or more calendar years after the year the id
+carries, e.g. the CVEs VulnCheck assigns to old Exploit-DB entries. They
+stay in `matched_cves` and are counted in `retroactive_cves`, which is
+optional for older editions; when present it is at most `matched_cves`
+and the charted `n` sum to at most `matched_cves - retroactive_cves`
+(enforced). The arming series leaves them out too. A year plots only with
 `min_n` (production 10) matched CVEs. `matched_cves + unmatched_cves ==
 dated_cves` (enforced); the headline never leans on the partial current
 year and prefers a ten-year-lookback baseline. Honesty, owned in the
@@ -2384,8 +2392,10 @@ on the site) with the `min_n` gate on `with_poc_date`.
 per-CVSS-bucket share of published records referenced by ANY source
 (dated or not). Buckets follow the Score-vs-Reality `CVSS_BUCKETS`
 order; a bucket below `min_n` records is withheld; `unscored` records
-get their own block rather than being hidden. `with_poc <= total` per
-row (enforced). `catalog` is the audit block: per-source totals,
+get their own block rather than being hidden. Retroactively assigned
+records leave every bucket's numerator and denominator
+(`retroactive_excluded` counts them, optional for older editions).
+`with_poc <= total` per row (enforced). `catalog` is the audit block: per-source totals,
 extraction counts (`with_cve <= entries/modules`, `dated_cves <= cves`),
 the three-source union, and the corpus join coverage;
 `catalog.dated_cves == hero.matched.dated_cves` (same join, enforced).

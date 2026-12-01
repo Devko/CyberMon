@@ -108,6 +108,30 @@ def test_extract_facts_ignores_non_cve_documents():
     assert extract_facts({"cveMetadata": {"cveId": None}}) is None
 
 
+# -------------------------------------------- retroactive CVE assignments
+
+def test_extract_facts_keeps_the_reservation_date():
+    record = {"cveMetadata": {"cveId": "CVE-2019-25605", "state": "PUBLISHED",
+                              "dateReserved": "2026-01-08T17:02:11.000Z",
+                              "datePublished": "2026-01-10T09:00:00.000Z"},
+              "containers": {"cna": {}}}
+    facts = extract_facts(record)
+    assert (facts.date_reserved, facts.year) == ("2026-01-08", 2026)
+
+
+def test_retroactive_means_reserved_two_or_more_years_after_the_id_year():
+    retro = metrics.is_retroactive_record
+    assert retro("CVE-2019-25605", "2026-01-08")      # VulnCheck backfill
+    assert retro("CVE-2023-53001", "2025-03-01")      # exactly two years
+    assert not retro("CVE-2024-12345", "2025-01-15")  # January, last year's id
+    assert not retro("CVE-2026-0001", "2025-12-02")   # December block, next year
+    assert not retro("CVE-2018-1000", "2018-02-01")   # reserved on time, even
+    # if published years later: a slow publication is not a backfill
+    assert not retro("CVE-2019-25605", None)          # no date, no evidence
+    assert not retro("CVE-2019-25605", "")
+    assert not retro("not-a-cve", "2026-01-08")
+
+
 # ---------------------------------------------------- chart 1: severity
 
 def test_severity_series_and_blended_dedup(agg):

@@ -467,7 +467,7 @@ export const editorial = {
         href: "exploits.html",
         num: "19",
         label: "Time to PoC",
-        headline: "Since 2022 the median public exploit has appeared two weeks or more after the CVE.",
+        headline: "Since 2022 the median public exploit has appeared after the CVE.",
         blurb:
           "Days from CVE publication to the first public exploit code dated by Exploit-DB " +
           "(negative when the exploit came first), how often public exploit code was out " +
@@ -1108,7 +1108,7 @@ export const editorial = {
       num: "03",
       kicker: "Severity vs. exploitation",
       source: "cvelistV5 (MITRE) · EPSS (FIRST.org) · CISA KEV",
-      headline: "More than six in ten Critical-rated CVEs carry less than a 1% probability of exploitation.",
+      headline: "More than half of Critical-rated CVEs carry less than a 1% probability of exploitation.",
       caption:
         "Each scored CVE with a current EPSS score, placed on a grid by its CVSS severity " +
         "and its EPSS score. EPSS, FIRST's Exploit Prediction Scoring System, estimates " +
@@ -3415,7 +3415,7 @@ export const editorial = {
       num: "01",
       kicker: "Days to first public exploit",
       source: "Exploit-DB (OffSec) · cvelistV5 (MITRE)",
-      headline: "Since 2022, the median first public exploit has come two weeks or more after the CVE record.",
+      headline: "Since 2022, the median first public exploit has come after the CVE record.",
       caption:
         "For every CVE with dated public exploit code (a proof of concept, or PoC): " +
         "the days from the CVE record's publication to the first public exploit, as " +
@@ -3423,10 +3423,11 @@ export const editorial = {
         "mean the exploit was public before the CVE record. In the program's first " +
         "years the median was deeply negative: early CVE records catalogued exploits " +
         "that already existed. From the mid-2000s through 2020 the median sat within " +
-        "a month of zero, and in most of those years it was negative. Since 2021 the " +
-        "median has been positive. Only the 2024 cohort has a median above three " +
-        "months. The cohorts since 2021 hold one to three hundred CVEs each, and the " +
-        "youngest are still being indexed by the archive. This is public exploit " +
+        "a month of zero, and in most of those years it was negative. Only the 2024 " +
+        "cohort has a median above three months. The cohorts since 2021 hold one to " +
+        "four hundred CVEs each, and the youngest are still being indexed by the " +
+        "archive. " +
+        "This is public exploit " +
         "code in one archive, not exploitation in the wild, which vendors measure " +
         "from incident data and report as faster.",
       statLabel: "Median days from CVE publication to first public exploit code",
@@ -3434,8 +3435,9 @@ export const editorial = {
       statAgo: "{ago_year}",
       note:
         "{dated} CVEs carry a dated public exploit in Exploit-DB; " +
-        "{matched} matched a CVE record in the corpus and are charted, and {unmatched} " +
-        "matched no record.",
+        "{matched} matched a CVE record in the corpus, and {unmatched} matched no " +
+        "record. {retroactive} of the matched records were assigned retroactively " +
+        "and are not charted.",
       methodology:
         "Only Exploit-DB dates the exploit itself, so only Exploit-DB dates this chart: " +
         "its date_published field records when the exploit was published (which can be " +
@@ -3448,8 +3450,13 @@ export const editorial = {
         "date; they appear only as a separate count in the severity chart's tooltip. " +
         "The gap is the Exploit-DB date minus the CVE record's datePublished, in days, " +
         "grouped by the CVE's publication year; a year plots only with at least 10 " +
-        "matched CVEs. Negative gaps (an advisory shipped with its exploit, or an old " +
-        "exploit assigned a CVE years later) are kept, not floored at zero. " +
+        "matched CVEs. Negative gaps (an advisory shipped with its exploit) are kept, " +
+        "not floored at zero. CVEs assigned retroactively are left out: an id " +
+        "reserved two or more calendar years after the year it carries, such as the " +
+        "ids VulnCheck assigns to old Exploit-DB entries, names a flaw that was public " +
+        "years before its record. In November 2026 Exploit-DB linked about 2,000 such " +
+        "records to their exploits, which would have put the 2025 and 2026 medians " +
+        "four to six years below zero. " +
         "Placeholder dates are treated as absent. The current year (marked *) is " +
         "partial. Limits: this counts public exploit code that one archive dates, a " +
         "lower bound that misses private exploits and code published elsewhere. The " +
@@ -3514,7 +3521,7 @@ export const editorial = {
         "bar. Nuclei detection templates are a separate count in the tooltip, since a " +
         "detection check is not an exploit. In every bucket the overwhelming majority " +
         "of records have no tracked public exploit code. Critical-rated records have " +
-        "it at more than ten times the rate of medium-rated records, and the rate is " +
+        "it at more than five times the rate of medium-rated records, and the rate is " +
         "below half a percent for low- and medium-rated ones.",
       note:
         "Records published in {window_year}, the latest complete year. A young record " +
@@ -3527,7 +3534,10 @@ export const editorial = {
         "is covered when tracked public exploit code references its id: an Exploit-DB " +
         "entry, with or without a usable date, or a Metasploit module whose type is " +
         "exploit. Auxiliary scanners and post modules reference CVEs without being " +
-        "exploits for them and do not count. Severity buckets with fewer than 10 " +
+        "exploits for them and do not count. Records with a retroactively assigned id " +
+        "(reserved two or more calendar years after the year it carries) are left " +
+        "out of every bucket: they record flaws that were public years earlier. " +
+        "Severity buckets with fewer than 10 " +
         "records are withheld. One complete year is used so the bars show a recent " +
         "rate, not decades of accumulation.",
       labels: {
@@ -3904,7 +3914,7 @@ export const editorial = {
         "never receives a CVE, or may be published without a credit. Only an " +
         "announcement counted in CVEs is drawn as a bar beside the credited " +
         "count. A vendor count is weaker evidence than a lab count. A lab counts " +
-        "only when a finding credit names its model, while four or five in ten " +
+        "only when a finding credit names its model, while more than half of " +
         "vendor credits name the company only through a person there or in a " +
         "thank-you line. The two columns are never added together.",
       kindLabels: { llm: "LLM labs", vendor: "AI-security vendors" },
@@ -3999,7 +4009,7 @@ export const editorial = {
       headline: "Lab-credited CVEs are rated high or critical more often than all credited CVEs.",
       caption:
         "Nine measurements for three populations: CVEs crediting an LLM lab's " +
-        "model, CVEs crediting an AI-security vendor, and all CVEs that carry a " +
+        "model, CVEs crediting an AI-security vendor, and the CVEs that carry a " +
         "credit (the baseline, which is not a human-only control group). Median " +
         "EPSS percentile is within ten points of the baseline in both AI " +
         "columns. On KEV membership, each AI column is within a handful of " +
@@ -4012,7 +4022,7 @@ export const editorial = {
       columns: {
         llm: "LLM labs",
         vendor: "AI-security vendors",
-        baseline: "All credited CVEs",
+        baseline: "Credited CVEs",
       },
       nTemplate: "{n} CVEs",
       rows: {
@@ -4051,7 +4061,11 @@ export const editorial = {
         "All three columns cover the same calendar window, from the first month " +
         "either kind is credited to this edition, but not the same follow-up " +
         "time. The baseline is every published CVE whose record " +
-        "carries a credit, the AI-credited ones included; they are under two " +
+        "carries a credit, except records with a retroactively assigned id " +
+        "(reserved two or more calendar years after the year it carries). Most " +
+        "of those records are listed in an exploit corpus, so they would raise " +
+        "the baseline's exploit-corpus rate. The AI-credited ones are " +
+        "included; they are under two " +
         "percent of it, and it may contain AI-assisted work whose credits do not " +
         "say so. The severity rows use the recorded CVSS score described under " +
         "chart 01. “High or critical” is a score of 7.0 or more, as a share of all the " +
@@ -4164,7 +4178,7 @@ export const editorial = {
       seriesLabels: {
         llm: "LLM labs",
         vendor: "AI-security vendors",
-        baseline: "All credited CVEs",
+        baseline: "Credited CVEs",
       },
       xAxis: "share of that population's CVEs",
       nodata: "Not enough data yet.",

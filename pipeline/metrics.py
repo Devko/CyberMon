@@ -66,6 +66,10 @@ ADP_CISA_ORGID = "134c704f-9b21-4f2e-91b3-4a467353bcc0"
 # year — the signal a month's ADP activity swept old records in bulk rather
 # than enriching fresh ones.
 ADP_LEGACY_GAP_YEARS = 2
+# A CVE record is a retroactive assignment when its id was reserved at least
+# this many calendar years after the year the id carries: the CNA named a
+# year the vulnerability was already public in (is_retroactive_record).
+RETROACTIVE_RESERVATION_GAP_YEARS = 2
 
 # The Linux kernel CNA (assigner shortName exactly "Linux"). It became a CNA
 # in 2024 and publishes several thousand records a year, so the additive
@@ -191,6 +195,7 @@ class CveFacts:
     cna_versions: dict[str, str] = field(default_factory=dict)
     adp_scores: dict[str, float] = field(default_factory=dict)
     date_published: str | None = None  # day precision "YYYY-MM-DD"
+    date_reserved: str | None = None   # cveMetadata.dateReserved, same precision
     cwe: str | None = None  # first cweId in the record (CNA preferred)
     has_affected: bool = False  # any usable affected[] entry in the record
     # The same two tests on the CNA container alone (CNA profiles,
@@ -257,6 +262,41 @@ def cve_id_year(cve_id: str) -> int | None:
         return int(cve_id.split("-")[1])
     except (IndexError, ValueError):
         return None
+
+
+def is_retroactive_record(cve_id: str, date_reserved: str | None) -> bool:
+    """True when the CVE id was reserved RETROACTIVE_RESERVATION_GAP_YEARS or
+    more calendar years after the year it carries: a CVE assigned years
+    after the vulnerability became public.
+
+    CNAs give an id the year a flaw became public. VulnCheck assigns CVEs
+    to years-old Exploit-DB entries (CVE-2019-25605, reserved and published
+    in 2026, for a 2019 exploit); the Linux kernel CNA assigns them to
+    fixes made years earlier. On 2026-11-23 Exploit-DB linked about 2,000
+    such records to their old exploits in one batch, and the 2026
+    time-to-PoC cohort went from 124 CVEs at +41 days to 1,683 at -2,290:
+    it became a count of cataloguing, not of exploit timing.
+
+    The test reads the record's own dates, never the exploit date, so
+    leaving these records out cannot select on the gap being measured.
+    Publication year in place of reservation year would also catch ids
+    reserved on time and published years later (about 7,700 records, most
+    from MITRE, Red Hat and IBM), which were never backfills. A December
+    reservation of next year's id reads as -1, and a missing date is no
+    evidence: both are False. ``ADP_LEGACY_GAP_YEARS`` is the nearest
+    precedent, the same id-vintage gap read against an enrichment date.
+
+    Consumers: Aggregator (the time-to-PoC hero, arming and coverage
+    joins) and the AI Credits baseline (ai_credits_metrics).
+    """
+    id_year = cve_id_year(cve_id)
+    if id_year is None or not date_reserved:
+        return False
+    try:
+        reserved_year = int(date_reserved[:4])
+    except ValueError:
+        return False
+    return reserved_year - id_year >= RETROACTIVE_RESERVATION_GAP_YEARS
 
 
 def _family(metric_key: str) -> str | None:
@@ -449,6 +489,7 @@ def extract_facts(record: dict) -> CveFacts | None:
         return None
 
     date_published = meta.get("datePublished")
+    date_reserved = meta.get("dateReserved")
     year: int | None = None
     if isinstance(date_published, str) and len(date_published) >= 4:
         try:
@@ -526,6 +567,9 @@ def extract_facts(record: dict) -> CveFacts | None:
         date_published=(date_published[:10]
                         if isinstance(date_published, str)
                         and len(date_published) >= 10 else None),
+        date_reserved=(date_reserved[:10]
+                       if isinstance(date_reserved, str)
+                       and len(date_reserved) >= 10 else None),
         cwe=cwe,
         has_affected=has_affected,
         cna_has_cwe=cna_has_cwe,
@@ -566,12 +610,20 @@ class Aggregator:
         # coverage-by-CVSS-bucket chart. ``detection_ids`` is the separate
         # detection-template set (Nuclei): tallied the same way into
         # ``detection_flood`` and never merged into the exploit tally,
-        # because a check is not an exploit.
+        # because a check is not an exploit. Retroactively assigned records
+        # (is_retroactive_record) are left out of both tallies and counted
+        # in ``retroactive_flood`` instead, every one of them, exploit code
+        # or not, so coverage can take them out of its denominators too.
         self.poc_ids: frozenset[str] = frozenset(poc_ids)
         self.poc_published_dates: dict[str, str] = {}
         self.poc_flood: dict[int, Counter[str]] = defaultdict(Counter)
         self.detection_ids: frozenset[str] = frozenset(detection_ids)
         self.detection_flood: dict[int, Counter[str]] = defaultdict(Counter)
+        self.retroactive_flood: dict[int, Counter[str]] = \
+            defaultdict(Counter)
+        # The retroactive subset of ``poc_published_dates``: the time-to-PoC
+        # hero and arming series leave these ids out.
+        self.poc_retroactive_ids: set[str] = set()
         # CNA concentration: year -> Counter of records per CNA
         self.cna_year_published: dict[int, Counter[str]] = defaultdict(Counter)
         self.cna_year_rejected: dict[int, Counter[str]] = defaultdict(Counter)
@@ -688,8 +740,11 @@ class Aggregator:
             self.kev_published_dates[facts.cve_id] = facts.date_published
         # PoC join, same rule: a public PoC is real even against a record
         # that was later rejected — the publish date is what the record says.
+        retroactive = is_retroactive_record(facts.cve_id, facts.date_reserved)
         if facts.date_published is not None and facts.cve_id in self.poc_ids:
             self.poc_published_dates[facts.cve_id] = facts.date_published
+            if retroactive:
+                self.poc_retroactive_ids.add(facts.cve_id)
         if facts.state == "REJECTED":
             # ``rejected`` counts by ORIGINAL PUBLICATION YEAR. A record
             # with no datePublished was never published, so it has none —
@@ -750,14 +805,14 @@ class Aggregator:
         # PoC coverage tally: the same bucket assignment as ``flood``, over
         # the subset of published records any PoC corpus references — the
         # two must bucket identically or the coverage rates would lie.
-        if facts.cve_id in self.poc_ids:
-            self.poc_flood[facts.year][
-                "unscored" if effective is None
-                else severity_bucket(effective)] += 1
-        if facts.cve_id in self.detection_ids:
-            self.detection_flood[facts.year][
-                "unscored" if effective is None
-                else severity_bucket(effective)] += 1
+        # A retroactive record is tallied apart and never as coverage.
+        if retroactive:
+            self.retroactive_flood[facts.year][bucket] += 1
+        else:
+            if facts.cve_id in self.poc_ids:
+                self.poc_flood[facts.year][bucket] += 1
+            if facts.cve_id in self.detection_ids:
+                self.detection_flood[facts.year][bucket] += 1
 
         if facts.cwe is None:
             self.quality_missing[facts.year]["cwe"] += 1

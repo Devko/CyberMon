@@ -92,10 +92,13 @@ def check_largest_announcement_exceeds_credited(d: dict) -> None:
         f"{credited} records credited to labs and vendors")
 
 
-def check_four_or_five_in_ten_vendor_credits_name_a_person(d: dict) -> None:
-    # editorial.js (credits.html 01): "four or five in ten vendor credits
-    # name the company only through a person there or in a thank-you line" —
-    # the org tier, i.e. a share that rounds to four or five tenths: 35–55%.
+def check_more_than_half_of_vendor_credits_name_a_person(d: dict) -> None:
+    # editorial.js (credits.html 01): "more than half of vendor credits name
+    # the company only through a person there or in a thank-you line" — the
+    # org tier. Was "four or five in ten" (35–55%) until 2026-12-01: the
+    # share held at 45-46% through 11-06, jumped to 53.9% with the 11-12
+    # AISLE batch and reached 56.3% on 11-26 and 56.8% on 12-01 (503/885).
+    # Below 75% so "more than half" does not understate three in four.
     # Was "about four in ten" (33–48%) until 2026-10-03, when the share had
     # risen from 42.9% (09-23) to 44.8% and kept climbing: AISLE, the
     # largest vendor row, is about 79% org tier. (The first draft said
@@ -104,8 +107,9 @@ def check_four_or_five_in_ten_vendor_credits_name_a_person(d: dict) -> None:
     counted = sum(r["counted"] for r in rows)
     person = counted - sum(min(r["system"], r["counted"]) for r in rows)
     pct = 100.0 * person / counted
-    assert 35.0 <= pct < 55.0, (
-        f"'four or five in ten vendor credits name a person' needs 35–55%; "
+    claims_support.record(pct, lo=50.0, hi=75.0, unit="%")
+    assert 50.0 < pct < 75.0, (
+        f"'more than half of vendor credits name a person' needs 50–75%; "
         f"it is {pct:.1f}% ({person}/{counted})"
     )
 
@@ -539,9 +543,9 @@ CLAIMS = [
     ("The largest AI finder announcement alone counts more vulnerabilities "
      "than CVE records credit to all AI labs and vendors combined.",
      "ai_credits.json", check_largest_announcement_exceeds_credited),
-    ("four or five in ten vendor credits name the company only through a "
+    ("more than half of vendor credits name the company only through a "
      "person there or in a thank-you line",
-     "ai_credits.json", check_four_or_five_in_ten_vendor_credits_name_a_person),
+     "ai_credits.json", check_more_than_half_of_vendor_credits_name_a_person),
     ("Lab-credited CVEs are rated high or critical more often than all "
      "credited CVEs.",
      "ai_credits.json", check_lab_more_often_high_or_critical),

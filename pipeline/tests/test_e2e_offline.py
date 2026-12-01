@@ -140,7 +140,8 @@ def test_offline_fixtures_run_emits_all_valid_outputs(tmp_path, capsys):
     # auxiliary module with a placeholder date).
     poc = _load(tmp_path, "time_to_poc.json")
     assert poc["hero"]["matched"] == {"dated_cves": 7, "matched_cves": 6,
-                                      "unmatched_cves": 1}
+                                      "unmatched_cves": 1,
+                                      "retroactive_cves": 0}
     assert [(y["year"], y["n"], y["median_days"])
             for y in poc["hero"]["years"]] == [
         (2014, 1, 30.0), (2023, 2, 12.5), (2024, 2, 77.0), (2025, 1, 30.0)]

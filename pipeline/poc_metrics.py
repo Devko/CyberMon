@@ -15,9 +15,13 @@ Three sections:
 * **hero** — median/IQR of the gap per CVE publication year over the
   matched cohort (a dated PoC AND a publication date in the corpus).
   Negative gaps are KEPT, never floored: a PoC that predates the CVE
-  record is real (exploit code published while the id was reserved, or
-  an old exploit assigned a CVE years later) — the KEV-latency
-  precedent. Honesty: this measures PUBLIC PoC code in three trackers —
+  record is real (exploit code published while the id was reserved) —
+  the KEV-latency precedent. Retroactively assigned records
+  (metrics.is_retroactive_record: an old vulnerability given a CVE
+  years later) are left out and counted in ``matched.retroactive_cves``:
+  their gap times a cataloguing campaign, not exploit code, and after
+  Exploit-DB linked about 2,000 of them on 2026-11-23 they were most of
+  the 2025 and 2026 cohorts. Honesty: this measures PUBLIC PoC code in three trackers —
   a lower bound on tooling and an undercount of private exploits — and
   recent cohorts are right-censored (a 2025 CVE has had months, not
   years, to attract a PoC), which the methodology owns.
@@ -32,6 +36,8 @@ Three sections:
   Score-vs-Reality chart uses, same bucketing as ``Aggregator.flood`` —
   coverage reuses that tally, never rebuckets). Detection-template
   coverage (Nuclei) rides beside it as ``with_detection``, kept apart.
+  Retroactive records leave numerator and denominator alike
+  (``retroactive_excluded``): they are not that year's disclosures.
 
 Years/buckets below ``min_n`` never plot (a median of three gaps is an
 anecdote). ``catalog`` is the audit block: per-source totals, extraction
@@ -143,6 +149,8 @@ def _build_arming(agg: Aggregator, first_poc: dict[str, str],
             continue
         if published > observed_through:
             continue  # cohort has not had the full window yet
+        if cve in agg.poc_retroactive_ids:
+            continue  # see build_time_to_poc's hero
         gap = (poc_date - published).days
         if -horizon <= gap <= horizon:
             gaps_by_year[published.year].append(gap)
@@ -199,7 +207,7 @@ def build_time_to_poc(agg: Aggregator, poc: PocData,
 
     # ---- hero: publication -> first public PoC ---------------------------
     gaps_by_year: dict[int, list[int]] = defaultdict(list)
-    matched = unmatched = 0
+    matched = unmatched = retroactive = 0
     for cve, poc_date_s in first_poc.items():
         published = _parse_date(agg.poc_published_dates.get(cve))
         poc_date = _parse_date(poc_date_s)
@@ -207,6 +215,11 @@ def build_time_to_poc(agg: Aggregator, poc: PocData,
             unmatched += 1
             continue
         matched += 1
+        # Matched but not charted: a retroactive record's "disclosure" is
+        # the cataloguing of an old exploit (metrics.is_retroactive_record).
+        if cve in agg.poc_retroactive_ids:
+            retroactive += 1
+            continue
         gaps_by_year[published.year].append((poc_date - published).days)
 
     years = []
@@ -235,7 +248,8 @@ def build_time_to_poc(agg: Aggregator, poc: PocData,
 
     hero = {
         "matched": {"dated_cves": len(first_poc), "matched_cves": matched,
-                    "unmatched_cves": unmatched},
+                    "unmatched_cves": unmatched,
+                    "retroactive_cves": retroactive},
         "years": years,
         "headline": {
             "latest_year": latest_year,
@@ -295,7 +309,11 @@ def build_time_to_poc(agg: Aggregator, poc: PocData,
     candidates = [y for y in agg.published_by_year if y < current_year]
     window_year = max(candidates) if candidates else \
         max(agg.published_by_year, default=0)
-    totals = agg.flood.get(window_year, {})
+    # Retroactive records leave the denominators as they left the tallies
+    # (Aggregator.add never counts them as coverage).
+    retro = agg.retroactive_flood.get(window_year, {})
+    totals = {s: n - retro.get(s, 0)
+              for s, n in agg.flood.get(window_year, {}).items()}
     covered = agg.poc_flood.get(window_year, {})
     detected = agg.detection_flood.get(window_year, {})
     buckets = []
@@ -311,6 +329,7 @@ def build_time_to_poc(agg: Aggregator, poc: PocData,
     unscored_total = totals.get("unscored", 0)
     coverage = {
         "window_year": window_year,
+        "retroactive_excluded": sum(retro.values()),
         "buckets": buckets,
         "unscored": {"total": unscored_total,
                      "with_poc": covered.get("unscored", 0),
