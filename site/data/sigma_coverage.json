@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01T19:54:19Z",
- "as_of": "2026-12-01",
+ "generated_at": "2026-12-02T06:08:27Z",
+ "as_of": "2026-12-02",
  "source": {
-  "commit": "5fe667d1135e87fd0172173004ef7de4199927e4",
-  "commit_date": "2026-12-01"
+  "commit": "635f1c3ae68b35600caa2868b03edf44345e2ffb",
+  "commit_date": "2026-12-02"
  },
  "catalog": {
   "rules": 3980,
@@ -536,7 +536,7 @@
  "lag": {
   "follow_up_days": 730,
   "debut_after": "1.0",
-  "debut_through": "2024-12-01",
+  "debut_through": "2024-12-02",
   "n": 124,
   "before_debut": 50,
   "within_year": 16,
@@ -554,7 +554,7 @@
    "within_year": 5,
    "later": 7,
    "none": 1,
-   "min_follow_up_days": 2961,
+   "min_follow_up_days": 2962,
    "full_year": true
   },
   {
@@ -564,7 +564,7 @@
    "within_year": 4,
    "later": 9,
    "none": 5,
-   "min_follow_up_days": 2596,
+   "min_follow_up_days": 2597,
    "full_year": true
   },
   {
@@ -574,7 +574,7 @@
    "within_year": 4,
    "later": 10,
    "none": 8,
-   "min_follow_up_days": 2226,
+   "min_follow_up_days": 2227,
    "full_year": true
   },
   {
@@ -584,7 +584,7 @@
    "within_year": 2,
    "later": 5,
    "none": 2,
-   "min_follow_up_days": 1867,
+   "min_follow_up_days": 1868,
    "full_year": true
   },
   {
@@ -594,7 +594,7 @@
    "within_year": 1,
    "later": 0,
    "none": 2,
-   "min_follow_up_days": 1498,
+   "min_follow_up_days": 1499,
    "full_year": true
   },
   {
@@ -604,7 +604,7 @@
    "within_year": 0,
    "later": 1,
    "none": 6,
-   "min_follow_up_days": 1127,
+   "min_follow_up_days": 1128,
    "full_year": true
   },
   {
@@ -614,7 +614,7 @@
    "within_year": 0,
    "later": 0,
    "none": 2,
-   "min_follow_up_days": 761,
+   "min_follow_up_days": 762,
    "full_year": true
   },
   {
@@ -624,7 +624,7 @@
    "within_year": 0,
    "later": 0,
    "none": 12,
-   "min_follow_up_days": 399,
+   "min_follow_up_days": 400,
    "full_year": true
   },
   {
@@ -634,7 +634,7 @@
    "within_year": 0,
    "later": 0,
    "none": 10,
-   "min_follow_up_days": 49,
+   "min_follow_up_days": 50,
    "full_year": false
   }
  ],

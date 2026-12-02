@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T19:54:19Z",
+ "generated_at": "2026-12-02T06:08:27Z",
  "hero": {
   "matched": {
    "dated_cves": 27932,
@@ -272,7 +272,7 @@
  "arming": {
   "horizon_days": 90,
   "ingestion_allowance_days": 365,
-  "observed_through": "2026-09-02",
+  "observed_through": "2026-09-03",
   "min_n": 30,
   "years": [
    {
@@ -608,11 +608,11 @@
    "disclosure_dated_cves": 3091
   },
   "nuclei": {
-   "templates": 4871,
-   "cves": 4871
+   "templates": 4874,
+   "cves": 4874
   },
   "exploit_cves": 28652,
-  "union_cves": 32575,
+  "union_cves": 32578,
   "dated_cves": 27932,
   "matched_in_corpus": 28606
  }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T19:54:19Z",
+ "generated_at": "2026-12-02T06:08:27Z",
  "window": "30_day",
  "world": {
   "cc": "XA",
@@ -638,10 +638,10 @@
    }
   ],
   "latest": {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "validating_pc": 40.4,
    "partial_pc": 8.9,
-   "seen": 588208439
+   "seen": 588266685
   },
   "baseline": {
    "month": "2016-11",
@@ -1090,7 +1090,7 @@
   {
    "cc": "NG",
    "name": "Nigeria",
-   "latest_pc": 58.6,
+   "latest_pc": 58.8,
    "series": [
     {
      "month": "2013-12",
@@ -1302,14 +1302,14 @@
     },
     {
      "month": "2026-11",
-     "validating_pc": 58.6
+     "validating_pc": 58.8
     }
    ]
   },
   {
    "cc": "BR",
    "name": "Brazil",
-   "latest_pc": 48.6,
+   "latest_pc": 48.5,
    "series": [
     {
      "month": "2013-12",
@@ -1521,14 +1521,14 @@
     },
     {
      "month": "2026-11",
-     "validating_pc": 48.6
+     "validating_pc": 48.5
     }
    ]
   },
   {
    "cc": "RU",
    "name": "Russia",
-   "latest_pc": 41.5,
+   "latest_pc": 40.9,
    "series": [
     {
      "month": "2013-12",
@@ -1740,7 +1740,7 @@
     },
     {
      "month": "2026-11",
-     "validating_pc": 41.5
+     "validating_pc": 40.9
     }
    ]
   },
@@ -1966,7 +1966,7 @@
   {
    "cc": "US",
    "name": "United States",
-   "latest_pc": 32.3,
+   "latest_pc": 32.2,
    "series": [
     {
      "month": "2013-12",
@@ -2178,7 +2178,7 @@
     },
     {
      "month": "2026-11",
-     "validating_pc": 32.3
+     "validating_pc": 32.2
     }
    ]
   },
@@ -2865,6 +2865,5 @@
     "n": 68
    }
   ]
- },
- "stale": true
+ }
 }

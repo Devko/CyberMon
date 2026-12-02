@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01T19:54:19Z",
+ "generated_at": "2026-12-02T06:08:27Z",
  "status": "ok",
  "window": {
   "start": "2023-12-18",
-  "end": "2026-12-01"
+  "end": "2026-12-02"
  },
  "definitions": {
   "item_105": {
@@ -654,9 +654,9 @@
  ],
  "diagnostics": {
   "hits_105": 99,
-  "hits_801": 1261,
+  "hits_801": 1262,
   "filings_105": 99,
-  "filings_801": 1106,
+  "filings_801": 1107,
   "dropped_105": 0,
   "dropped_801": 0,
   "phrase_fallback_105": 0,

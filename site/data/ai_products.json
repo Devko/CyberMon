@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T19:54:19Z",
+ "generated_at": "2026-12-02T06:08:27Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -159,14 +159,14 @@
   },
   {
    "year": 2026,
-   "published": 107086,
-   "named": 103676,
-   "ai": 3378,
+   "published": 107704,
+   "named": 104294,
+   "ai": 3384,
    "by_category": {
     "frameworks": 256,
     "serving": 407,
     "platforms": 190,
-    "apps": 2525
+    "apps": 2531
    },
    "top_product": {
     "label": "OpenClaw",
@@ -198,15 +198,15 @@
   ]
  },
  "cwe": {
-  "n": 4603,
-  "no_cwe": 9,
+  "n": 4609,
+  "no_cwe": 8,
   "no_cwe_pct": 0.2,
   "baseline_no_cwe_pct": 10.3,
   "top": [
    {
     "cwe": "CWE-22",
     "name": "Path traversal",
-    "n": 372,
+    "n": 373,
     "pct": 8.1,
     "baseline_pct": 2.7
    },
@@ -214,13 +214,13 @@
     "cwe": "CWE-918",
     "name": "Server-side request forgery (SSRF)",
     "n": 366,
-    "pct": 8.0,
+    "pct": 7.9,
     "baseline_pct": 1.6
    },
    {
     "cwe": "CWE-502",
     "name": "Deserialization of untrusted data",
-    "n": 240,
+    "n": 241,
     "pct": 5.2,
     "baseline_pct": 1.2
    },
@@ -232,18 +232,18 @@
     "baseline_pct": 1.2
    },
    {
+    "cwe": "CWE-862",
+    "name": "Missing authorization",
+    "n": 208,
+    "pct": 4.5,
+    "baseline_pct": 5.0
+   },
+   {
     "cwe": "CWE-863",
     "name": "Incorrect authorization",
     "n": 208,
     "pct": 4.5,
     "baseline_pct": 1.9
-   },
-   {
-    "cwe": "CWE-862",
-    "name": "Missing authorization",
-    "n": 207,
-    "pct": 4.5,
-    "baseline_pct": 5.0
    },
    {
     "cwe": "CWE-79",
@@ -262,19 +262,19 @@
    {
     "cwe": "CWE-78",
     "name": "OS command injection",
-    "n": 146,
+    "n": 147,
     "pct": 3.2,
     "baseline_pct": 2.1
    },
    {
     "cwe": "CWE-306",
     "name": "Missing authentication",
-    "n": 125,
+    "n": 126,
     "pct": 2.7,
     "baseline_pct": 1.5
    }
   ],
-  "top_share_pct": 47.5,
+  "top_share_pct": 47.6,
   "ai_specific": {
    "ids": [
     "CWE-1039",
@@ -285,8 +285,8 @@
   }
  },
  "exploited": {
-  "n": 4603,
-  "baseline_n": 219404,
+  "n": 4609,
+  "baseline_n": 220016,
   "kev": 12,
   "kev_pct": 0.3,
   "kev_baseline_pct": 0.3,
@@ -294,11 +294,11 @@
   "poc": 32,
   "poc_pct": 0.7,
   "poc_baseline_pct": 1.6,
-  "poc_expected": 72.3,
+  "poc_expected": 72.1,
   "nuclei": 127,
   "nuclei_pct": 2.8,
   "nuclei_baseline_pct": 0.9,
-  "nuclei_expected": 39.7,
+  "nuclei_expected": 39.6,
   "kev_cves": [
    {
     "cve": "CVE-2025-3248",
@@ -379,13 +379,13 @@
    "key": "praison",
    "label": "PraisonAI",
    "category": "apps",
-   "n": 177,
-   "all_years": 177,
+   "n": 179,
+   "all_years": 179,
    "first_year": 2026,
    "kev": 0,
    "poc": 1,
    "top_cna": "GitHub_M",
-   "top_cna_pct": 83.6
+   "top_cna_pct": 82.7
   },
   {
    "key": "open_webui",
@@ -403,13 +403,13 @@
    "key": "mcp_servers",
    "label": "Named MCP servers",
    "category": "apps",
-   "n": 163,
-   "all_years": 163,
+   "n": 165,
+   "all_years": 165,
    "first_year": 2025,
    "kev": 0,
    "poc": 1,
    "top_cna": "GitHub_M",
-   "top_cna_pct": 53.4
+   "top_cna_pct": 52.7
   },
   {
    "key": "flowise",
@@ -532,19 +532,19 @@
    "top_cna_pct": 100.0
   }
  ],
- "product_count": 151,
+ "product_count": 152,
  "cnas": {
-  "n": 4603,
+  "n": 4609,
   "cna_count": 42,
   "top": [
    {
     "cna": "GitHub_M",
     "n": 1297,
-    "pct": 28.2
+    "pct": 28.1
    },
    {
     "cna": "VulnCheck",
-    "n": 1141,
+    "n": 1145,
     "pct": 24.8
    },
    {
@@ -554,7 +554,7 @@
    },
    {
     "cna": "VulDB",
-    "n": 468,
+    "n": 469,
     "pct": 10.2
    },
    {
@@ -570,8 +570,8 @@
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3378,
-  "current_share_pct": 3.2,
+  "current_ai": 3384,
+  "current_share_pct": 3.1,
   "lead_label": "OpenClaw",
   "lead_n": 677,
   "lead_pct": 14.7

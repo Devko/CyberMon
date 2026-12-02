@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T19:54:19Z",
+ "generated_at": "2026-12-02T06:08:27Z",
  "weeks": [
   {
    "week": "2026-W29",
@@ -165,9 +165,9 @@
    "week": "2026-W49",
    "rescore_up": 3,
    "rescore_down": 1,
-   "first_score": 0,
+   "first_score": 199,
    "version_shift": 0,
-   "score_removed": 0
+   "score_removed": 1
   }
  ],
  "magnitude": {
@@ -257,15 +257,15 @@
   ]
  },
  "catalog": {
-  "state_size": 415963,
-  "corpus_release": "cve_2026-12-01_1900Z",
+  "state_size": 416581,
+  "corpus_release": "cve_2026-12-02_0500Z",
   "totals": {
    "rescore": 183,
    "version_shift": 32,
-   "first_score": 5722,
-   "score_removed": 6
+   "first_score": 5921,
+   "score_removed": 7
   },
-  "events_total": 5943,
+  "events_total": 6143,
   "first_observed": "2026-07-15"
  }
 }

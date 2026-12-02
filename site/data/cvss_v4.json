@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T19:54:19Z",
+ "generated_at": "2026-12-02T06:08:27Z",
  "since_month": "2023-11",
  "container": "cna",
  "classes": [
@@ -238,8 +238,8 @@
    "published": 6236,
    "v4_only": 975,
    "both": 1343,
-   "v3_only": 2950,
-   "neither": 968
+   "v3_only": 2949,
+   "neither": 969
   },
   {
    "month": "2026-04",
@@ -291,19 +291,27 @@
   },
   {
    "month": "2026-10",
-   "published": 17049,
+   "published": 17047,
    "v4_only": 1581,
    "both": 3759,
    "v3_only": 7965,
-   "neither": 3744
+   "neither": 3742
   },
   {
    "month": "2026-11",
-   "published": 17244,
+   "published": 17243,
    "v4_only": 1864,
    "both": 4085,
-   "v3_only": 7327,
-   "neither": 3968
+   "v3_only": 7526,
+   "neither": 3768
+  },
+  {
+   "month": "2026-12",
+   "published": 621,
+   "v4_only": 125,
+   "both": 213,
+   "v3_only": 185,
+   "neither": 98
   }
  ],
  "years": [
@@ -339,62 +347,62 @@
   },
   {
    "year": 2026,
-   "published": 107086,
-   "v4_only": 12468,
-   "both": 21773,
-   "v3_only": 49920,
-   "neither": 22925,
-   "neither_adp": 16068,
+   "published": 107704,
+   "v4_only": 12593,
+   "both": 21986,
+   "v3_only": 50303,
+   "neither": 22822,
+   "neither_adp": 16230,
    "v4_cnas": 292
   }
  ],
  "adopters": {
   "window_from": "2023-11",
   "min_v4": 50,
-  "window_published": 200276,
-  "window_v4": 50250,
+  "window_published": 200894,
+  "window_v4": 50588,
   "adopter_count": 333,
-  "top_share_pct": 80.0,
+  "top_share_pct": 79.9,
   "cnas": [
    {
     "cna": "VulDB",
-    "published": 16020,
-    "v4": 14633,
+    "published": 16070,
+    "v4": 14683,
     "v4_only": 2,
-    "v4_share_pct": 91.3,
+    "v4_share_pct": 91.4,
     "v4_only_share_pct": 0.0
    },
    {
     "cna": "VulnCheck",
-    "published": 13232,
-    "v4": 13152,
+    "published": 13370,
+    "v4": 13290,
     "v4_only": 1162,
     "v4_share_pct": 99.4,
-    "v4_only_share_pct": 8.8
+    "v4_only_share_pct": 8.7
    },
    {
     "cna": "GitHub_M",
-    "published": 18825,
-    "v4": 5958,
-    "v4_only": 5954,
-    "v4_share_pct": 31.6,
-    "v4_only_share_pct": 31.6
+    "published": 18875,
+    "v4": 5988,
+    "v4_only": 5984,
+    "v4_share_pct": 31.7,
+    "v4_only_share_pct": 31.7
    },
    {
     "cna": "icscert",
-    "published": 1170,
-    "v4": 954,
+    "published": 1175,
+    "v4": 959,
     "v4_only": 117,
-    "v4_share_pct": 81.5,
+    "v4_share_pct": 81.6,
     "v4_only_share_pct": 10.0
    },
    {
     "cna": "INCIBE",
-    "published": 1111,
-    "v4": 688,
-    "v4_only": 687,
-    "v4_share_pct": 61.9,
-    "v4_only_share_pct": 61.8
+    "published": 1112,
+    "v4": 689,
+    "v4_only": 688,
+    "v4_share_pct": 62.0,
+    "v4_only_share_pct": 61.9
    },
    {
     "cna": "intel",
@@ -414,27 +422,27 @@
    },
    {
     "cna": "CERT-PL",
-    "published": 648,
-    "v4": 596,
-    "v4_only": 596,
+    "published": 649,
+    "v4": 597,
+    "v4_only": 597,
     "v4_share_pct": 92.0,
     "v4_only_share_pct": 92.0
    },
    {
     "cna": "jpcert",
-    "published": 927,
-    "v4": 516,
+    "published": 931,
+    "v4": 520,
     "v4_only": 0,
-    "v4_share_pct": 55.7,
+    "v4_share_pct": 55.9,
     "v4_only_share_pct": 0.0
    },
    {
     "cna": "Joomla",
-    "published": 590,
-    "v4": 472,
-    "v4_only": 472,
-    "v4_share_pct": 80.0,
-    "v4_only_share_pct": 80.0
+    "published": 610,
+    "v4": 492,
+    "v4_only": 492,
+    "v4_share_pct": 80.7,
+    "v4_only_share_pct": 80.7
    },
    {
     "cna": "EEF",
@@ -454,10 +462,10 @@
    },
    {
     "cna": "apache",
-    "published": 2144,
+    "published": 2148,
     "v4": 351,
     "v4_only": 289,
-    "v4_share_pct": 16.4,
+    "v4_share_pct": 16.3,
     "v4_only_share_pct": 13.5
    },
    {
@@ -479,86 +487,86 @@
   ]
  },
  "compare": {
-  "n": 32312,
+  "n": 32525,
   "median_delta": 0.0,
-  "same_band": 22643,
-  "v4_higher": 5056,
-  "v4_lower": 4613,
+  "same_band": 22798,
+  "v4_higher": 5091,
+  "v4_lower": 4636,
   "same_band_pct": 70.1,
-  "v4_higher_pct": 15.6,
+  "v4_higher_pct": 15.7,
   "v4_lower_pct": 14.3,
   "bins": [
    {
     "center": -3.0,
     "lo": -10.0,
     "hi": -2.8,
-    "n": 173
+    "n": 174
    },
    {
     "center": -2.5,
     "lo": -2.7,
     "hi": -2.3,
-    "n": 260
+    "n": 261
    },
    {
     "center": -2.0,
     "lo": -2.2,
     "hi": -1.8,
-    "n": 339
+    "n": 344
    },
    {
     "center": -1.5,
     "lo": -1.7,
     "hi": -1.3,
-    "n": 551
+    "n": 553
    },
    {
     "center": -1.0,
     "lo": -1.2,
     "hi": -0.8,
-    "n": 4895
+    "n": 4920
    },
    {
     "center": -0.5,
     "lo": -0.7,
     "hi": -0.3,
-    "n": 6577
+    "n": 6610
    },
    {
     "center": 0.0,
     "lo": -0.2,
     "hi": 0.2,
-    "n": 4294
+    "n": 4310
    },
    {
     "center": 0.5,
     "lo": 0.3,
     "hi": 0.7,
-    "n": 5061
+    "n": 5091
    },
    {
     "center": 1.0,
     "lo": 0.8,
     "hi": 1.2,
-    "n": 4495
+    "n": 4541
    },
    {
     "center": 1.5,
     "lo": 1.3,
     "hi": 1.7,
-    "n": 3709
+    "n": 3747
    },
    {
     "center": 2.0,
     "lo": 1.8,
     "hi": 2.2,
-    "n": 587
+    "n": 591
    },
    {
     "center": 2.5,
     "lo": 2.3,
     "hi": 2.7,
-    "n": 1298
+    "n": 1310
    },
    {
     "center": 3.0,
@@ -571,15 +579,15 @@
   "cnas": [
    {
     "cna": "VulDB",
-    "n": 14655,
+    "n": 14705,
     "median_delta": -0.4,
-    "same_band_pct": 61.1,
+    "same_band_pct": 61.2,
     "v4_higher_pct": 14.3,
     "v4_lower_pct": 24.6
    },
    {
     "cna": "VulnCheck",
-    "n": 11991,
+    "n": 12129,
     "median_delta": 0.6,
     "same_band_pct": 77.2,
     "v4_higher_pct": 17.1,
@@ -587,11 +595,11 @@
    },
    {
     "cna": "icscert",
-    "n": 838,
+    "n": 843,
     "median_delta": 0.4,
-    "same_band_pct": 82.5,
+    "same_band_pct": 82.3,
     "v4_higher_pct": 12.1,
-    "v4_lower_pct": 5.5
+    "v4_lower_pct": 5.6
    },
    {
     "cna": "siemens",
@@ -603,11 +611,11 @@
    },
    {
     "cna": "jpcert",
-    "n": 516,
+    "n": 520,
     "median_delta": 0.6,
-    "same_band_pct": 85.9,
-    "v4_higher_pct": 9.7,
-    "v4_lower_pct": 4.5
+    "same_band_pct": 86.0,
+    "v4_higher_pct": 9.6,
+    "v4_lower_pct": 4.4
    },
    {
     "cna": "intel",
@@ -638,9 +646,9 @@
  "headline": {
   "current_year": 2026,
   "current_month": "2026-12",
-  "v4_share_current_pct": 32.0,
-  "v4_current": 34241,
-  "published_current": 107086,
+  "v4_share_current_pct": 32.1,
+  "v4_current": 34579,
+  "published_current": 107704,
   "latest_year": 2025,
   "v4_share_latest_pct": 25.8,
   "v4_cnas_current": 292

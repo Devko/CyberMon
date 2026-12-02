@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-01T19:54:19Z",
+ "generated_at": "2026-12-02T06:08:27Z",
  "current_year": 2026,
  "lister": {
   "name": "CSAF Lister des Bundesamts f\u00fcr Sicherheit in der Informationstechnik",
   "url": "https://wid.cert-bund.de/.well-known/csaf-aggregator/aggregator.json",
-  "last_updated": "2026-12-01T20:00:40.025+00:00",
+  "last_updated": "2026-12-02T06:00:45.794+00:00",
   "listed": 15,
   "providers": 14,
   "publishers": 1
@@ -23,8 +23,8 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-01",
-   "documents": 112789,
+   "measured_on": "2026-12-02",
+   "documents": 112871,
    "undated": 0,
    "by_year": [
     {
@@ -137,14 +137,14 @@
     },
     {
      "year": 2026,
-     "n": 37835
+     "n": 37917
     }
    ],
    "first_year": 1999,
    "last_year": 2026,
    "mix": {
-    "vex": 79756,
-    "advisory": 33033,
+    "vex": 79768,
+    "advisory": 33103,
     "other": 0,
     "unsampled": 0
    },
@@ -179,7 +179,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-01",
+   "measured_on": "2026-12-02",
    "documents": 15073,
    "undated": 0,
    "by_year": [
@@ -272,7 +272,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-01",
+   "measured_on": "2026-12-02",
    "documents": 4141,
    "undated": 0,
    "by_year": [
@@ -384,7 +384,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-01",
+   "measured_on": "2026-12-02",
    "documents": 879,
    "undated": 0,
    "by_year": [
@@ -484,7 +484,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-01",
+   "measured_on": "2026-12-02",
    "documents": 295,
    "undated": 0,
    "by_year": [
@@ -561,7 +561,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-01",
+   "measured_on": "2026-12-02",
    "documents": 95,
    "undated": 0,
    "by_year": [
@@ -610,7 +610,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-01",
+   "measured_on": "2026-12-02",
    "documents": 78,
    "undated": 0,
    "by_year": [
@@ -679,7 +679,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-01",
+   "measured_on": "2026-12-02",
    "documents": 67,
    "undated": 0,
    "by_year": [
@@ -748,7 +748,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-01",
+   "measured_on": "2026-12-02",
    "documents": 26,
    "undated": 0,
    "by_year": [
@@ -793,7 +793,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-01",
+   "measured_on": "2026-12-02",
    "documents": 24,
    "undated": 0,
    "by_year": [
@@ -850,7 +850,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-01",
+   "measured_on": "2026-12-02",
    "documents": 11,
    "undated": 0,
    "by_year": [
@@ -910,7 +910,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-01",
+   "measured_on": "2026-12-02",
    "documents": 6,
    "undated": 0,
    "by_year": [
@@ -966,7 +966,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-01",
+   "measured_on": "2026-12-02",
    "documents": 1,
    "undated": 0,
    "by_year": [
@@ -1185,7 +1185,7 @@
   },
   {
    "year": 2026,
-   "n": 43483,
+   "n": 43565,
    "providers": 13
   }
  ],
@@ -1194,11 +1194,11 @@
   "measured": 13,
   "carried": 0,
   "unmeasured": 2,
-  "documents": 133485,
+  "documents": 133567,
   "undated": 0,
   "mix": {
-   "vex": 79978,
-   "advisory": 38200,
+   "vex": 79990,
+   "advisory": 38270,
    "other": 15307,
    "unsampled": 0
   },
