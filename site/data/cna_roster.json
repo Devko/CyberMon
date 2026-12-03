@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02T06:08:27Z",
+ "generated_at": "2026-12-03T10:39:23Z",
  "roster_size": {
   "min_n": 2,
-  "current": 570,
-  "net_change": 40,
+  "current": 573,
+  "net_change": 43,
   "first_observed": "2026-07-18",
   "series": [
    {
@@ -497,6 +497,10 @@
    {
     "date": "2026-12-02",
     "size": 570
+   },
+   {
+    "date": "2026-12-03",
+    "size": 573
    }
   ]
  },
@@ -539,31 +543,31 @@
    },
    {
     "month": "2026-12",
-    "onboarded": 0,
+    "onboarded": 3,
     "departed": 1,
     "renamed": 0,
     "scope_changed": 0
    }
   ],
   "totals": {
-   "onboarded": 42,
+   "onboarded": 45,
    "departed": 2,
    "renamed": 2,
    "scope_changed": 18
   },
-  "events_total": 64,
+  "events_total": 67,
   "first_observed": "2026-07-21"
  },
  "roster_mix": {
-  "total": 570,
+  "total": 573,
   "by_type": [
    {
     "label": "Vendor",
-    "n": 461
+    "n": 464
    },
    {
     "label": "Open Source",
-    "n": 154
+    "n": 156
    },
    {
     "label": "Researcher",
@@ -597,7 +601,7 @@
   "by_role": [
    {
     "label": "CNA",
-    "n": 567
+    "n": 570
    },
    {
     "label": "Root",
@@ -623,7 +627,7 @@
   "by_tlr": [
    {
     "label": "mitre",
-    "n": 476
+    "n": 479
    },
    {
     "label": "CISA",
@@ -637,7 +641,7 @@
   "by_root": [
    {
     "label": "n/a",
-    "n": 396
+    "n": 397
    },
    {
     "label": "icscert",
@@ -645,7 +649,7 @@
    },
    {
     "label": "ENISA",
-    "n": 29
+    "n": 31
    },
    {
     "label": "redhat",
@@ -679,11 +683,15 @@
    },
    {
     "label": "China",
-    "n": 24
+    "n": 25
    },
    {
     "label": "Taiwan",
     "n": 17
+   },
+   {
+    "label": "France",
+    "n": 15
    },
    {
     "label": "Japan",
@@ -692,10 +700,6 @@
    {
     "label": "Spain",
     "n": 15
-   },
-   {
-    "label": "France",
-    "n": 14
    },
    {
     "label": "Australia",
@@ -778,6 +782,10 @@
     "n": 2
    },
    {
+    "label": "Luxembourg",
+    "n": 2
+   },
+   {
     "label": "New Zealand",
     "n": 2
    },
@@ -834,10 +842,6 @@
     "n": 1
    },
    {
-    "label": "Luxembourg",
-    "n": 1
-   },
-   {
     "label": "Poland",
     "n": 1
    },
@@ -852,13 +856,13 @@
   ]
  },
  "headline": {
-  "roster_total": 570,
+  "roster_total": 573,
   "top_type": "Vendor",
-  "top_type_n": 461,
+  "top_type_n": 464,
   "country_count": 44,
   "root_count": 7,
-  "mitre_n": 476,
+  "mitre_n": 479,
   "cisa_n": 92,
-  "assigning_n": 569
+  "assigning_n": 572
  }
 }

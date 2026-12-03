@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T06:08:27Z",
+ "generated_at": "2026-12-03T10:39:23Z",
  "eras": [
   {
    "id": "chatgpt",
@@ -680,7 +680,7 @@
   "unit": "days",
   "faster": "down",
   "horizon_days": 90,
-  "observed_through": "2026-09-03",
+  "observed_through": "2026-09-04",
   "first_year": 2000,
   "last_year": 2026,
   "years": [
@@ -1348,7 +1348,7 @@
      },
      {
       "month": "2024-09",
-      "index": 21.6,
+      "index": 23.8,
       "sources": 5
      },
      {
@@ -1478,7 +1478,7 @@
      },
      {
       "month": "2026-11",
-      "index": 47.3,
+      "index": 49.5,
       "sources": 5
      }
     ]

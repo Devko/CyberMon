@@ -1,6 +1,6 @@
 {
  "baseline_date": "2026-07-18",
- "last_observed": "2026-12-02",
+ "last_observed": "2026-12-03",
  "orgs": {
   "2N": {
    "cna_id": "CNA-2025-0060",
@@ -2025,6 +2025,13 @@
    "scope": "84d68af43488",
    "type": "Vendor"
   },
+  "Passbolt": {
+   "cna_id": "CNA-2026-0092",
+   "country": "Luxembourg",
+   "org": "Passbolt SA",
+   "scope": "4849c6830282",
+   "type": "Open Source + Vendor"
+  },
   "Patchstack": {
    "cna_id": "CNA-2021-0025",
    "country": "Estonia",
@@ -2900,6 +2907,13 @@
    "scope": "5cbd72653d5c",
    "type": "Vendor"
   },
+  "XWiki": {
+   "cna_id": "CNA-2026-0092",
+   "country": "France",
+   "org": "XWiki SAS",
+   "scope": "8fa097de434a",
+   "type": "Open Source + Vendor"
+  },
   "Xerox": {
    "cna_id": "CNA-2023-0057",
    "country": "USA",
@@ -2919,6 +2933,13 @@
    "country": "USA",
    "org": "Xylem",
    "scope": "d116566e8d2a",
+   "type": "Vendor"
+  },
+  "Yealink": {
+   "cna_id": "CNA-2026-0091",
+   "country": "China",
+   "org": "Yealink Network Technology Co., Ltd.",
+   "scope": "beb1b01e873e",
    "type": "Vendor"
   },
   "YesWeHack": {
@@ -4485,6 +4506,10 @@
   [
    "2026-12-02",
    570
+  ],
+  [
+   "2026-12-03",
+   573
   ]
  ],
  "version": 1

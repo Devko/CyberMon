@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T06:08:27Z",
+ "generated_at": "2026-12-03T10:39:23Z",
  "window": "30_day",
  "world": {
   "cc": "XA",
@@ -635,17 +635,21 @@
    {
     "month": "2026-11",
     "validating_pc": 40.4
+   },
+   {
+    "month": "2026-12",
+    "validating_pc": 40.4
    }
   ],
   "latest": {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "validating_pc": 40.4,
-   "partial_pc": 8.9,
-   "seen": 588266685
+   "partial_pc": 9.0,
+   "seen": 587799484
   },
   "baseline": {
-   "month": "2016-11",
-   "validating_pc": 14.8
+   "month": "2016-12",
+   "validating_pc": 16.1
   }
  },
  "economies": [
@@ -863,7 +867,7 @@
      "validating_pc": 93.6
     },
     {
-     "month": "2026-11",
+     "month": "2026-12",
      "validating_pc": 93.4
     }
    ]
@@ -1082,7 +1086,7 @@
      "validating_pc": 54.6
     },
     {
-     "month": "2026-11",
+     "month": "2026-12",
      "validating_pc": 59.6
     }
    ]
@@ -1090,7 +1094,7 @@
   {
    "cc": "NG",
    "name": "Nigeria",
-   "latest_pc": 58.8,
+   "latest_pc": 58.9,
    "series": [
     {
      "month": "2013-12",
@@ -1301,15 +1305,15 @@
      "validating_pc": 61.5
     },
     {
-     "month": "2026-11",
-     "validating_pc": 58.8
+     "month": "2026-12",
+     "validating_pc": 58.9
     }
    ]
   },
   {
    "cc": "BR",
    "name": "Brazil",
-   "latest_pc": 48.5,
+   "latest_pc": 48.4,
    "series": [
     {
      "month": "2013-12",
@@ -1520,15 +1524,15 @@
      "validating_pc": 54.7
     },
     {
-     "month": "2026-11",
-     "validating_pc": 48.5
+     "month": "2026-12",
+     "validating_pc": 48.4
     }
    ]
   },
   {
    "cc": "RU",
    "name": "Russia",
-   "latest_pc": 40.9,
+   "latest_pc": 41.1,
    "series": [
     {
      "month": "2013-12",
@@ -1739,15 +1743,15 @@
      "validating_pc": 49.6
     },
     {
-     "month": "2026-11",
-     "validating_pc": 40.9
+     "month": "2026-12",
+     "validating_pc": 41.1
     }
    ]
   },
   {
    "cc": "ID",
    "name": "Indonesia",
-   "latest_pc": 39.9,
+   "latest_pc": 39.8,
    "series": [
     {
      "month": "2013-12",
@@ -1958,15 +1962,15 @@
      "validating_pc": 41.5
     },
     {
-     "month": "2026-11",
-     "validating_pc": 39.9
+     "month": "2026-12",
+     "validating_pc": 39.8
     }
    ]
   },
   {
    "cc": "US",
    "name": "United States",
-   "latest_pc": 32.2,
+   "latest_pc": 32.0,
    "series": [
     {
      "month": "2013-12",
@@ -2177,8 +2181,8 @@
      "validating_pc": 37.4
     },
     {
-     "month": "2026-11",
-     "validating_pc": 32.2
+     "month": "2026-12",
+     "validating_pc": 32.0
     }
    ]
   },
@@ -2396,7 +2400,7 @@
      "validating_pc": 20.8
     },
     {
-     "month": "2026-11",
+     "month": "2026-12",
      "validating_pc": 22.3
     }
    ]
@@ -2404,7 +2408,7 @@
   {
    "cc": "JP",
    "name": "Japan",
-   "latest_pc": 13.7,
+   "latest_pc": 13.6,
    "series": [
     {
      "month": "2013-12",
@@ -2615,8 +2619,8 @@
      "validating_pc": 14.9
     },
     {
-     "month": "2026-11",
-     "validating_pc": 13.7
+     "month": "2026-12",
+     "validating_pc": 13.6
     }
    ]
   },
@@ -2834,7 +2838,7 @@
      "validating_pc": 0.4
     },
     {
-     "month": "2026-11",
+     "month": "2026-12",
      "validating_pc": 0.7
     }
    ]
@@ -2854,7 +2858,7 @@
    },
    {
     "bucket": "25-50%",
-    "n": 47
+    "n": 45
    },
    {
     "bucket": "50-75%",
@@ -2862,7 +2866,7 @@
    },
    {
     "bucket": "75%+",
-    "n": 68
+    "n": 70
    }
   ]
  }
