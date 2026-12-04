@@ -1,6 +1,6 @@
 {
  "baseline_date": "2026-07-18",
- "last_observed": "2026-12-03",
+ "last_observed": "2026-12-04",
  "orgs": {
   "2N": {
    "cna_id": "CNA-2025-0060",
@@ -846,7 +846,7 @@
    "cna_id": "CNA-2024-0008",
    "country": "Greece",
    "org": "EU Agency for Cybersecurity (ENISA)",
-   "scope": "aeeef3808cf1",
+   "scope": "4031f2ff0543",
    "type": "Consortium"
   },
   "ERIC": {
@@ -4509,6 +4509,10 @@
   ],
   [
    "2026-12-03",
+   573
+  ],
+  [
+   "2026-12-04",
    573
   ]
  ],

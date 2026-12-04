@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T10:39:23Z",
- "as_of": "2026-12-03",
+ "generated_at": "2026-12-04T03:34:31Z",
+ "as_of": "2026-12-04",
  "ecosystems_read": [
   "GitHub Actions",
   "Go",
@@ -16,15 +16,15 @@
   "npm"
  ],
  "young_days": 90,
- "young_since": "2026-09-04",
+ "young_since": "2026-09-05",
  "min_n": 50,
  "catalog": {
-  "advisories": 36939,
-  "with_cve": 34068,
-  "without_cve": 2871,
+  "advisories": 36983,
+  "with_cve": 34110,
+  "without_cve": 2873,
   "without_cve_young": 103,
   "without_cve_pct": 7.8,
-  "withdrawn_excluded": 1302,
+  "withdrawn_excluded": 1305,
   "not_reviewed": 0,
   "multi_ecosystem": 325,
   "first_year": 2017,
@@ -114,9 +114,9 @@
   },
   {
    "year": 2026,
-   "total": 12278,
-   "with_cve": 11596,
-   "without_cve": 682,
+   "total": 12322,
+   "with_cve": 11638,
+   "without_cve": 684,
    "without_cve_young": 103,
    "without_cve_pct": 5.6,
    "partial": true
@@ -125,10 +125,10 @@
  "ecosystems": [
   {
    "ecosystem": "npm",
-   "total": 7839,
-   "with_cve": 6771,
+   "total": 7844,
+   "with_cve": 6776,
    "without_cve": 1068,
-   "without_cve_young": 30,
+   "without_cve_young": 28,
    "without_cve_pct": 13.6,
    "years": [
     {
@@ -205,18 +205,18 @@
     },
     {
      "year": 2026,
-     "total": 3589,
-     "with_cve": 3375,
+     "total": 3594,
+     "with_cve": 3380,
      "without_cve": 214,
-     "without_cve_young": 30,
+     "without_cve_young": 28,
      "without_cve_pct": 6.0
     }
    ]
   },
   {
    "ecosystem": "Maven",
-   "total": 7151,
-   "with_cve": 7055,
+   "total": 7153,
+   "with_cve": 7057,
    "without_cve": 96,
    "without_cve_young": 0,
    "without_cve_pct": 1.3,
@@ -295,8 +295,8 @@
     },
     {
      "year": 2026,
-     "total": 1065,
-     "with_cve": 1044,
+     "total": 1067,
+     "with_cve": 1046,
      "without_cve": 21,
      "without_cve_young": 0,
      "without_cve_pct": 2.0
@@ -305,10 +305,10 @@
   },
   {
    "ecosystem": "PyPI",
-   "total": 6711,
-   "with_cve": 6457,
-   "without_cve": 254,
-   "without_cve_young": 29,
+   "total": 6715,
+   "with_cve": 6462,
+   "without_cve": 253,
+   "without_cve_young": 28,
    "without_cve_pct": 3.8,
    "years": [
     {
@@ -385,21 +385,21 @@
     },
     {
      "year": 2026,
-     "total": 2618,
-     "with_cve": 2509,
-     "without_cve": 109,
-     "without_cve_young": 29,
-     "without_cve_pct": 4.2
+     "total": 2622,
+     "with_cve": 2514,
+     "without_cve": 108,
+     "without_cve_young": 28,
+     "without_cve_pct": 4.1
     }
    ]
   },
   {
    "ecosystem": "Packagist",
-   "total": 6539,
-   "with_cve": 5926,
+   "total": 6564,
+   "with_cve": 5951,
    "without_cve": 613,
    "without_cve_young": 1,
-   "without_cve_pct": 9.4,
+   "without_cve_pct": 9.3,
    "years": [
     {
      "year": 2017,
@@ -475,8 +475,8 @@
     },
     {
      "year": 2026,
-     "total": 1512,
-     "with_cve": 1465,
+     "total": 1537,
+     "with_cve": 1490,
      "without_cve": 47,
      "without_cve_young": 1,
      "without_cve_pct": 3.1
@@ -485,10 +485,10 @@
   },
   {
    "ecosystem": "Go",
-   "total": 5027,
-   "with_cve": 4665,
-   "without_cve": 362,
-   "without_cve_young": 28,
+   "total": 5031,
+   "with_cve": 4667,
+   "without_cve": 364,
+   "without_cve_young": 30,
    "without_cve_pct": 7.2,
    "years": [
     {
@@ -565,20 +565,20 @@
     },
     {
      "year": 2026,
-     "total": 2275,
-     "with_cve": 2135,
-     "without_cve": 140,
-     "without_cve_young": 28,
+     "total": 2279,
+     "with_cve": 2137,
+     "without_cve": 142,
+     "without_cve_young": 30,
      "without_cve_pct": 6.2
     }
    ]
   },
   {
    "ecosystem": "crates.io",
-   "total": 1547,
+   "total": 1548,
    "with_cve": 1167,
-   "without_cve": 380,
-   "without_cve_young": 10,
+   "without_cve": 381,
+   "without_cve_young": 11,
    "without_cve_pct": 24.6,
    "years": [
     {
@@ -655,11 +655,11 @@
     },
     {
      "year": 2026,
-     "total": 514,
+     "total": 515,
      "with_cve": 393,
-     "without_cve": 121,
-     "without_cve_young": 10,
-     "without_cve_pct": 23.5
+     "without_cve": 122,
+     "without_cve_young": 11,
+     "without_cve_pct": 23.7
     }
    ]
   },
@@ -755,8 +755,8 @@
   },
   {
    "ecosystem": "RubyGems",
-   "total": 1165,
-   "with_cve": 1120,
+   "total": 1168,
+   "with_cve": 1123,
    "without_cve": 45,
    "without_cve_young": 1,
    "without_cve_pct": 3.9,
@@ -835,11 +835,11 @@
     },
     {
      "year": 2026,
-     "total": 262,
-     "with_cve": 250,
+     "total": 265,
+     "with_cve": 253,
      "without_cve": 12,
      "without_cve_young": 1,
-     "without_cve_pct": 4.6
+     "without_cve_pct": 4.5
     }
    ]
   },
@@ -1207,28 +1207,28 @@
  "severity": [
   {
    "level": "CRITICAL",
-   "with_cve": 4125,
-   "without_cve": 648,
+   "with_cve": 4128,
+   "without_cve": 647,
    "with_cve_pct": 12.1,
-   "without_cve_pct": 22.6
+   "without_cve_pct": 22.5
   },
   {
    "level": "HIGH",
-   "with_cve": 12631,
+   "with_cve": 12640,
    "without_cve": 845,
    "with_cve_pct": 37.1,
    "without_cve_pct": 29.4
   },
   {
    "level": "MODERATE",
-   "with_cve": 14988,
-   "without_cve": 1015,
+   "with_cve": 15014,
+   "without_cve": 1018,
    "with_cve_pct": 44.0,
    "without_cve_pct": 35.4
   },
   {
    "level": "LOW",
-   "with_cve": 2324,
+   "with_cve": 2328,
    "without_cve": 363,
    "with_cve_pct": 6.8,
    "without_cve_pct": 12.6
@@ -1242,7 +1242,7 @@
   }
  ],
  "cve_lag": {
-  "n": 28320,
+  "n": 28353,
   "later_30d": 240,
   "later_90d": 114,
   "later_365d": 32

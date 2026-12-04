@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T10:39:23Z",
+ "generated_at": "2026-12-04T03:34:31Z",
  "roster_size": {
   "min_n": 2,
   "current": 573,
@@ -501,6 +501,10 @@
    {
     "date": "2026-12-03",
     "size": 573
+   },
+   {
+    "date": "2026-12-04",
+    "size": 573
    }
   ]
  },
@@ -546,16 +550,16 @@
     "onboarded": 3,
     "departed": 1,
     "renamed": 0,
-    "scope_changed": 0
+    "scope_changed": 1
    }
   ],
   "totals": {
    "onboarded": 45,
    "departed": 2,
    "renamed": 2,
-   "scope_changed": 18
+   "scope_changed": 19
   },
-  "events_total": 67,
+  "events_total": 68,
   "first_observed": "2026-07-21"
  },
  "roster_mix": {
@@ -601,19 +605,19 @@
   "by_role": [
    {
     "label": "CNA",
-    "n": 570
+    "n": 569
    },
    {
     "label": "Root",
-    "n": 8
+    "n": 7
    },
    {
     "label": "CNA-LR",
-    "n": 3
+    "n": 4
    },
    {
     "label": "Top-Level Root",
-    "n": 2
+    "n": 3
    },
    {
     "label": "ADP",
@@ -627,29 +631,29 @@
   "by_tlr": [
    {
     "label": "mitre",
-    "n": 479
+    "n": 447
    },
    {
     "label": "CISA",
     "n": 92
    },
    {
+    "label": "ENISA",
+    "n": 31
+   },
+   {
     "label": "n/a",
-    "n": 2
+    "n": 3
    }
   ],
   "by_root": [
    {
     "label": "n/a",
-    "n": 397
+    "n": 428
    },
    {
     "label": "icscert",
     "n": 90
-   },
-   {
-    "label": "ENISA",
-    "n": 31
    },
    {
     "label": "redhat",
@@ -860,8 +864,8 @@
   "top_type": "Vendor",
   "top_type_n": 464,
   "country_count": 44,
-  "root_count": 7,
-  "mitre_n": 479,
+  "root_count": 6,
+  "mitre_n": 447,
   "cisa_n": 92,
   "assigning_n": 572
  }

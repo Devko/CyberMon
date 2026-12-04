@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-03T10:39:23Z",
+ "generated_at": "2026-12-04T03:34:31Z",
  "base_date": "2021-12-23",
- "last_observed": "2026-12-03",
+ "last_observed": "2026-12-04",
  "missed_nights": [
   "2026-08-02",
   "2026-08-28",
@@ -55,7 +55,7 @@
    "first_observed": "2021-12-23",
    "capture_until": "2026-06-30",
    "nightly_from": "2026-07-11",
-   "events": 4458
+   "events": 4459
   },
   "rescore": {
    "first_observed": "2026-07-15",
@@ -63,8 +63,8 @@
   },
   "epss": {
    "first_observed": "2026-07-18",
-   "events": 107,
-   "nights": 119,
+   "events": 108,
+   "nights": 120,
    "excluded_reset": 0,
    "excluded_anomaly": 12,
    "excluded": [
@@ -105,7 +105,7 @@
   }
  },
  "counts": {
-  "kev_added": 1508,
+  "kev_added": 1509,
   "kev_removed": 9,
   "kev_flag": 318,
   "kev_due": 22,
@@ -115,9 +115,9 @@
   "version_shift": 32,
   "first_score": 5922,
   "score_removed": 7,
-  "epss_move": 107
+  "epss_move": 108
  },
- "cves": 8000,
+ "cves": 8001,
  "events": [
   "26|CVE-2013-3900|0||1",
   "26|CVE-2015-7450|0||1",
@@ -10832,6 +10832,8 @@
   "1806|CVE-2026-107203|6|v3.1 5.4->v3.1 7.6 (redhat)|0",
   "1806|CVE-2026-131575|6|v3.1 7.5->v3.1 8.1 (Tanium)|0",
   "1806|CVE-2026-59415|6|v3.1 10.0->v3.1 8.1 (vmware)|0",
-  "1806|CVE-2026-51977|8|v3.1 9.1 (mitre)|0"
+  "1806|CVE-2026-51977|8|v3.1 9.1 (mitre)|0",
+  "1806|CVE-2026-61500|10|0.06452->0.55320|0",
+  "1807|CVE-2026-87887|0||0"
  ]
 }

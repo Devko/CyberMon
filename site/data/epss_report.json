@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T10:39:23Z",
+ "generated_at": "2026-12-04T03:34:31Z",
  "min_n": 10,
  "model_eras": [
   {
@@ -104,7 +104,7 @@
    "pct_1_to_10pct": 23.4,
    "pct_above_10pct": 24.3,
    "ungradeable": 87,
-   "pending": 0
+   "pending": 1
   }
  ],
  "distribution": {
@@ -208,14 +208,14 @@
   "median_percentile": 82.2
  },
  "catalog": {
-  "total": 1810,
+  "total": 1811,
   "graded": 1473,
   "ungradeable": {
    "pre_epss": 0,
    "listed_before_publication": 238,
    "no_prior_score": 99
   },
-  "pending_backfill": 0
+  "pending_backfill": 1
  },
  "headline": {
   "graded": 1473,

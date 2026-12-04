@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T10:39:23Z",
+ "generated_at": "2026-12-04T03:34:31Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -159,14 +159,14 @@
   },
   {
    "year": 2026,
-   "published": 108469,
-   "named": 105060,
-   "ai": 3415,
+   "published": 109735,
+   "named": 106326,
+   "ai": 3449,
    "by_category": {
     "frameworks": 257,
     "serving": 407,
-    "platforms": 193,
-    "apps": 2558
+    "platforms": 194,
+    "apps": 2591
    },
    "top_product": {
     "label": "OpenClaw",
@@ -185,37 +185,37 @@
    },
    {
     "year": 2024,
-    "pct": 9.6
+    "pct": 9.5
    },
    {
     "year": 2025,
-    "pct": 14.9
+    "pct": 14.8
    },
    {
     "year": 2026,
-    "pct": 73.6
+    "pct": 73.8
    }
   ]
  },
  "cwe": {
-  "n": 4640,
+  "n": 4674,
   "no_cwe": 18,
   "no_cwe_pct": 0.4,
-  "baseline_no_cwe_pct": 10.2,
+  "baseline_no_cwe_pct": 10.6,
   "top": [
-   {
-    "cwe": "CWE-22",
-    "name": "Path traversal",
-    "n": 373,
-    "pct": 8.0,
-    "baseline_pct": 2.7
-   },
    {
     "cwe": "CWE-918",
     "name": "Server-side request forgery (SSRF)",
-    "n": 372,
-    "pct": 8.0,
+    "n": 377,
+    "pct": 8.1,
     "baseline_pct": 1.6
+   },
+   {
+    "cwe": "CWE-22",
+    "name": "Path traversal",
+    "n": 375,
+    "pct": 8.0,
+    "baseline_pct": 2.7
    },
    {
     "cwe": "CWE-502",
@@ -227,21 +227,21 @@
    {
     "cwe": "CWE-94",
     "name": "Code injection",
-    "n": 223,
-    "pct": 4.8,
+    "n": 228,
+    "pct": 4.9,
     "baseline_pct": 1.2
    },
    {
     "cwe": "CWE-862",
     "name": "Missing authorization",
-    "n": 209,
+    "n": 210,
     "pct": 4.5,
     "baseline_pct": 5.0
    },
    {
     "cwe": "CWE-863",
     "name": "Incorrect authorization",
-    "n": 209,
+    "n": 210,
     "pct": 4.5,
     "baseline_pct": 1.9
    },
@@ -250,31 +250,31 @@
     "name": "Cross-site scripting",
     "n": 153,
     "pct": 3.3,
-    "baseline_pct": 11.0
+    "baseline_pct": 10.9
    },
    {
     "cwe": "CWE-639",
     "name": "Authz bypass via user-controlled key",
-    "n": 148,
-    "pct": 3.2,
+    "n": 152,
+    "pct": 3.3,
     "baseline_pct": 1.8
    },
    {
     "cwe": "CWE-78",
     "name": "OS command injection",
-    "n": 147,
+    "n": 149,
     "pct": 3.2,
     "baseline_pct": 2.1
    },
    {
     "cwe": "CWE-306",
     "name": "Missing authentication",
-    "n": 127,
+    "n": 128,
     "pct": 2.7,
     "baseline_pct": 1.5
    }
   ],
-  "top_share_pct": 47.5,
+  "top_share_pct": 47.6,
   "ai_specific": {
    "ids": [
     "CWE-1039",
@@ -285,15 +285,15 @@
   }
  },
  "exploited": {
-  "n": 4640,
-  "baseline_n": 220750,
+  "n": 4674,
+  "baseline_n": 221982,
   "kev": 12,
   "kev_pct": 0.3,
   "kev_baseline_pct": 0.3,
   "kev_expected": 12.8,
   "poc": 32,
   "poc_pct": 0.7,
-  "poc_baseline_pct": 1.6,
+  "poc_baseline_pct": 1.5,
   "poc_expected": 72.2,
   "nuclei": 130,
   "nuclei_pct": 2.8,
@@ -367,13 +367,13 @@
    "key": "langflow",
    "label": "Langflow",
    "category": "apps",
-   "n": 234,
-   "all_years": 234,
+   "n": 263,
+   "all_years": 263,
    "first_year": 2024,
    "kev": 6,
    "poc": 13,
    "top_cna": "ibm",
-   "top_cna_pct": 79.1
+   "top_cna_pct": 81.4
   },
   {
    "key": "praison",
@@ -534,46 +534,46 @@
  ],
  "product_count": 152,
  "cnas": {
-  "n": 4640,
+  "n": 4674,
   "cna_count": 42,
   "top": [
    {
     "cna": "GitHub_M",
     "n": 1304,
-    "pct": 28.1
+    "pct": 27.9
    },
    {
     "cna": "VulnCheck",
     "n": 1155,
-    "pct": 24.9
+    "pct": 24.7
    },
    {
     "cna": "@huntr_ai",
     "n": 703,
-    "pct": 15.2
+    "pct": 15.0
    },
    {
     "cna": "VulDB",
-    "n": 469,
+    "n": 472,
     "pct": 10.1
    },
    {
-    "cna": "nvidia",
-    "n": 236,
-    "pct": 5.1
+    "cna": "ibm",
+    "n": 250,
+    "pct": 5.3
    }
   ],
-  "top3_pct": 68.1
+  "top3_pct": 67.7
  },
  "headline": {
   "latest_year": 2025,
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3415,
+  "current_ai": 3449,
   "current_share_pct": 3.1,
   "lead_label": "OpenClaw",
   "lead_n": 677,
-  "lead_pct": 14.6
+  "lead_pct": 14.5
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T10:39:23Z",
+ "generated_at": "2026-12-04T03:34:31Z",
  "min_n": 10,
  "min_vendor_entries": 5,
  "years": [
@@ -35,9 +35,9 @@
   },
   {
    "year": 2026,
-   "total": 326,
+   "total": 327,
    "security": 55,
-   "pct_security": 16.9
+   "pct_security": 16.8
   }
  ],
  "vendors": [
@@ -589,13 +589,13 @@
    "pct_known": 35.1
   },
   "other": {
-   "total": 1585,
+   "total": 1586,
    "known": 283,
-   "pct_known": 17.9
+   "pct_known": 17.8
   }
  },
  "catalog": {
-  "total": 1810,
+  "total": 1811,
   "security": 225,
   "pct_security": 12.4,
   "classifier_version": 2,

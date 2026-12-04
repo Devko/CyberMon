@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T10:39:23Z",
+ "generated_at": "2026-12-04T03:34:31Z",
  "matched": {
-  "total_kev": 1810,
-  "matched_cve": 1810,
+  "total_kev": 1811,
+  "matched_cve": 1811,
   "unmatched_cve": 0
  },
  "launch_backfill": {
@@ -40,12 +40,12 @@
   },
   {
    "year": 2026,
-   "n": 326,
+   "n": 327,
    "median_days": 11.0,
    "p25_days": 1.0,
-   "p75_days": 124.5,
+   "p75_days": 123.0,
    "pct_negative": 2.1,
-   "pct_over_365d": 17.2
+   "pct_over_365d": 17.1
   }
  ],
  "latency_buckets": [
@@ -56,8 +56,8 @@
   },
   {
    "bucket": "0-7d",
-   "n": 377,
-   "pct": 39.9
+   "n": 378,
+   "pct": 40.0
   },
   {
    "bucket": "8-30d",
@@ -182,9 +182,9 @@
   },
   {
    "year": 2026,
-   "n": 326,
+   "n": 327,
    "over_1y": 56,
-   "pct_over_1y": 17.2,
+   "pct_over_1y": 17.1,
    "buckets": [
     {
      "bucket": "1-3y",
@@ -199,7 +199,7 @@
     {
      "bucket": "5-10y",
      "n": 8,
-     "pct": 2.5
+     "pct": 2.4
     },
     {
      "bucket": "10y+",
@@ -211,9 +211,9 @@
  ],
  "oldest_recent": {
   "window_days": 365,
-  "since": "2025-12-04",
-  "until": "2026-12-03",
-  "n_listed": 343,
+  "since": "2025-12-05",
+  "until": "2026-12-04",
+  "n_listed": 344,
   "n_over_10y": 15,
   "entries": [
    {
@@ -316,7 +316,7 @@
   },
   {
    "year": 2026,
-   "n": 326,
+   "n": 327,
    "median_days": 3.0,
    "p25_days": 3.0,
    "p75_days": 14.0

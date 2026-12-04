@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T10:39:23Z",
+ "generated_at": "2026-12-04T03:34:31Z",
  "min_n": 50,
  "months": [
   {
@@ -148,11 +148,11 @@
   },
   {
    "month": "2025-10",
-   "enriched": 5123,
-   "ssvc": 5123,
-   "cvss": 2370,
-   "cwe": 2070,
-   "legacy": 1512,
+   "enriched": 5119,
+   "ssvc": 5119,
+   "cvss": 2366,
+   "cwe": 2066,
+   "legacy": 1508,
    "backfill": false
   },
   {
@@ -229,10 +229,10 @@
   },
   {
    "month": "2026-07",
-   "enriched": 9463,
-   "ssvc": 9463,
+   "enriched": 9462,
+   "ssvc": 9462,
    "cvss": 2062,
-   "cwe": 2323,
+   "cwe": 2322,
    "legacy": 107,
    "backfill": false
   },
@@ -256,17 +256,17 @@
   },
   {
    "month": "2026-10",
-   "enriched": 17361,
-   "ssvc": 17361,
-   "cvss": 2343,
-   "cwe": 3495,
-   "legacy": 1078,
+   "enriched": 17358,
+   "ssvc": 17358,
+   "cvss": 2342,
+   "cwe": 3494,
+   "legacy": 1077,
    "backfill": false
   },
   {
    "month": "2026-11",
-   "enriched": 18467,
-   "ssvc": 18467,
+   "enriched": 18465,
+   "ssvc": 18465,
    "cvss": 2869,
    "cwe": 2698,
    "legacy": 787,
@@ -274,27 +274,27 @@
   },
   {
    "month": "2026-12",
-   "enriched": 2056,
-   "ssvc": 2055,
-   "cvss": 272,
-   "cwe": 230,
-   "legacy": 9,
+   "enriched": 2743,
+   "ssvc": 2742,
+   "cvss": 325,
+   "cwe": 245,
+   "legacy": 16,
    "backfill": false
   }
  ],
  "adds": {
-  "total": 230361,
-  "ssvc": 230359,
+  "total": 231038,
+  "ssvc": 231036,
   "pct_ssvc": 100.0,
-  "cvss": 48220,
+  "cvss": 48268,
   "pct_cvss": 20.9,
-  "cwe": 45489,
+  "cwe": 45498,
   "pct_cwe": 19.7
  },
  "providers": [
   {
    "provider": "CISA-ADP",
-   "n": 230361,
+   "n": 231038,
    "pct": 55.2
   },
   {
@@ -304,13 +304,13 @@
   }
  ],
  "headline": {
-  "total_published": 417346,
-  "total_cisa": 230361,
+  "total_published": 418612,
+  "total_cisa": 231038,
   "pct_cisa": 55.2,
   "first_month": "2024-06",
   "last_month": "2026-12",
   "peak_month": "2026-11",
-  "peak_enriched": 18467,
+  "peak_enriched": 18465,
   "sole_enricher": "CISA-ADP",
   "backfill_month_count": 3
  }

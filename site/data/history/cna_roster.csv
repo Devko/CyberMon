@@ -66,3 +66,4 @@ observed_date,short_name,change_type,org,country,type,from_short_name
 2026-12-03,Passbolt,onboarded,Passbolt SA,Luxembourg,Open Source + Vendor,
 2026-12-03,XWiki,onboarded,XWiki SAS,France,Open Source + Vendor,
 2026-12-03,Yealink,onboarded,"Yealink Network Technology Co., Ltd.",China,Vendor,
+2026-12-04,ENISA,scope_changed,EU Agency for Cybersecurity (ENISA),Greece,Consortium,

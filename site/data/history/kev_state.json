@@ -19718,6 +19718,17 @@
    "ransom": "Unknown",
    "vendor": "Acronis"
   },
+  "CVE-2026-87887": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-03",
+   "desc": "2d379b4c596a",
+   "due": "2026-12-17",
+   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "notes": "01c7a46b18d0",
+   "product": "Acronis Backup",
+   "ransom": "Unknown",
+   "vendor": "Acronis"
+  },
   "CVE-2026-87902": {
    "action": "ba0d649eb29b",
    "added": "2026-09-25",
@@ -19917,7 +19928,7 @@
    "vendor": "GitLab"
   }
  },
- "last_observed": "2026-12-03",
+ "last_observed": "2026-12-04",
  "removed": {
   "CVE-2021-4043": {
    "added": "2024-09-30",

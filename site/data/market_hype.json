@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T10:39:23Z",
+ "generated_at": "2026-12-04T03:34:31Z",
  "window_months": 60,
  "sources": [
   "gdelt",
@@ -897,8 +897,8 @@
      },
      {
       "month": "2026-11",
-      "n": 9,
-      "index": 90.0
+      "n": 10,
+      "index": 100.0
      }
     ],
     "wiki": [
@@ -1506,8 +1506,8 @@
     },
     "arxiv": {
      "latest_month": "2026-11",
-     "pct_change": 15.1,
-     "n_latest_12m": 84,
+     "pct_change": 16.4,
+     "n_latest_12m": 85,
      "n_prior_12m": 73
     },
     "wiki": {
@@ -11214,8 +11214,8 @@
      },
      {
       "month": "2026-11",
-      "n": 10,
-      "index": 47.6
+      "n": 11,
+      "index": 52.4
      }
     ],
     "wiki": [
@@ -11713,8 +11713,8 @@
     },
     "arxiv": {
      "latest_month": "2026-11",
-     "pct_change": 274.5,
-     "n_latest_12m": 176,
+     "pct_change": 276.6,
+     "n_latest_12m": 177,
      "n_prior_12m": 47
     },
     "wiki": {
@@ -11732,8 +11732,8 @@
    },
    "divergence": {
     "gdelt_index_avg3m": 31.4,
-    "arxiv_index_avg3m": 55.6,
-    "research_vs_media_index": 24.2,
+    "arxiv_index_avg3m": 57.2,
+    "research_vs_media_index": 25.8,
     "direction": "research_leads"
    }
   },
@@ -13207,7 +13207,7 @@
      },
      {
       "month": "2026-08",
-      "n": 1088,
+      "n": 1089,
       "index": 47.1
      },
      {
@@ -13217,8 +13217,8 @@
      },
      {
       "month": "2026-10",
-      "n": 775,
-      "index": 33.5
+      "n": 776,
+      "index": 33.6
      },
      {
       "month": "2026-11",
@@ -13255,7 +13255,7 @@
     "edgar": {
      "latest_month": "2026-11",
      "pct_change": 15.6,
-     "n_latest_12m": 14560,
+     "n_latest_12m": 14562,
      "n_prior_12m": 12596
     }
    },
@@ -19571,6 +19571,11 @@
       "month": "2026-10",
       "n": 27,
       "index": 16.7
+     },
+     {
+      "month": "2026-11",
+      "n": 9,
+      "index": 5.6
      }
     ],
     "hn": [
@@ -20638,7 +20643,12 @@
     ]
    },
    "yoy": {
-    "gdelt": null,
+    "gdelt": {
+     "latest_month": "2026-11",
+     "pct_change": -6.9,
+     "n_latest_12m": 618,
+     "n_prior_12m": 664
+    },
     "hn": null,
     "arxiv": null,
     "wiki": {

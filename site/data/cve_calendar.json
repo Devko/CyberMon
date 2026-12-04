@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T10:39:23Z",
+ "generated_at": "2026-12-04T03:34:31Z",
  "min_n": 500,
  "id_age": {
   "years": [
@@ -291,14 +291,14 @@
    },
    {
     "year": 2026,
-    "n": 108469,
-    "same_year": 100627,
-    "one_year": 5424,
+    "n": 109735,
+    "same_year": 101889,
+    "one_year": 5428,
     "two_plus": 2418,
-    "pct_same_year": 92.8,
-    "pct_one_year": 5.0,
+    "pct_same_year": 92.9,
+    "pct_one_year": 4.9,
     "pct_two_plus": 2.2,
-    "pct_prior_year": 7.2
+    "pct_prior_year": 7.1
    }
   ],
   "clamped_negative": 0,
@@ -885,23 +885,23 @@
    },
    {
     "year": 2026,
-    "n": 108469,
+    "n": 109735,
     "counts": [
      15610,
      30207,
      19352,
-     17697,
-     15166,
+     18964,
+     15165,
      5753,
      4684
     ],
     "pct": [
-     14.4,
-     27.8,
-     17.8,
-     16.3,
-     14.0,
-     5.3,
+     14.2,
+     27.5,
+     17.6,
+     17.3,
+     13.8,
+     5.2,
      4.3
     ]
    }
@@ -1202,10 +1202,10 @@
    },
    {
     "year": 2026,
-    "n": 108469,
+    "n": 109735,
     "on_pt": 10598,
-    "pct": 9.8,
-    "tuesday_baseline_pct": 5.4,
+    "pct": 9.7,
+    "tuesday_baseline_pct": 5.3,
     "top_day": {
      "date": "2026-10-13",
      "n": 2291
