@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T03:34:31Z",
- "as_of": "2026-12-04",
+ "generated_at": "2026-12-05T11:09:56Z",
+ "as_of": "2026-12-05",
  "ecosystems_read": [
   "GitHub Actions",
   "Go",
@@ -16,12 +16,12 @@
   "npm"
  ],
  "young_days": 90,
- "young_since": "2026-09-05",
+ "young_since": "2026-09-06",
  "min_n": 50,
  "catalog": {
   "advisories": 36983,
-  "with_cve": 34110,
-  "without_cve": 2873,
+  "with_cve": 34111,
+  "without_cve": 2872,
   "without_cve_young": 103,
   "without_cve_pct": 7.8,
   "withdrawn_excluded": 1305,
@@ -115,10 +115,10 @@
   {
    "year": 2026,
    "total": 12322,
-   "with_cve": 11638,
-   "without_cve": 684,
+   "with_cve": 11639,
+   "without_cve": 683,
    "without_cve_young": 103,
-   "without_cve_pct": 5.6,
+   "without_cve_pct": 5.5,
    "partial": true
   }
  ],
@@ -306,8 +306,8 @@
   {
    "ecosystem": "PyPI",
    "total": 6715,
-   "with_cve": 6462,
-   "without_cve": 253,
+   "with_cve": 6463,
+   "without_cve": 252,
    "without_cve_young": 28,
    "without_cve_pct": 3.8,
    "years": [
@@ -386,8 +386,8 @@
     {
      "year": 2026,
      "total": 2622,
-     "with_cve": 2514,
-     "without_cve": 108,
+     "with_cve": 2515,
+     "without_cve": 107,
      "without_cve_young": 28,
      "without_cve_pct": 4.1
     }
@@ -1221,8 +1221,8 @@
   },
   {
    "level": "MODERATE",
-   "with_cve": 15014,
-   "without_cve": 1018,
+   "with_cve": 15015,
+   "without_cve": 1017,
    "with_cve_pct": 44.0,
    "without_cve_pct": 35.4
   },

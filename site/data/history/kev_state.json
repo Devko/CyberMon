@@ -17969,6 +17969,17 @@
    "ransom": "Unknown",
    "vendor": "Drupal"
   },
+  "CVE-2026-139934": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-04",
+   "desc": "f2047b1c6b27",
+   "due": "2026-12-07",
+   "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+   "notes": "33eef8f4f4d9",
+   "product": "Azure API Management (APIM)",
+   "ransom": "Unknown",
+   "vendor": "Microsoft"
+  },
   "CVE-2026-15409": {
    "action": "ba0d649eb29b",
    "added": "2026-07-14",
@@ -19509,6 +19520,28 @@
    "ransom": "Unknown",
    "vendor": "Cisco"
   },
+  "CVE-2026-80325": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-04",
+   "desc": "d748635c241a",
+   "due": "2026-12-07",
+   "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+   "notes": "30070005972e",
+   "product": "PingIDM",
+   "ransom": "Unknown",
+   "vendor": "Ping Identity"
+  },
+  "CVE-2026-80326": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-04",
+   "desc": "6fad502155ed",
+   "due": "2026-12-07",
+   "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+   "notes": "fd1fe51b6c0a",
+   "product": "PingIDM",
+   "ransom": "Unknown",
+   "vendor": "Ping Identity"
+  },
   "CVE-2026-8037": {
    "action": "ba0d649eb29b",
    "added": "2026-08-07",
@@ -19928,7 +19961,7 @@
    "vendor": "GitLab"
   }
  },
- "last_observed": "2026-12-04",
+ "last_observed": "2026-12-05",
  "removed": {
   "CVE-2021-4043": {
    "added": "2024-09-30",

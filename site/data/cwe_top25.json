@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T03:34:31Z",
+ "generated_at": "2026-12-05T11:09:56Z",
  "official_year": 2025,
  "official_years": [
   2023,
@@ -13,7 +13,7 @@
  "window_years": 5,
  "min_n": 2000,
  "measured_total": 120201,
- "kev_total": 1596,
+ "kev_total": 1599,
  "ranks": [
   {
    "cwe": "CWE-79",
@@ -166,7 +166,7 @@
    "measured_rank": 22,
    "measured_n": 1279,
    "measured_share": 1.1,
-   "kev_n": 22
+   "kev_n": 23
   },
   {
    "cwe": "CWE-20",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T03:34:31Z",
+ "generated_at": "2026-12-05T11:09:56Z",
  "window_years": 3,
  "min_cves": 100,
  "cnas": [
@@ -24,11 +24,11 @@
   {
    "cna": "twcert",
    "org": "twcert",
-   "n": 492,
+   "n": 495,
    "avg_cvss": 8.0,
    "median_cvss": 8.7,
-   "pct_geq_9": 29.3,
-   "pct_geq_7": 75.8
+   "pct_geq_9": 29.1,
+   "pct_geq_7": 75.6
   },
   {
    "cna": "talos",
@@ -51,11 +51,11 @@
   {
    "cna": "TR-CERT",
    "org": "TR-CERT",
-   "n": 726,
+   "n": 731,
    "avg_cvss": 7.6,
    "median_cvss": 7.5,
-   "pct_geq_9": 25.8,
-   "pct_geq_7": 63.4
+   "pct_geq_9": 25.7,
+   "pct_geq_7": 63.5
   },
   {
    "cna": "tenable",
@@ -87,29 +87,29 @@
   {
    "cna": "TuranSec",
    "org": "TuranSec",
-   "n": 203,
+   "n": 208,
    "avg_cvss": 7.9,
    "median_cvss": 8.1,
-   "pct_geq_9": 21.7,
-   "pct_geq_7": 77.8
+   "pct_geq_9": 22.1,
+   "pct_geq_7": 78.4
   },
   {
    "cna": "INCIBE",
    "org": "INCIBE",
-   "n": 1058,
+   "n": 1059,
    "avg_cvss": 7.1,
    "median_cvss": 7.1,
    "pct_geq_9": 20.0,
-   "pct_geq_7": 53.0
+   "pct_geq_7": 53.1
   },
   {
    "cna": "Joomla",
    "org": "Joomla",
-   "n": 519,
+   "n": 539,
    "avg_cvss": 7.4,
-   "median_cvss": 7.2,
-   "pct_geq_9": 19.8,
-   "pct_geq_7": 55.3
+   "median_cvss": 7.1,
+   "pct_geq_9": 19.9,
+   "pct_geq_7": 54.5
   },
   {
    "cna": "WatchGuard",
@@ -204,20 +204,11 @@
   {
    "cna": "CERT-PL",
    "org": "CERT-PL",
-   "n": 617,
+   "n": 618,
    "avg_cvss": 6.7,
    "median_cvss": 6.9,
    "pct_geq_9": 15.4,
-   "pct_geq_7": 43.3
-  },
-  {
-   "cna": "rapid7",
-   "org": "rapid7",
-   "n": 178,
-   "avg_cvss": 7.0,
-   "median_cvss": 7.2,
-   "pct_geq_9": 14.6,
-   "pct_geq_7": 55.1
+   "pct_geq_7": 43.2
   },
   {
    "cna": "3DS",
@@ -227,6 +218,15 @@
    "median_cvss": 8.7,
    "pct_geq_9": 14.6,
    "pct_geq_7": 98.1
+  },
+  {
+   "cna": "rapid7",
+   "org": "rapid7",
+   "n": 181,
+   "avg_cvss": 7.0,
+   "median_cvss": 7.2,
+   "pct_geq_9": 14.4,
+   "pct_geq_7": 54.1
   },
   {
    "cna": "CERTVDE",
@@ -274,15 +274,6 @@
    "pct_geq_7": 58.3
   },
   {
-   "cna": "Arista",
-   "org": "Arista",
-   "n": 157,
-   "avg_cvss": 7.0,
-   "median_cvss": 7.1,
-   "pct_geq_9": 13.4,
-   "pct_geq_7": 57.3
-  },
-  {
    "cna": "CERT-In",
    "org": "CERT-In",
    "n": 149,
@@ -292,13 +283,13 @@
    "pct_geq_7": 67.1
   },
   {
-   "cna": "Fluid Attacks",
-   "org": "Fluid Attacks",
-   "n": 166,
+   "cna": "Arista",
+   "org": "Arista",
+   "n": 165,
    "avg_cvss": 7.0,
    "median_cvss": 7.0,
    "pct_geq_9": 13.3,
-   "pct_geq_7": 54.2
+   "pct_geq_7": 55.8
   },
   {
    "cna": "samsung.tv_appliance",
@@ -310,12 +301,21 @@
    "pct_geq_7": 32.7
   },
   {
+   "cna": "Fluid Attacks",
+   "org": "Fluid Attacks",
+   "n": 167,
+   "avg_cvss": 7.0,
+   "median_cvss": 7.0,
+   "pct_geq_9": 13.2,
+   "pct_geq_7": 53.9
+  },
+  {
    "cna": "Linux",
    "org": "Linux",
-   "n": 6905,
+   "n": 7007,
    "avg_cvss": 8.1,
    "median_cvss": 7.8,
-   "pct_geq_9": 12.8,
+   "pct_geq_9": 12.6,
    "pct_geq_7": 100.0
   },
   {
@@ -328,22 +328,31 @@
    "pct_geq_7": 39.3
   },
   {
-   "cna": "VulnCheck",
-   "org": "VulnCheck",
-   "n": 13661,
-   "avg_cvss": 7.2,
-   "median_cvss": 7.1,
-   "pct_geq_9": 11.8,
-   "pct_geq_7": 57.2
+   "cna": "Zohocorp",
+   "org": "Zohocorp",
+   "n": 135,
+   "avg_cvss": 7.7,
+   "median_cvss": 8.1,
+   "pct_geq_9": 11.9,
+   "pct_geq_7": 81.5
   },
   {
    "cna": "GitHub_M",
    "org": "GitHub_M",
-   "n": 18709,
+   "n": 18745,
    "avg_cvss": 6.9,
    "median_cvss": 7.1,
    "pct_geq_9": 11.7,
    "pct_geq_7": 52.0
+  },
+  {
+   "cna": "VulnCheck",
+   "org": "VulnCheck",
+   "n": 13897,
+   "avg_cvss": 7.2,
+   "median_cvss": 7.1,
+   "pct_geq_9": 11.7,
+   "pct_geq_7": 56.9
   },
   {
    "cna": "WSO2",
@@ -364,13 +373,13 @@
    "pct_geq_7": 93.1
   },
   {
-   "cna": "Zohocorp",
-   "org": "Zohocorp",
-   "n": 132,
-   "avg_cvss": 7.7,
-   "median_cvss": 8.1,
-   "pct_geq_9": 11.4,
-   "pct_geq_7": 81.1
+   "cna": "dotCMS",
+   "org": "dotCMS",
+   "n": 115,
+   "avg_cvss": 6.9,
+   "median_cvss": 7.1,
+   "pct_geq_9": 11.3,
+   "pct_geq_7": 55.7
   },
   {
    "cna": "sap",
@@ -384,7 +393,7 @@
   {
    "cna": "eclipse",
    "org": "eclipse",
-   "n": 329,
+   "n": 331,
    "avg_cvss": 7.1,
    "median_cvss": 7.1,
    "pct_geq_9": 11.2,
@@ -393,11 +402,11 @@
   {
    "cna": "apache",
    "org": "apache",
-   "n": 585,
+   "n": 591,
    "avg_cvss": 6.8,
    "median_cvss": 7.0,
-   "pct_geq_9": 10.9,
-   "pct_geq_7": 50.9
+   "pct_geq_9": 10.8,
+   "pct_geq_7": 50.8
   },
   {
    "cna": "Google",
@@ -438,7 +447,7 @@
   {
    "cna": "mitre",
    "org": "mitre",
-   "n": 1885,
+   "n": 1888,
    "avg_cvss": 6.2,
    "median_cvss": 6.4,
    "pct_geq_9": 10.0,
@@ -537,7 +546,7 @@
   {
    "cna": "Patchstack",
    "org": "Patchstack",
-   "n": 17540,
+   "n": 17569,
    "avg_cvss": 6.7,
    "median_cvss": 6.5,
    "pct_geq_9": 8.6,
@@ -591,20 +600,20 @@
   {
    "cna": "CIRCL",
    "org": "CIRCL",
-   "n": 349,
+   "n": 350,
    "avg_cvss": 6.6,
    "median_cvss": 6.3,
    "pct_geq_9": 6.9,
-   "pct_geq_7": 39.0
+   "pct_geq_7": 38.9
   },
   {
    "cna": "adobe",
    "org": "adobe",
-   "n": 2827,
+   "n": 2829,
    "avg_cvss": 6.6,
    "median_cvss": 5.5,
    "pct_geq_9": 6.8,
-   "pct_geq_7": 43.3
+   "pct_geq_7": 43.2
   },
   {
    "cna": "PostgreSQL",
@@ -627,7 +636,7 @@
   {
    "cna": "Wordfence",
    "org": "Wordfence",
-   "n": 11444,
+   "n": 11446,
    "avg_cvss": 6.4,
    "median_cvss": 6.4,
    "pct_geq_9": 6.5,
@@ -661,15 +670,6 @@
    "pct_geq_7": 34.2
   },
   {
-   "cna": "EEF",
-   "org": "EEF",
-   "n": 461,
-   "avg_cvss": 6.4,
-   "median_cvss": 6.9,
-   "pct_geq_9": 5.9,
-   "pct_geq_7": 44.5
-  },
-  {
    "cna": "GRAFANA",
    "org": "GRAFANA",
    "n": 136,
@@ -679,13 +679,13 @@
    "pct_geq_7": 39.0
   },
   {
-   "cna": "dell",
-   "org": "dell",
-   "n": 1402,
-   "avg_cvss": 6.5,
-   "median_cvss": 6.7,
-   "pct_geq_9": 5.2,
-   "pct_geq_7": 45.1
+   "cna": "EEF",
+   "org": "EEF",
+   "n": 465,
+   "avg_cvss": 6.4,
+   "median_cvss": 6.9,
+   "pct_geq_9": 5.8,
+   "pct_geq_7": 44.1
   },
   {
    "cna": "HashiCorp",
@@ -695,6 +695,15 @@
    "median_cvss": 6.8,
    "pct_geq_9": 5.2,
    "pct_geq_7": 49.6
+  },
+  {
+   "cna": "dell",
+   "org": "dell",
+   "n": 1419,
+   "avg_cvss": 6.5,
+   "median_cvss": 6.7,
+   "pct_geq_9": 5.1,
+   "pct_geq_7": 45.1
   },
   {
    "cna": "microsoft",
@@ -762,7 +771,7 @@
   {
    "cna": "redhat",
    "org": "redhat",
-   "n": 2166,
+   "n": 2176,
    "avg_cvss": 6.4,
    "median_cvss": 6.5,
    "pct_geq_9": 4.1,
@@ -789,7 +798,7 @@
   {
    "cna": "VulDB",
    "org": "VulDB",
-   "n": 15875,
+   "n": 15917,
    "avg_cvss": 6.1,
    "median_cvss": 5.3,
    "pct_geq_9": 3.5,

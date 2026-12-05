@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T03:34:31Z",
+ "generated_at": "2026-12-05T11:09:56Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -159,18 +159,18 @@
   },
   {
    "year": 2026,
-   "published": 109735,
-   "named": 106326,
-   "ai": 3449,
+   "published": 110369,
+   "named": 106960,
+   "ai": 3456,
    "by_category": {
     "frameworks": 257,
-    "serving": 407,
+    "serving": 410,
     "platforms": 194,
-    "apps": 2591
+    "apps": 2595
    },
    "top_product": {
     "label": "OpenClaw",
-    "n": 677
+    "n": 678
    }
   }
  ],
@@ -198,10 +198,10 @@
   ]
  },
  "cwe": {
-  "n": 4674,
+  "n": 4681,
   "no_cwe": 18,
   "no_cwe_pct": 0.4,
-  "baseline_no_cwe_pct": 10.6,
+  "baseline_no_cwe_pct": 10.5,
   "top": [
    {
     "cwe": "CWE-918",
@@ -213,7 +213,7 @@
    {
     "cwe": "CWE-22",
     "name": "Path traversal",
-    "n": 375,
+    "n": 376,
     "pct": 8.0,
     "baseline_pct": 2.7
    },
@@ -232,18 +232,18 @@
     "baseline_pct": 1.2
    },
    {
+    "cwe": "CWE-863",
+    "name": "Incorrect authorization",
+    "n": 211,
+    "pct": 4.5,
+    "baseline_pct": 1.9
+   },
+   {
     "cwe": "CWE-862",
     "name": "Missing authorization",
     "n": 210,
     "pct": 4.5,
     "baseline_pct": 5.0
-   },
-   {
-    "cwe": "CWE-863",
-    "name": "Incorrect authorization",
-    "n": 210,
-    "pct": 4.5,
-    "baseline_pct": 1.9
    },
    {
     "cwe": "CWE-79",
@@ -256,7 +256,7 @@
     "cwe": "CWE-639",
     "name": "Authz bypass via user-controlled key",
     "n": 152,
-    "pct": 3.3,
+    "pct": 3.2,
     "baseline_pct": 1.8
    },
    {
@@ -285,20 +285,20 @@
   }
  },
  "exploited": {
-  "n": 4674,
-  "baseline_n": 221982,
+  "n": 4681,
+  "baseline_n": 222609,
   "kev": 12,
   "kev_pct": 0.3,
   "kev_baseline_pct": 0.3,
-  "kev_expected": 12.8,
+  "kev_expected": 12.9,
   "poc": 32,
   "poc_pct": 0.7,
   "poc_baseline_pct": 1.5,
-  "poc_expected": 72.2,
+  "poc_expected": 72.0,
   "nuclei": 130,
   "nuclei_pct": 2.8,
   "nuclei_baseline_pct": 0.9,
-  "nuclei_expected": 40.3,
+  "nuclei_expected": 40.4,
   "kev_cves": [
    {
     "cve": "CVE-2025-3248",
@@ -355,8 +355,8 @@
    "key": "openclaw",
    "label": "OpenClaw",
    "category": "apps",
-   "n": 677,
-   "all_years": 677,
+   "n": 678,
+   "all_years": 678,
    "first_year": 2026,
    "kev": 0,
    "poc": 0,
@@ -379,13 +379,25 @@
    "key": "praison",
    "label": "PraisonAI",
    "category": "apps",
-   "n": 179,
-   "all_years": 179,
+   "n": 180,
+   "all_years": 180,
    "first_year": 2026,
    "kev": 0,
    "poc": 1,
    "top_cna": "GitHub_M",
-   "top_cna_pct": 82.7
+   "top_cna_pct": 82.2
+  },
+  {
+   "key": "mcp_servers",
+   "label": "Named MCP servers",
+   "category": "apps",
+   "n": 176,
+   "all_years": 176,
+   "first_year": 2025,
+   "kev": 0,
+   "poc": 1,
+   "top_cna": "GitHub_M",
+   "top_cna_pct": 53.4
   },
   {
    "key": "open_webui",
@@ -398,18 +410,6 @@
    "poc": 0,
    "top_cna": "GitHub_M",
    "top_cna_pct": 81.7
-  },
-  {
-   "key": "mcp_servers",
-   "label": "Named MCP servers",
-   "category": "apps",
-   "n": 174,
-   "all_years": 174,
-   "first_year": 2025,
-   "kev": 0,
-   "poc": 1,
-   "top_cna": "GitHub_M",
-   "top_cna_pct": 54.0
   },
   {
    "key": "flowise",
@@ -427,13 +427,13 @@
    "key": "vllm",
    "label": "vLLM",
    "category": "serving",
-   "n": 143,
-   "all_years": 143,
+   "n": 146,
+   "all_years": 146,
    "first_year": 2025,
    "kev": 0,
    "poc": 0,
    "top_cna": "GitHub_M",
-   "top_cna_pct": 49.7
+   "top_cna_pct": 48.6
   },
   {
    "key": "nvidia_nemo",
@@ -534,7 +534,7 @@
  ],
  "product_count": 152,
  "cnas": {
-  "n": 4674,
+  "n": 4681,
   "cna_count": 42,
   "top": [
    {
@@ -544,8 +544,8 @@
    },
    {
     "cna": "VulnCheck",
-    "n": 1155,
-    "pct": 24.7
+    "n": 1160,
+    "pct": 24.8
    },
    {
     "cna": "@huntr_ai",
@@ -554,7 +554,7 @@
    },
    {
     "cna": "VulDB",
-    "n": 472,
+    "n": 474,
     "pct": 10.1
    },
    {
@@ -570,10 +570,10 @@
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3449,
+  "current_ai": 3456,
   "current_share_pct": 3.1,
   "lead_label": "OpenClaw",
-  "lead_n": 677,
+  "lead_n": 678,
   "lead_pct": 14.5
  }
 }

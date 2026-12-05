@@ -4458,3 +4458,6 @@ observed_date,cve,change_type,field,old,new,granularity
 2026-12-01,CVE-2026-61500,added,,,,daily
 2026-12-01,CVE-2024-10441,field_changed,knownRansomwareCampaignUse,Unknown,Known,daily
 2026-12-04,CVE-2026-87887,added,,,,daily
+2026-12-05,CVE-2026-139934,added,,,,daily
+2026-12-05,CVE-2026-80325,added,,,,daily
+2026-12-05,CVE-2026-80326,added,,,,daily

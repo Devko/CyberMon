@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T03:34:31Z",
+ "generated_at": "2026-12-05T11:09:56Z",
  "eras": [
   {
    "id": "chatgpt",
@@ -680,7 +680,7 @@
   "unit": "days",
   "faster": "down",
   "horizon_days": 90,
-  "observed_through": "2026-09-05",
+  "observed_through": "2026-09-06",
   "first_year": 2000,
   "last_year": 2026,
   "years": [
@@ -1779,7 +1779,7 @@
      },
      {
       "month": "2026-11",
-      "index": 52.3,
+      "index": 51.7,
       "sources": 5
      }
     ]
@@ -1805,7 +1805,7 @@
    "term_id": "agentic_ai",
    "label": "Agentic AI",
    "index_first": 0.0,
-   "index_last": 52.3,
+   "index_last": 51.7,
    "month_first": "2022-01",
    "month_last": "2026-11",
    "clock_min": 5.5,
