@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T11:09:56Z",
+ "generated_at": "2026-12-06T10:52:12Z",
  "universe": {
   "edition": "2026-11",
   "rule_version": 1,
@@ -9,14 +9,14 @@
  },
  "observed": {
   "first": "2026-12-01",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "refresh_days": 7,
   "max_age_days": 14
  },
  "scorecard_dates": {
   "max_age_days": 45,
   "first": "2026-10-23",
-  "last": "2026-12-04"
+  "last": "2026-12-06"
  },
  "ecosystems": [
   {
@@ -114,11 +114,11 @@
       },
       {
        "label": "5\u20137",
-       "n": 8
+       "n": 9
       },
       {
        "label": "8\u201310",
-       "n": 84
+       "n": 83
       }
      ],
      "Code-Review": [
@@ -128,11 +128,11 @@
       },
       {
        "label": "0",
-       "n": 25
+       "n": 26
       },
       {
        "label": "1\u20134",
-       "n": 75
+       "n": 74
       },
       {
        "label": "5\u20137",
@@ -305,15 +305,15 @@
       },
       {
        "label": "0",
-       "n": 34
+       "n": 32
       },
       {
        "label": "1\u20134",
-       "n": 51
+       "n": 52
       },
       {
        "label": "5\u20137",
-       "n": 54
+       "n": 55
       },
       {
        "label": "8\u201310",
@@ -468,11 +468,11 @@
       },
       {
        "label": "5\u20137",
-       "n": 13
+       "n": 12
       },
       {
        "label": "8\u201310",
-       "n": 69
+       "n": 70
       }
      ],
      "Code-Review": [
@@ -486,11 +486,11 @@
       },
       {
        "label": "1\u20134",
-       "n": 69
+       "n": 68
       },
       {
        "label": "5\u20137",
-       "n": 42
+       "n": 43
       },
       {
        "label": "8\u201310",
@@ -626,7 +626,7 @@
    "scorecard": {
     "github_packages": 241,
     "repos": 226,
-    "scored": 184,
+    "scored": 183,
     "old_results": 4,
     "median_score": 4.0,
     "checks": {
@@ -641,7 +641,7 @@
       },
       {
        "label": "1\u20134",
-       "n": 23
+       "n": 24
       },
       {
        "label": "5\u20137",
@@ -649,7 +649,7 @@
       },
       {
        "label": "8\u201310",
-       "n": 73
+       "n": 71
       }
      ],
      "Code-Review": [
@@ -671,13 +671,13 @@
       },
       {
        "label": "8\u201310",
-       "n": 21
+       "n": 20
       }
      ],
      "Branch-Protection": [
       {
        "label": "inconclusive",
-       "n": 69
+       "n": 68
       },
       {
        "label": "0",
@@ -699,7 +699,7 @@
      "Signed-Releases": [
       {
        "label": "inconclusive",
-       "n": 167
+       "n": 166
       },
       {
        "label": "0",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T11:09:56Z",
+ "generated_at": "2026-12-06T10:52:12Z",
  "matched": {
   "total_kev": 1814,
   "matched_cve": 1814,
@@ -211,8 +211,8 @@
  ],
  "oldest_recent": {
   "window_days": 365,
-  "since": "2025-12-06",
-  "until": "2026-12-05",
+  "since": "2025-12-07",
+  "until": "2026-12-06",
   "n_listed": 346,
   "n_over_10y": 15,
   "entries": [

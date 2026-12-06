@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T11:09:56Z",
+ "generated_at": "2026-12-06T10:52:12Z",
  "window_months": 60,
  "sources": [
   "gdelt",
@@ -7885,6 +7885,11 @@
       "month": "2026-10",
       "n": 2,
       "index": 4.7
+     },
+     {
+      "month": "2026-11",
+      "n": 0,
+      "index": 0.0
      }
     ],
     "hn": [
@@ -8781,7 +8786,12 @@
     ]
    },
    "yoy": {
-    "gdelt": null,
+    "gdelt": {
+     "latest_month": "2026-11",
+     "pct_change": -59.7,
+     "n_latest_12m": 73,
+     "n_prior_12m": 181
+    },
     "hn": null,
     "arxiv": null,
     "wiki": null,
@@ -11693,8 +11703,8 @@
      },
      {
       "month": "2026-11",
-      "n": 269,
-      "index": 81.5
+      "n": 279,
+      "index": 84.5
      }
     ]
    },
@@ -11725,8 +11735,8 @@
     },
     "edgar": {
      "latest_month": "2026-11",
-     "pct_change": 239.4,
-     "n_latest_12m": 2715,
+     "pct_change": 240.6,
+     "n_latest_12m": 2725,
      "n_prior_12m": 800
     }
    },

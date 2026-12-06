@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T11:09:56Z",
+ "generated_at": "2026-12-06T10:52:12Z",
  "base_date": "2021-12-23",
  "last_observed": "2026-12-05",
  "missed_nights": [
@@ -63,8 +63,8 @@
   },
   "epss": {
    "first_observed": "2026-07-18",
-   "events": 109,
-   "nights": 121,
+   "events": 110,
+   "nights": 122,
    "excluded_reset": 0,
    "excluded_anomaly": 12,
    "excluded": [
@@ -115,7 +115,7 @@
   "version_shift": 33,
   "first_score": 6025,
   "score_removed": 7,
-  "epss_move": 109
+  "epss_move": 110
  },
  "cves": 8111,
  "events": [
@@ -10944,6 +10944,7 @@
   "1808|CVE-2026-143289|8|v3.1 8.1 (Linux)|0",
   "1808|CVE-2026-143292|8|v3.1 7.8 (Linux)|0",
   "1808|CVE-2026-143296|8|v3.1 7.3 (Linux)|0",
-  "1808|CVE-2026-143304|8|v3.1 7.8 (Linux)|0"
+  "1808|CVE-2026-143304|8|v3.1 7.8 (Linux)|0",
+  "1808|CVE-2026-129243|10|0.71195->0.36740|0"
  ]
 }

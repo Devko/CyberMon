@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T11:09:56Z",
+ "generated_at": "2026-12-06T10:52:12Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -159,14 +159,14 @@
   },
   {
    "year": 2026,
-   "published": 110369,
-   "named": 106960,
-   "ai": 3456,
+   "published": 110908,
+   "named": 107489,
+   "ai": 3461,
    "by_category": {
     "frameworks": 257,
     "serving": 410,
     "platforms": 194,
-    "apps": 2595
+    "apps": 2600
    },
    "top_product": {
     "label": "OpenClaw",
@@ -193,12 +193,12 @@
    },
    {
     "year": 2026,
-    "pct": 73.8
+    "pct": 73.9
    }
   ]
  },
  "cwe": {
-  "n": 4681,
+  "n": 4686,
   "no_cwe": 18,
   "no_cwe_pct": 0.4,
   "baseline_no_cwe_pct": 10.5,
@@ -207,7 +207,7 @@
     "cwe": "CWE-918",
     "name": "Server-side request forgery (SSRF)",
     "n": 377,
-    "pct": 8.1,
+    "pct": 8.0,
     "baseline_pct": 1.6
    },
    {
@@ -250,7 +250,7 @@
     "name": "Cross-site scripting",
     "n": 153,
     "pct": 3.3,
-    "baseline_pct": 10.9
+    "baseline_pct": 11.0
    },
    {
     "cwe": "CWE-639",
@@ -269,12 +269,12 @@
    {
     "cwe": "CWE-306",
     "name": "Missing authentication",
-    "n": 128,
-    "pct": 2.7,
+    "n": 129,
+    "pct": 2.8,
     "baseline_pct": 1.5
    }
   ],
-  "top_share_pct": 47.6,
+  "top_share_pct": 47.5,
   "ai_specific": {
    "ids": [
     "CWE-1039",
@@ -285,8 +285,8 @@
   }
  },
  "exploited": {
-  "n": 4681,
-  "baseline_n": 222609,
+  "n": 4686,
+  "baseline_n": 223143,
   "kev": 12,
   "kev_pct": 0.3,
   "kev_baseline_pct": 0.3,
@@ -294,11 +294,11 @@
   "poc": 32,
   "poc_pct": 0.7,
   "poc_baseline_pct": 1.5,
-  "poc_expected": 72.0,
+  "poc_expected": 71.8,
   "nuclei": 130,
   "nuclei_pct": 2.8,
   "nuclei_baseline_pct": 0.9,
-  "nuclei_expected": 40.4,
+  "nuclei_expected": 40.3,
   "kev_cves": [
    {
     "cve": "CVE-2025-3248",
@@ -534,13 +534,13 @@
  ],
  "product_count": 152,
  "cnas": {
-  "n": 4681,
+  "n": 4686,
   "cna_count": 42,
   "top": [
    {
     "cna": "GitHub_M",
     "n": 1304,
-    "pct": 27.9
+    "pct": 27.8
    },
    {
     "cna": "VulnCheck",
@@ -554,8 +554,8 @@
    },
    {
     "cna": "VulDB",
-    "n": 474,
-    "pct": 10.1
+    "n": 479,
+    "pct": 10.2
    },
    {
     "cna": "ibm",
@@ -563,14 +563,14 @@
     "pct": 5.3
    }
   ],
-  "top3_pct": 67.7
+  "top3_pct": 67.6
  },
  "headline": {
   "latest_year": 2025,
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3456,
+  "current_ai": 3461,
   "current_share_pct": 3.1,
   "lead_label": "OpenClaw",
   "lead_n": 678,
