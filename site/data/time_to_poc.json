@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T10:52:12Z",
+ "generated_at": "2026-12-07T12:05:35Z",
  "hero": {
   "matched": {
    "dated_cves": 27932,
@@ -272,7 +272,7 @@
  "arming": {
   "horizon_days": 90,
   "ingestion_allowance_days": 365,
-  "observed_through": "2026-09-07",
+  "observed_through": "2026-09-08",
   "min_n": 30,
   "years": [
    {
@@ -574,7 +574,7 @@
     "total": 14771,
     "with_poc": 146,
     "pct": 1.0,
-    "with_detection": 152
+    "with_detection": 153
    },
    {
     "bucket": "9.0-10.0",
@@ -608,11 +608,11 @@
    "disclosure_dated_cves": 3098
   },
   "nuclei": {
-   "templates": 4922,
-   "cves": 4922
+   "templates": 4933,
+   "cves": 4933
   },
   "exploit_cves": 28659,
-  "union_cves": 32627,
+  "union_cves": 32637,
   "dated_cves": 27932,
   "matched_in_corpus": 28610
  }

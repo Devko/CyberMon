@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T10:52:12Z",
+ "generated_at": "2026-12-07T12:05:35Z",
  "window": {
   "from": 2021,
   "to": 2025,
@@ -49,8 +49,8 @@
  },
  "rescore_log": {
   "first_observed": "2026-07-15",
-  "last_observed": "2026-12-05",
-  "rescores": 190
+  "last_observed": "2026-12-07",
+  "rescores": 191
  },
  "summary": {
   "score_median": {
@@ -99,7 +99,7 @@
    "p25": 0.0,
    "p75": 0.0,
    "min": 0.0,
-   "max": 60.0
+   "max": 61.0
   },
   "kev_pct": {
    "n": 107,
@@ -1292,7 +1292,7 @@
     "scored_pct": 98.0,
     "affected_pct": 99.6,
     "rejected_pct": 1.9,
-    "rescores": 60,
+    "rescores": 61,
     "kev_pct": 1.2,
     "exploit_pct": 43.3
    },

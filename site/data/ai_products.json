@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T10:52:12Z",
+ "generated_at": "2026-12-07T12:05:35Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -159,12 +159,12 @@
   },
   {
    "year": 2026,
-   "published": 110908,
-   "named": 107489,
-   "ai": 3461,
+   "published": 111097,
+   "named": 107676,
+   "ai": 3468,
    "by_category": {
-    "frameworks": 257,
-    "serving": 410,
+    "frameworks": 258,
+    "serving": 416,
     "platforms": 194,
     "apps": 2600
    },
@@ -189,7 +189,7 @@
    },
    {
     "year": 2025,
-    "pct": 14.8
+    "pct": 14.7
    },
    {
     "year": 2026,
@@ -198,7 +198,7 @@
   ]
  },
  "cwe": {
-  "n": 4686,
+  "n": 4693,
   "no_cwe": 18,
   "no_cwe_pct": 0.4,
   "baseline_no_cwe_pct": 10.5,
@@ -234,7 +234,7 @@
    {
     "cwe": "CWE-863",
     "name": "Incorrect authorization",
-    "n": 211,
+    "n": 212,
     "pct": 4.5,
     "baseline_pct": 1.9
    },
@@ -248,15 +248,15 @@
    {
     "cwe": "CWE-79",
     "name": "Cross-site scripting",
-    "n": 153,
+    "n": 154,
     "pct": 3.3,
     "baseline_pct": 11.0
    },
    {
     "cwe": "CWE-639",
     "name": "Authz bypass via user-controlled key",
-    "n": 152,
-    "pct": 3.2,
+    "n": 153,
+    "pct": 3.3,
     "baseline_pct": 1.8
    },
    {
@@ -270,7 +270,7 @@
     "cwe": "CWE-306",
     "name": "Missing authentication",
     "n": 129,
-    "pct": 2.8,
+    "pct": 2.7,
     "baseline_pct": 1.5
    }
   ],
@@ -285,8 +285,8 @@
   }
  },
  "exploited": {
-  "n": 4686,
-  "baseline_n": 223143,
+  "n": 4693,
+  "baseline_n": 223325,
   "kev": 12,
   "kev_pct": 0.3,
   "kev_baseline_pct": 0.3,
@@ -295,10 +295,10 @@
   "poc_pct": 0.7,
   "poc_baseline_pct": 1.5,
   "poc_expected": 71.8,
-  "nuclei": 130,
+  "nuclei": 131,
   "nuclei_pct": 2.8,
   "nuclei_baseline_pct": 0.9,
-  "nuclei_expected": 40.3,
+  "nuclei_expected": 40.6,
   "kev_cves": [
    {
     "cve": "CVE-2025-3248",
@@ -534,7 +534,7 @@
  ],
  "product_count": 152,
  "cnas": {
-  "n": 4686,
+  "n": 4693,
   "cna_count": 42,
   "top": [
    {
@@ -544,8 +544,8 @@
    },
    {
     "cna": "VulnCheck",
-    "n": 1160,
-    "pct": 24.8
+    "n": 1167,
+    "pct": 24.9
    },
    {
     "cna": "@huntr_ai",
@@ -570,10 +570,10 @@
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3461,
+  "current_ai": 3468,
   "current_share_pct": 3.1,
   "lead_label": "OpenClaw",
   "lead_n": 678,
-  "lead_pct": 14.5
+  "lead_pct": 14.4
  }
 }

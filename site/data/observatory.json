@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-06T10:52:12Z",
+ "generated_at": "2026-12-07T12:05:35Z",
  "base_date": "2021-12-23",
- "last_observed": "2026-12-05",
+ "last_observed": "2026-12-07",
  "missed_nights": [
   "2026-08-02",
   "2026-08-28",
@@ -59,12 +59,12 @@
   },
   "rescore": {
    "first_observed": "2026-07-15",
-   "events": 6255
+   "events": 6256
   },
   "epss": {
    "first_observed": "2026-07-18",
-   "events": 110,
-   "nights": 122,
+   "events": 111,
+   "nights": 123,
    "excluded_reset": 0,
    "excluded_anomaly": 12,
    "excluded": [
@@ -111,13 +111,13 @@
   "kev_due": 22,
   "kev_field": 785,
   "kev_text": 1816,
-  "rescore": 190,
+  "rescore": 191,
   "version_shift": 33,
   "first_score": 6025,
   "score_removed": 7,
-  "epss_move": 110
+  "epss_move": 111
  },
- "cves": 8111,
+ "cves": 8113,
  "events": [
   "26|CVE-2013-3900|0||1",
   "26|CVE-2015-7450|0||1",
@@ -10945,6 +10945,8 @@
   "1808|CVE-2026-143292|8|v3.1 7.8 (Linux)|0",
   "1808|CVE-2026-143296|8|v3.1 7.3 (Linux)|0",
   "1808|CVE-2026-143304|8|v3.1 7.8 (Linux)|0",
-  "1808|CVE-2026-129243|10|0.71195->0.36740|0"
+  "1808|CVE-2026-129243|10|0.71195->0.36740|0",
+  "1809|CVE-2023-49285|10|0.88144->0.77113|0",
+  "1810|CVE-2026-145555|6|v4.0 6.9->v4.0 8.2 (VulnCheck)|0"
  ]
 }

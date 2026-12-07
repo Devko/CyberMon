@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T10:52:12Z",
+ "generated_at": "2026-12-07T12:05:35Z",
  "years": [
   {
    "year": 1999,
@@ -222,8 +222,8 @@
    "cna_count": 430,
    "newcomer_count": 86,
    "top5_share": 45.8,
-   "top10_share": 66.3,
-   "hhi": 562.9
+   "top10_share": 66.4,
+   "hhi": 564.3
   }
  ],
  "rejection_leaderboard": {
@@ -406,7 +406,7 @@
    },
    {
     "cna": "mitre",
-    "total": 29064,
+    "total": 29067,
     "rejected": 280,
     "rejected_rate_pct": 1.0
    },
@@ -421,12 +421,6 @@
     "total": 302,
     "rejected": 3,
     "rejected_rate_pct": 1.0
-   },
-   {
-    "cna": "VulnCheck",
-    "total": 14082,
-    "rejected": 120,
-    "rejected_rate_pct": 0.9
    },
    {
     "cna": "snyk",
@@ -445,6 +439,12 @@
     "total": 117,
     "rejected": 1,
     "rejected_rate_pct": 0.9
+   },
+   {
+    "cna": "VulnCheck",
+    "total": 14222,
+    "rejected": 120,
+    "rejected_rate_pct": 0.8
    },
    {
     "cna": "INCIBE",
@@ -568,7 +568,7 @@
    },
    {
     "cna": "zephyr",
-    "total": 373,
+    "total": 378,
     "rejected": 1,
     "rejected_rate_pct": 0.3
    },
@@ -592,13 +592,13 @@
    },
    {
     "cna": "Patchstack",
-    "total": 20437,
+    "total": 20462,
     "rejected": 31,
     "rejected_rate_pct": 0.2
    },
    {
     "cna": "VulDB",
-    "total": 18771,
+    "total": 18776,
     "rejected": 45,
     "rejected_rate_pct": 0.2
    },
@@ -700,7 +700,7 @@
    },
    {
     "cna": "WPScan",
-    "total": 5891,
+    "total": 5899,
     "rejected": 2,
     "rejected_rate_pct": 0.0
    },
@@ -784,7 +784,7 @@
    },
    {
     "cna": "CPANSec",
-    "total": 544,
+    "total": 546,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -1210,7 +1210,7 @@
    },
    {
     "cna": "Octopus",
-    "total": 85,
+    "total": 86,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -1684,15 +1684,15 @@
    {
     "year": 2026,
     "cna_count": 429,
-    "top5_share": 45.5,
-    "top10_share": 65.1,
-    "hhi": 575.2
+    "top5_share": 45.6,
+    "top10_share": 65.2,
+    "hhi": 577.1
    }
   ]
  },
  "projection": {
   "year": 2026,
   "newcomers": 92,
-  "elapsed": 0.932
+  "elapsed": 0.934
  }
 }

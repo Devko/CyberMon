@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T10:52:12Z",
+ "generated_at": "2026-12-07T12:05:35Z",
  "window_years": 3,
  "min_cves": 100,
  "cnas": [
@@ -348,7 +348,7 @@
   {
    "cna": "VulnCheck",
    "org": "VulnCheck",
-   "n": 13930,
+   "n": 14070,
    "avg_cvss": 7.2,
    "median_cvss": 7.1,
    "pct_geq_9": 11.7,
@@ -447,7 +447,7 @@
   {
    "cna": "mitre",
    "org": "mitre",
-   "n": 1888,
+   "n": 1891,
    "avg_cvss": 6.2,
    "median_cvss": 6.4,
    "pct_geq_9": 10.0,
@@ -546,7 +546,7 @@
   {
    "cna": "Patchstack",
    "org": "Patchstack",
-   "n": 17877,
+   "n": 17902,
    "avg_cvss": 6.7,
    "median_cvss": 6.5,
    "pct_geq_9": 8.5,
@@ -798,7 +798,7 @@
   {
    "cna": "VulDB",
    "org": "VulDB",
-   "n": 15942,
+   "n": 15947,
    "avg_cvss": 6.1,
    "median_cvss": 5.3,
    "pct_geq_9": 3.5,
@@ -852,11 +852,11 @@
   {
    "cna": "zephyr",
    "org": "zephyr",
-   "n": 332,
+   "n": 337,
    "avg_cvss": 6.1,
    "median_cvss": 6.4,
    "pct_geq_9": 1.5,
-   "pct_geq_7": 33.1
+   "pct_geq_7": 33.2
   },
   {
    "cna": "Mattermost",
