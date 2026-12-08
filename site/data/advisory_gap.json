@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T12:05:35Z",
- "as_of": "2026-12-07",
+ "generated_at": "2026-12-08T13:40:42Z",
+ "as_of": "2026-12-08",
  "ecosystems_read": [
   "GitHub Actions",
   "Go",
@@ -16,13 +16,13 @@
   "npm"
  ],
  "young_days": 90,
- "young_since": "2026-09-08",
+ "young_since": "2026-09-09",
  "min_n": 50,
  "catalog": {
-  "advisories": 37050,
-  "with_cve": 34181,
-  "without_cve": 2869,
-  "without_cve_young": 101,
+  "advisories": 37068,
+  "with_cve": 34202,
+  "without_cve": 2866,
+  "without_cve_young": 97,
   "without_cve_pct": 7.7,
   "withdrawn_excluded": 1306,
   "not_reviewed": 0,
@@ -114,10 +114,10 @@
   },
   {
    "year": 2026,
-   "total": 12390,
-   "with_cve": 11710,
-   "without_cve": 680,
-   "without_cve_young": 101,
+   "total": 12408,
+   "with_cve": 11731,
+   "without_cve": 677,
+   "without_cve_young": 97,
    "without_cve_pct": 5.5,
    "partial": true
   }
@@ -125,10 +125,10 @@
  "ecosystems": [
   {
    "ecosystem": "npm",
-   "total": 7855,
-   "with_cve": 6787,
-   "without_cve": 1068,
-   "without_cve_young": 28,
+   "total": 7860,
+   "with_cve": 6794,
+   "without_cve": 1066,
+   "without_cve_young": 25,
    "without_cve_pct": 13.6,
    "years": [
     {
@@ -205,18 +205,18 @@
     },
     {
      "year": 2026,
-     "total": 3605,
-     "with_cve": 3391,
-     "without_cve": 214,
-     "without_cve_young": 28,
+     "total": 3610,
+     "with_cve": 3398,
+     "without_cve": 212,
+     "without_cve_young": 25,
      "without_cve_pct": 5.9
     }
    ]
   },
   {
    "ecosystem": "Maven",
-   "total": 7154,
-   "with_cve": 7058,
+   "total": 7156,
+   "with_cve": 7060,
    "without_cve": 96,
    "without_cve_young": 0,
    "without_cve_pct": 1.3,
@@ -295,8 +295,8 @@
     },
     {
      "year": 2026,
-     "total": 1068,
-     "with_cve": 1047,
+     "total": 1070,
+     "with_cve": 1049,
      "without_cve": 21,
      "without_cve_young": 0,
      "without_cve_pct": 2.0
@@ -305,10 +305,10 @@
   },
   {
    "ecosystem": "PyPI",
-   "total": 6749,
-   "with_cve": 6500,
-   "without_cve": 249,
-   "without_cve_young": 26,
+   "total": 6753,
+   "with_cve": 6505,
+   "without_cve": 248,
+   "without_cve_young": 25,
    "without_cve_pct": 3.7,
    "years": [
     {
@@ -385,18 +385,18 @@
     },
     {
      "year": 2026,
-     "total": 2656,
-     "with_cve": 2552,
-     "without_cve": 104,
-     "without_cve_young": 26,
+     "total": 2660,
+     "with_cve": 2557,
+     "without_cve": 103,
+     "without_cve_young": 25,
      "without_cve_pct": 3.9
     }
    ]
   },
   {
    "ecosystem": "Packagist",
-   "total": 6564,
-   "with_cve": 5951,
+   "total": 6565,
+   "with_cve": 5952,
    "without_cve": 613,
    "without_cve_young": 1,
    "without_cve_pct": 9.3,
@@ -475,8 +475,8 @@
     },
     {
      "year": 2026,
-     "total": 1537,
-     "with_cve": 1490,
+     "total": 1538,
+     "with_cve": 1491,
      "without_cve": 47,
      "without_cve_young": 1,
      "without_cve_pct": 3.1
@@ -485,8 +485,8 @@
   },
   {
    "ecosystem": "Go",
-   "total": 5049,
-   "with_cve": 4685,
+   "total": 5054,
+   "with_cve": 4690,
    "without_cve": 364,
    "without_cve_young": 30,
    "without_cve_pct": 7.2,
@@ -565,8 +565,8 @@
     },
     {
      "year": 2026,
-     "total": 2297,
-     "with_cve": 2155,
+     "total": 2302,
+     "with_cve": 2160,
      "without_cve": 142,
      "without_cve_young": 30,
      "without_cve_pct": 6.2
@@ -755,8 +755,8 @@
   },
   {
    "ecosystem": "RubyGems",
-   "total": 1170,
-   "with_cve": 1125,
+   "total": 1171,
+   "with_cve": 1126,
    "without_cve": 45,
    "without_cve_young": 1,
    "without_cve_pct": 3.8,
@@ -835,8 +835,8 @@
     },
     {
      "year": 2026,
-     "total": 267,
-     "with_cve": 255,
+     "total": 268,
+     "with_cve": 256,
      "without_cve": 12,
      "without_cve_young": 1,
      "without_cve_pct": 4.5
@@ -1207,22 +1207,22 @@
  "severity": [
   {
    "level": "CRITICAL",
-   "with_cve": 4129,
-   "without_cve": 647,
+   "with_cve": 4132,
+   "without_cve": 646,
    "with_cve_pct": 12.1,
-   "without_cve_pct": 22.6
+   "without_cve_pct": 22.5
   },
   {
    "level": "HIGH",
-   "with_cve": 12665,
+   "with_cve": 12676,
    "without_cve": 843,
    "with_cve_pct": 37.1,
    "without_cve_pct": 29.4
   },
   {
    "level": "MODERATE",
-   "with_cve": 15031,
-   "without_cve": 1016,
+   "with_cve": 15038,
+   "without_cve": 1014,
    "with_cve_pct": 44.0,
    "without_cve_pct": 35.4
   },
@@ -1242,7 +1242,7 @@
   }
  ],
  "cve_lag": {
-  "n": 28414,
+  "n": 28430,
   "later_30d": 240,
   "later_90d": 114,
   "later_365d": 32

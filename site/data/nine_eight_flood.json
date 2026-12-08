@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:05:35Z",
+ "generated_at": "2026-12-08T13:40:42Z",
  "years": [
   {
    "year": 1999,
@@ -172,10 +172,10 @@
   {
    "year": 2020,
    "critical": 508,
-   "high": 2396,
+   "high": 2397,
    "medium": 2867,
    "low": 313,
-   "unscored": 12279
+   "unscored": 12278
   },
   {
    "year": 2021,
@@ -219,11 +219,11 @@
   },
   {
    "year": 2026,
-   "critical": 11660,
-   "high": 43984,
-   "medium": 43782,
-   "low": 4525,
-   "unscored": 7146
+   "critical": 11709,
+   "high": 44213,
+   "medium": 44074,
+   "low": 4539,
+   "unscored": 7386
   }
  ],
  "record_era": {
@@ -232,8 +232,8 @@
  },
  "projection": {
   "year": 2026,
-  "total": 118916,
-  "elapsed": 0.934
+  "total": 119448,
+  "elapsed": 0.937
  },
  "without_linux": {
   "cna": "Linux",
@@ -409,10 +409,10 @@
    {
     "year": 2020,
     "critical": 508,
-    "high": 2396,
+    "high": 2397,
     "medium": 2867,
     "low": 313,
-    "unscored": 12279
+    "unscored": 12278
    },
    {
     "year": 2021,
@@ -456,17 +456,17 @@
    },
    {
     "year": 2026,
-    "critical": 11078,
-    "high": 40863,
-    "medium": 43779,
-    "low": 4525,
-    "unscored": 123
+    "critical": 11124,
+    "high": 41026,
+    "medium": 44071,
+    "low": 4539,
+    "unscored": 82
    }
   ],
   "projection": {
    "year": 2026,
-   "total": 107432,
-   "elapsed": 0.934
+   "total": 107624,
+   "elapsed": 0.937
   }
  }
 }

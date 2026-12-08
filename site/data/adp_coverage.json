@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:05:35Z",
+ "generated_at": "2026-12-08T13:40:42Z",
  "min_n": 50,
  "months": [
   {
@@ -274,28 +274,28 @@
   },
   {
    "month": "2026-12",
-   "enriched": 3676,
-   "ssvc": 3675,
-   "cvss": 382,
-   "cwe": 266,
+   "enriched": 4484,
+   "ssvc": 4483,
+   "cvss": 542,
+   "cwe": 310,
    "legacy": 21,
    "backfill": false
   }
  ],
  "adds": {
-  "total": 231965,
-  "ssvc": 231963,
+  "total": 232773,
+  "ssvc": 232771,
   "pct_ssvc": 100.0,
-  "cvss": 48325,
+  "cvss": 48485,
   "pct_cvss": 20.8,
-  "cwe": 45518,
+  "cwe": 45562,
   "pct_cwe": 19.6
  },
  "providers": [
   {
    "provider": "CISA-ADP",
-   "n": 231965,
-   "pct": 55.2
+   "n": 232773,
+   "pct": 55.3
   },
   {
    "provider": "redhat-SADP",
@@ -304,9 +304,9 @@
   }
  ],
  "headline": {
-  "total_published": 419974,
-  "total_cisa": 231965,
-  "pct_cisa": 55.2,
+  "total_published": 420798,
+  "total_cisa": 232773,
+  "pct_cisa": 55.3,
   "first_month": "2024-06",
   "last_month": "2026-12",
   "peak_month": "2026-11",

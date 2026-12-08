@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:05:35Z",
+ "generated_at": "2026-12-08T13:40:42Z",
  "years": [
   {
    "year": 1999,
@@ -219,11 +219,11 @@
   },
   {
    "year": 2026,
-   "cna_count": 430,
-   "newcomer_count": 86,
-   "top5_share": 45.8,
+   "cna_count": 433,
+   "newcomer_count": 88,
+   "top5_share": 46.0,
    "top10_share": 66.4,
-   "hhi": 564.3
+   "hhi": 566.2
   }
  ],
  "rejection_leaderboard": {
@@ -274,7 +274,7 @@
    },
    {
     "cna": "redhat",
-    "total": 3470,
+    "total": 3476,
     "rejected": 206,
     "rejected_rate_pct": 5.9
    },
@@ -304,9 +304,9 @@
    },
    {
     "cna": "Joomla",
-    "total": 719,
+    "total": 753,
     "rejected": 26,
-    "rejected_rate_pct": 3.6
+    "rejected_rate_pct": 3.5
    },
    {
     "cna": "f5",
@@ -346,7 +346,7 @@
    },
    {
     "cna": "Linux",
-    "total": 21031,
+    "total": 21381,
     "rejected": 341,
     "rejected_rate_pct": 1.6
    },
@@ -376,7 +376,7 @@
    },
    {
     "cna": "certcc",
-    "total": 405,
+    "total": 406,
     "rejected": 5,
     "rejected_rate_pct": 1.2
    },
@@ -394,7 +394,7 @@
    },
    {
     "cna": "twcert",
-    "total": 714,
+    "total": 715,
     "rejected": 8,
     "rejected_rate_pct": 1.1
    },
@@ -442,7 +442,7 @@
    },
    {
     "cna": "VulnCheck",
-    "total": 14222,
+    "total": 14297,
     "rejected": 120,
     "rejected_rate_pct": 0.8
    },
@@ -450,12 +450,6 @@
     "cna": "INCIBE",
     "total": 1263,
     "rejected": 10,
-    "rejected_rate_pct": 0.8
-   },
-   {
-    "cna": "JetBrains",
-    "total": 794,
-    "rejected": 6,
     "rejected_rate_pct": 0.8
    },
    {
@@ -469,6 +463,12 @@
     "total": 125,
     "rejected": 1,
     "rejected_rate_pct": 0.8
+   },
+   {
+    "cna": "JetBrains",
+    "total": 802,
+    "rejected": 6,
+    "rejected_rate_pct": 0.7
    },
    {
     "cna": "GRAFANA",
@@ -502,7 +502,7 @@
    },
    {
     "cna": "Wordfence",
-    "total": 12588,
+    "total": 12589,
     "rejected": 51,
     "rejected_rate_pct": 0.4
    },
@@ -514,7 +514,7 @@
    },
    {
     "cna": "TR-CERT",
-    "total": 927,
+    "total": 929,
     "rejected": 4,
     "rejected_rate_pct": 0.4
    },
@@ -550,7 +550,7 @@
    },
    {
     "cna": "google_android",
-    "total": 2358,
+    "total": 2383,
     "rejected": 8,
     "rejected_rate_pct": 0.3
    },
@@ -568,7 +568,7 @@
    },
    {
     "cna": "zephyr",
-    "total": 378,
+    "total": 382,
     "rejected": 1,
     "rejected_rate_pct": 0.3
    },
@@ -586,19 +586,19 @@
    },
    {
     "cna": "GitHub_M",
-    "total": 21845,
+    "total": 21913,
     "rejected": 36,
     "rejected_rate_pct": 0.2
    },
    {
     "cna": "Patchstack",
-    "total": 20462,
-    "rejected": 31,
+    "total": 20481,
+    "rejected": 32,
     "rejected_rate_pct": 0.2
    },
    {
     "cna": "VulDB",
-    "total": 18776,
+    "total": 18833,
     "rejected": 45,
     "rejected_rate_pct": 0.2
    },
@@ -652,7 +652,7 @@
    },
    {
     "cna": "Google_Devices",
-    "total": 633,
+    "total": 637,
     "rejected": 1,
     "rejected_rate_pct": 0.2
    },
@@ -670,7 +670,7 @@
    },
    {
     "cna": "jpcert",
-    "total": 1422,
+    "total": 1424,
     "rejected": 1,
     "rejected_rate_pct": 0.1
    },
@@ -688,7 +688,7 @@
    },
    {
     "cna": "microsoft",
-    "total": 9823,
+    "total": 9824,
     "rejected": 3,
     "rejected_rate_pct": 0.0
    },
@@ -724,7 +724,7 @@
    },
    {
     "cna": "MediaTek",
-    "total": 1106,
+    "total": 1185,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -742,7 +742,7 @@
    },
    {
     "cna": "nvidia",
-    "total": 892,
+    "total": 893,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -772,7 +772,7 @@
    },
    {
     "cna": "HCL",
-    "total": 641,
+    "total": 642,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -790,7 +790,7 @@
    },
    {
     "cna": "Mattermost",
-    "total": 539,
+    "total": 542,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -802,7 +802,7 @@
    },
    {
     "cna": "EEF",
-    "total": 465,
+    "total": 473,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -814,31 +814,31 @@
    },
    {
     "cna": "ProgressSoftware",
-    "total": 378,
+    "total": 393,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
    {
     "cna": "eclipse",
-    "total": 371,
+    "total": 374,
+    "rejected": 0,
+    "rejected_rate_pct": 0.0
+   },
+   {
+    "cna": "CIRCL",
+    "total": 359,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
    {
     "cna": "elastic",
-    "total": 356,
+    "total": 359,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
    {
     "cna": "autodesk",
     "total": 351,
-    "rejected": 0,
-    "rejected_rate_pct": 0.0
-   },
-   {
-    "cna": "CIRCL",
-    "total": 350,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -891,14 +891,14 @@
     "rejected_rate_pct": 0.0
    },
    {
-    "cna": "NCSC.ch",
-    "total": 235,
+    "cna": "hp",
+    "total": 241,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
    {
-    "cna": "hp",
-    "total": 234,
+    "cna": "NCSC.ch",
+    "total": 235,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -1006,7 +1006,7 @@
    },
    {
     "cna": "CERT-In",
-    "total": 165,
+    "total": 166,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -1347,13 +1347,13 @@
     "rejected_rate_pct": 0.0
    },
    {
-    "cna": "CyberDanube",
-    "total": 61,
+    "cna": "TV",
+    "total": 62,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
    {
-    "cna": "TV",
+    "cna": "CyberDanube",
     "total": 61,
     "rejected": 0,
     "rejected_rate_pct": 0.0
@@ -1391,6 +1391,12 @@
    {
     "cna": "ManageEngine",
     "total": 57,
+    "rejected": 0,
+    "rejected_rate_pct": 0.0
+   },
+   {
+    "cna": "AHA",
+    "total": 56,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -1468,7 +1474,7 @@
    },
    {
     "cna": "WDC PSIRT",
-    "total": 50,
+    "total": 51,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -1683,16 +1689,16 @@
    },
    {
     "year": 2026,
-    "cna_count": 429,
+    "cna_count": 432,
     "top5_share": 45.6,
-    "top10_share": 65.2,
-    "hhi": 577.1
+    "top10_share": 65.1,
+    "hhi": 576.7
    }
   ]
  },
  "projection": {
   "year": 2026,
-  "newcomers": 92,
-  "elapsed": 0.934
+  "newcomers": 94,
+  "elapsed": 0.937
  }
 }

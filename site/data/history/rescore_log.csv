@@ -6255,3 +6255,7 @@ observed_date,cve,cna,change_type,version_old,score_old,version_new,score_new
 2026-12-05,CVE-2026-143304,Linux,first_score,,,v3.1,7.8
 2026-12-05,CVE-2026-93585,OTRS,version_shift,v3.1,8.8,v4.0,8.7
 2026-12-07,CVE-2026-145555,VulnCheck,rescore,v4.0,6.9,v4.0,8.2
+2026-12-08,CVE-2020-26269,GitHub_M,first_score,,,v4.0,7.2
+2026-12-08,CVE-2026-109694,Patchstack,rescore,v3.1,9.8,v3.1,7.5
+2026-12-08,CVE-2026-145357,VulnCheck,rescore,v4.0,6.3,v4.0,2.3
+2026-12-08,CVE-2026-18663,redhat,rescore,v3.1,5.9,v3.1,7.5

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:05:35Z",
+ "generated_at": "2026-12-08T13:40:42Z",
  "hero": {
   "matched": {
    "dated_cves": 27932,
@@ -272,7 +272,7 @@
  "arming": {
   "horizon_days": 90,
   "ingestion_allowance_days": 365,
-  "observed_through": "2026-09-08",
+  "observed_through": "2026-09-09",
   "min_n": 30,
   "years": [
    {
@@ -495,7 +495,7 @@
  },
  "kev_preempt": {
   "cutoff": "2023-01-01",
-  "total_kev": 1814,
+  "total_kev": 1815,
   "trend": {
    "with_poc_date": 137,
    "preempted": 73,
@@ -544,7 +544,7 @@
    },
    {
     "year": 2026,
-    "total_added": 330,
+    "total_added": 331,
     "with_poc_date": 30,
     "preempted": 16,
     "pct_preempted": 53.3
@@ -572,7 +572,7 @@
    {
     "bucket": "7.0-8.9",
     "total": 14771,
-    "with_poc": 146,
+    "with_poc": 147,
     "pct": 1.0,
     "with_detection": 153
    },
@@ -599,21 +599,21 @@
    "dated_cves": 27932
   },
   "metasploit": {
-   "modules": 7285,
-   "with_cve": 3159,
-   "exploit_modules_with_cve": 2440,
-   "cves": 2614,
+   "modules": 7286,
+   "with_cve": 3160,
+   "exploit_modules_with_cve": 2441,
+   "cves": 2615,
    "other_cves": 650,
    "dated_cves": 0,
-   "disclosure_dated_cves": 3098
+   "disclosure_dated_cves": 3099
   },
   "nuclei": {
-   "templates": 4933,
-   "cves": 4933
+   "templates": 4946,
+   "cves": 4946
   },
-  "exploit_cves": 28659,
-  "union_cves": 32637,
+  "exploit_cves": 28660,
+  "union_cves": 32649,
   "dated_cves": 27932,
-  "matched_in_corpus": 28610
+  "matched_in_corpus": 28611
  }
 }

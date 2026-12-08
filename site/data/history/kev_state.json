@@ -17980,6 +17980,17 @@
    "ransom": "Unknown",
    "vendor": "Microsoft"
   },
+  "CVE-2026-145693": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-07",
+   "desc": "c3240679b12d",
+   "due": "2026-12-10",
+   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+   "notes": "f504e4afad86",
+   "product": "Exchange Server",
+   "ransom": "Unknown",
+   "vendor": "Microsoft"
+  },
   "CVE-2026-15409": {
    "action": "ba0d649eb29b",
    "added": "2026-07-14",
@@ -19961,7 +19972,7 @@
    "vendor": "GitLab"
   }
  },
- "last_observed": "2026-12-07",
+ "last_observed": "2026-12-08",
  "removed": {
   "CVE-2021-4043": {
    "added": "2024-09-30",
