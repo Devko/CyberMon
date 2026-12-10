@@ -17386,6 +17386,17 @@
    "ransom": "Unknown",
    "vendor": "Palo Alto Networks"
   },
+  "CVE-2026-0342": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-10",
+   "desc": "64404ba10ba7",
+   "due": "2026-12-24",
+   "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "notes": "8609b1ee8880",
+   "product": "PAN-OS",
+   "ransom": "Unknown",
+   "vendor": "Palo Alto Networks"
+  },
   "CVE-2026-0770": {
    "action": "ba0d649eb29b",
    "added": "2026-07-21",
@@ -17826,6 +17837,17 @@
    "ransom": "Unknown",
    "vendor": "Apache"
   },
+  "CVE-2026-131530": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-09",
+   "desc": "9ce083115f63",
+   "due": "2026-12-12",
+   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "notes": "f3ce8d4be7cb",
+   "product": "Secure Email Gateway",
+   "ransom": "Unknown",
+   "vendor": "Cisco"
+  },
   "CVE-2026-131914": {
    "action": "ba0d649eb29b",
    "added": "2026-11-24",
@@ -17969,6 +17991,17 @@
    "ransom": "Unknown",
    "vendor": "Drupal"
   },
+  "CVE-2026-136858": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-10",
+   "desc": "9edc51ccb512",
+   "due": "2026-12-13",
+   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "notes": "117747ab7b8c",
+   "product": "TeamCity",
+   "ransom": "Unknown",
+   "vendor": "JetBrains"
+  },
   "CVE-2026-139934": {
    "action": "ba0d649eb29b",
    "added": "2026-12-04",
@@ -17980,16 +18013,60 @@
    "ransom": "Unknown",
    "vendor": "Microsoft"
   },
+  "CVE-2026-142748": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-09",
+   "desc": "9f02d330dc94",
+   "due": "2026-12-12",
+   "name": "Microsoft .NET Framework Code Injection Vulnerability",
+   "notes": "c47780135e37",
+   "product": ".NET Framework",
+   "ransom": "Unknown",
+   "vendor": "Microsoft"
+  },
+  "CVE-2026-144435": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-09",
+   "desc": "2abe6196d635",
+   "due": "2026-12-23",
+   "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "notes": "14a24985e712",
+   "product": "AI Guardrails and Red Team",
+   "ransom": "Unknown",
+   "vendor": "F5"
+  },
   "CVE-2026-145693": {
    "action": "ba0d649eb29b",
    "added": "2026-12-07",
    "desc": "c3240679b12d",
    "due": "2026-12-10",
    "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-   "notes": "f504e4afad86",
+   "notes": "1da455a525ab",
    "product": "Exchange Server",
    "ransom": "Unknown",
    "vendor": "Microsoft"
+  },
+  "CVE-2026-145717": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-09",
+   "desc": "585e804839be",
+   "due": "2026-12-12",
+   "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "notes": "a001ccd2ae70",
+   "product": "BIG-IP APM",
+   "ransom": "Unknown",
+   "vendor": "F5"
+  },
+  "CVE-2026-147577": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-10",
+   "desc": "c52908225912",
+   "due": "2026-12-13",
+   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "notes": "b2864184f749",
+   "product": "FortiAnalyzer and FortiManager",
+   "ransom": "Unknown",
+   "vendor": "Fortinet"
   },
   "CVE-2026-15409": {
    "action": "ba0d649eb29b",
@@ -18452,6 +18529,17 @@
    "product": "SmarterMail",
    "ransom": "Known",
    "vendor": "SmarterTools"
+  },
+  "CVE-2026-23871": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-09",
+   "desc": "d0d5d394393b",
+   "due": "2026-12-23",
+   "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+   "notes": "8e02d12c30c0",
+   "product": "WhatsApp",
+   "ransom": "Unknown",
+   "vendor": "Meta Platforms"
   },
   "CVE-2026-24061": {
    "action": "f09df147152e",
@@ -19080,6 +19168,17 @@
    "ransom": "Unknown",
    "vendor": "Google"
   },
+  "CVE-2026-52910": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-09",
+   "desc": "f345ec76ec7e",
+   "due": "2026-12-12",
+   "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "notes": "bd8fbbf8f7dd",
+   "product": "Kernel",
+   "ransom": "Unknown",
+   "vendor": "Linux"
+  },
   "CVE-2026-53266": {
    "action": "ba0d649eb29b",
    "added": "2026-09-18",
@@ -19429,7 +19528,7 @@
    "name": "Metabase SQL Injection Vulnerability",
    "notes": "11792faa6131",
    "product": "Metabase",
-   "ransom": "Unknown",
+   "ransom": "Known",
    "vendor": "Metabase"
   },
   "CVE-2026-73570": {
@@ -19972,7 +20071,7 @@
    "vendor": "GitLab"
   }
  },
- "last_observed": "2026-12-08",
+ "last_observed": "2026-12-10",
  "removed": {
   "CVE-2021-4043": {
    "added": "2024-09-30",

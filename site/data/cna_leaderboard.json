@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-08T13:40:42Z",
+ "generated_at": "2026-12-10T17:16:16Z",
  "window_years": 3,
  "min_cves": 100,
  "cnas": [
   {
    "cna": "SolarWinds",
    "org": "SolarWinds",
-   "n": 125,
+   "n": 126,
    "avg_cvss": 7.8,
    "median_cvss": 8.4,
-   "pct_geq_9": 43.2,
-   "pct_geq_7": 72.8
+   "pct_geq_9": 42.9,
+   "pct_geq_7": 72.2
   },
   {
    "cna": "GovTech CSG",
@@ -24,11 +24,11 @@
   {
    "cna": "twcert",
    "org": "twcert",
-   "n": 496,
+   "n": 499,
    "avg_cvss": 8.0,
    "median_cvss": 8.7,
-   "pct_geq_9": 29.2,
-   "pct_geq_7": 75.6
+   "pct_geq_9": 29.5,
+   "pct_geq_7": 75.8
   },
   {
    "cna": "talos",
@@ -42,20 +42,29 @@
   {
    "cna": "Hitachi",
    "org": "Hitachi",
-   "n": 106,
-   "avg_cvss": 7.6,
-   "median_cvss": 7.8,
-   "pct_geq_9": 26.4,
-   "pct_geq_7": 71.7
+   "n": 243,
+   "avg_cvss": 8.0,
+   "median_cvss": 8.1,
+   "pct_geq_9": 25.9,
+   "pct_geq_7": 86.8
   },
   {
    "cna": "TR-CERT",
    "org": "TR-CERT",
-   "n": 733,
+   "n": 735,
    "avg_cvss": 7.5,
    "median_cvss": 7.5,
    "pct_geq_9": 25.6,
    "pct_geq_7": 63.3
+  },
+  {
+   "cna": "hackerone",
+   "org": "hackerone",
+   "n": 555,
+   "avg_cvss": 7.4,
+   "median_cvss": 7.7,
+   "pct_geq_9": 23.8,
+   "pct_geq_7": 66.5
   },
   {
    "cna": "tenable",
@@ -65,15 +74,6 @@
    "median_cvss": 7.5,
    "pct_geq_9": 23.7,
    "pct_geq_7": 69.1
-  },
-  {
-   "cna": "hackerone",
-   "org": "hackerone",
-   "n": 554,
-   "avg_cvss": 7.4,
-   "median_cvss": 7.7,
-   "pct_geq_9": 23.6,
-   "pct_geq_7": 66.4
   },
   {
    "cna": "icscert",
@@ -96,7 +96,7 @@
   {
    "cna": "INCIBE",
    "org": "INCIBE",
-   "n": 1059,
+   "n": 1060,
    "avg_cvss": 7.1,
    "median_cvss": 7.1,
    "pct_geq_9": 20.0,
@@ -105,11 +105,11 @@
   {
    "cna": "WatchGuard",
    "org": "WatchGuard",
-   "n": 182,
+   "n": 228,
    "avg_cvss": 7.7,
-   "median_cvss": 8.6,
-   "pct_geq_9": 19.8,
-   "pct_geq_7": 74.7
+   "median_cvss": 8.5,
+   "pct_geq_9": 19.7,
+   "pct_geq_7": 72.4
   },
   {
    "cna": "INCD",
@@ -141,11 +141,11 @@
   {
    "cna": "cisa-cg",
    "org": "cisa-cg",
-   "n": 285,
+   "n": 288,
    "avg_cvss": 7.1,
    "median_cvss": 7.2,
-   "pct_geq_9": 18.2,
-   "pct_geq_7": 57.2
+   "pct_geq_9": 18.1,
+   "pct_geq_7": 56.9
   },
   {
    "cna": "ABB",
@@ -166,31 +166,31 @@
    "pct_geq_7": 60.3
   },
   {
-   "cna": "NCSC.ch",
-   "org": "NCSC.ch",
-   "n": 204,
-   "avg_cvss": 7.3,
+   "cna": "ivanti",
+   "org": "ivanti",
+   "n": 232,
+   "avg_cvss": 7.6,
    "median_cvss": 7.5,
    "pct_geq_9": 17.2,
-   "pct_geq_7": 60.8
+   "pct_geq_7": 72.4
   },
   {
    "cna": "hpe",
    "org": "hpe",
-   "n": 693,
+   "n": 694,
    "avg_cvss": 7.2,
    "median_cvss": 7.2,
    "pct_geq_9": 17.0,
-   "pct_geq_7": 64.2
+   "pct_geq_7": 64.1
   },
   {
-   "cna": "ivanti",
-   "org": "ivanti",
-   "n": 226,
-   "avg_cvss": 7.5,
+   "cna": "NCSC.ch",
+   "org": "NCSC.ch",
+   "n": 208,
+   "avg_cvss": 7.3,
    "median_cvss": 7.5,
    "pct_geq_9": 16.8,
-   "pct_geq_7": 71.7
+   "pct_geq_7": 60.6
   },
   {
    "cna": "ENISA",
@@ -204,11 +204,20 @@
   {
    "cna": "CERT-PL",
    "org": "CERT-PL",
-   "n": 618,
+   "n": 625,
    "avg_cvss": 6.7,
    "median_cvss": 6.9,
-   "pct_geq_9": 15.4,
+   "pct_geq_9": 15.2,
    "pct_geq_7": 43.2
+  },
+  {
+   "cna": "CERTVDE",
+   "org": "CERTVDE",
+   "n": 501,
+   "avg_cvss": 7.7,
+   "median_cvss": 7.5,
+   "pct_geq_9": 15.0,
+   "pct_geq_7": 75.4
   },
   {
    "cna": "3DS",
@@ -227,15 +236,6 @@
    "median_cvss": 7.2,
    "pct_geq_9": 14.4,
    "pct_geq_7": 54.1
-  },
-  {
-   "cna": "CERTVDE",
-   "org": "CERTVDE",
-   "n": 490,
-   "avg_cvss": 7.7,
-   "median_cvss": 7.5,
-   "pct_geq_9": 14.1,
-   "pct_geq_7": 75.7
   },
   {
    "cna": "CERT-In",
@@ -265,15 +265,6 @@
    "pct_geq_7": 74.7
   },
   {
-   "cna": "ASUS",
-   "org": "ASUS",
-   "n": 111,
-   "avg_cvss": 7.3,
-   "median_cvss": 7.3,
-   "pct_geq_9": 13.5,
-   "pct_geq_7": 62.2
-  },
-  {
    "cna": "oracle",
    "org": "oracle",
    "n": 5416,
@@ -283,13 +274,22 @@
    "pct_geq_7": 58.3
   },
   {
+   "cna": "ASUS",
+   "org": "ASUS",
+   "n": 112,
+   "avg_cvss": 7.3,
+   "median_cvss": 7.3,
+   "pct_geq_9": 13.4,
+   "pct_geq_7": 62.5
+  },
+  {
    "cna": "Arista",
    "org": "Arista",
-   "n": 165,
+   "n": 180,
    "avg_cvss": 7.0,
-   "median_cvss": 7.0,
+   "median_cvss": 7.1,
    "pct_geq_9": 13.3,
-   "pct_geq_7": 55.8
+   "pct_geq_7": 57.2
   },
   {
    "cna": "samsung.tv_appliance",
@@ -319,6 +319,15 @@
    "pct_geq_7": 100.0
   },
   {
+   "cna": "hp",
+   "org": "hp",
+   "n": 122,
+   "avg_cvss": 7.3,
+   "median_cvss": 7.3,
+   "pct_geq_9": 12.3,
+   "pct_geq_7": 57.4
+  },
+  {
    "cna": "synology",
    "org": "synology",
    "n": 168,
@@ -339,20 +348,11 @@
   {
    "cna": "GitHub_M",
    "org": "GitHub_M",
-   "n": 18813,
+   "n": 19016,
    "avg_cvss": 6.9,
    "median_cvss": 7.1,
    "pct_geq_9": 11.7,
-   "pct_geq_7": 52.0
-  },
-  {
-   "cna": "VulnCheck",
-   "org": "VulnCheck",
-   "n": 14145,
-   "avg_cvss": 7.2,
-   "median_cvss": 7.1,
-   "pct_geq_9": 11.7,
-   "pct_geq_7": 56.9
+   "pct_geq_7": 52.1
   },
   {
    "cna": "WSO2",
@@ -362,6 +362,24 @@
    "median_cvss": 5.9,
    "pct_geq_9": 11.7,
    "pct_geq_7": 26.7
+  },
+  {
+   "cna": "VulnCheck",
+   "org": "VulnCheck",
+   "n": 14515,
+   "avg_cvss": 7.2,
+   "median_cvss": 7.1,
+   "pct_geq_9": 11.5,
+   "pct_geq_7": 56.7
+  },
+  {
+   "cna": "sap",
+   "org": "sap",
+   "n": 625,
+   "avg_cvss": 6.1,
+   "median_cvss": 6.1,
+   "pct_geq_9": 11.4,
+   "pct_geq_7": 29.8
   },
   {
    "cna": "Rockwell",
@@ -382,22 +400,13 @@
    "pct_geq_7": 55.7
   },
   {
-   "cna": "sap",
-   "org": "sap",
-   "n": 589,
-   "avg_cvss": 6.1,
-   "median_cvss": 6.1,
-   "pct_geq_9": 11.2,
-   "pct_geq_7": 29.2
-  },
-  {
    "cna": "eclipse",
    "org": "eclipse",
-   "n": 334,
+   "n": 339,
    "avg_cvss": 7.1,
    "median_cvss": 7.1,
-   "pct_geq_9": 11.1,
-   "pct_geq_7": 55.7
+   "pct_geq_9": 10.9,
+   "pct_geq_7": 55.2
   },
   {
    "cna": "apache",
@@ -409,24 +418,6 @@
    "pct_geq_7": 50.8
   },
   {
-   "cna": "Google",
-   "org": "Google",
-   "n": 131,
-   "avg_cvss": 7.1,
-   "median_cvss": 7.1,
-   "pct_geq_9": 10.7,
-   "pct_geq_7": 55.7
-  },
-  {
-   "cna": "AMZN",
-   "org": "AMZN",
-   "n": 283,
-   "avg_cvss": 7.5,
-   "median_cvss": 7.5,
-   "pct_geq_9": 10.6,
-   "pct_geq_7": 62.2
-  },
-  {
    "cna": "suse",
    "org": "suse",
    "n": 227,
@@ -436,22 +427,22 @@
    "pct_geq_7": 60.8
   },
   {
-   "cna": "siemens",
-   "org": "siemens",
-   "n": 710,
-   "avg_cvss": 7.5,
-   "median_cvss": 7.5,
-   "pct_geq_9": 10.3,
-   "pct_geq_7": 72.5
+   "cna": "Google",
+   "org": "Google",
+   "n": 132,
+   "avg_cvss": 7.1,
+   "median_cvss": 7.1,
+   "pct_geq_9": 10.6,
+   "pct_geq_7": 55.3
   },
   {
-   "cna": "mitre",
-   "org": "mitre",
-   "n": 1891,
-   "avg_cvss": 6.2,
-   "median_cvss": 6.4,
-   "pct_geq_9": 10.0,
-   "pct_geq_7": 39.8
+   "cna": "AMZN",
+   "org": "AMZN",
+   "n": 285,
+   "avg_cvss": 7.5,
+   "median_cvss": 7.5,
+   "pct_geq_9": 10.5,
+   "pct_geq_7": 62.5
   },
   {
    "cna": "canonical",
@@ -459,8 +450,35 @@
    "n": 250,
    "avg_cvss": 6.4,
    "median_cvss": 6.5,
-   "pct_geq_9": 10.0,
-   "pct_geq_7": 40.0
+   "pct_geq_9": 10.4,
+   "pct_geq_7": 40.4
+  },
+  {
+   "cna": "fortinet",
+   "org": "fortinet",
+   "n": 598,
+   "avg_cvss": 6.3,
+   "median_cvss": 6.5,
+   "pct_geq_9": 10.2,
+   "pct_geq_7": 40.5
+  },
+  {
+   "cna": "mitre",
+   "org": "mitre",
+   "n": 1896,
+   "avg_cvss": 6.2,
+   "median_cvss": 6.4,
+   "pct_geq_9": 10.1,
+   "pct_geq_7": 39.9
+  },
+  {
+   "cna": "siemens",
+   "org": "siemens",
+   "n": 730,
+   "avg_cvss": 7.5,
+   "median_cvss": 7.5,
+   "pct_geq_9": 10.1,
+   "pct_geq_7": 72.2
   },
   {
    "cna": "Esri",
@@ -474,29 +492,11 @@
   {
    "cna": "f5",
    "org": "f5",
-   "n": 253,
+   "n": 266,
    "avg_cvss": 7.7,
    "median_cvss": 8.5,
-   "pct_geq_9": 9.9,
-   "pct_geq_7": 72.7
-  },
-  {
-   "cna": "fortinet",
-   "org": "fortinet",
-   "n": 580,
-   "avg_cvss": 6.3,
-   "median_cvss": 6.5,
-   "pct_geq_9": 9.7,
-   "pct_geq_7": 39.7
-  },
-  {
-   "cna": "openjs",
-   "org": "openjs",
-   "n": 228,
-   "avg_cvss": 6.7,
-   "median_cvss": 7.4,
-   "pct_geq_9": 9.2,
-   "pct_geq_7": 55.7
+   "pct_geq_9": 9.8,
+   "pct_geq_7": 71.8
   },
   {
    "cna": "ibm",
@@ -510,29 +510,11 @@
   {
    "cna": "cisco",
    "org": "cisco",
-   "n": 1365,
+   "n": 1366,
    "avg_cvss": 6.6,
    "median_cvss": 6.5,
    "pct_geq_9": 9.1,
-   "pct_geq_7": 39.3
-  },
-  {
-   "cna": "Nozomi",
-   "org": "Nozomi",
-   "n": 274,
-   "avg_cvss": 6.8,
-   "median_cvss": 6.8,
-   "pct_geq_9": 9.1,
-   "pct_geq_7": 48.2
-  },
-  {
-   "cna": "palo_alto",
-   "org": "palo_alto",
-   "n": 250,
-   "avg_cvss": 5.9,
-   "median_cvss": 6.0,
-   "pct_geq_9": 8.8,
-   "pct_geq_7": 33.2
+   "pct_geq_7": 39.2
   },
   {
    "cna": "SICK AG",
@@ -544,13 +526,40 @@
    "pct_geq_7": 38.1
   },
   {
+   "cna": "Nozomi",
+   "org": "Nozomi",
+   "n": 288,
+   "avg_cvss": 6.9,
+   "median_cvss": 7.1,
+   "pct_geq_9": 8.7,
+   "pct_geq_7": 50.3
+  },
+  {
+   "cna": "openjs",
+   "org": "openjs",
+   "n": 245,
+   "avg_cvss": 6.7,
+   "median_cvss": 7.4,
+   "pct_geq_9": 8.6,
+   "pct_geq_7": 53.5
+  },
+  {
    "cna": "Patchstack",
    "org": "Patchstack",
-   "n": 17920,
+   "n": 18039,
    "avg_cvss": 6.7,
    "median_cvss": 6.5,
-   "pct_geq_9": 8.5,
-   "pct_geq_7": 47.5
+   "pct_geq_9": 8.4,
+   "pct_geq_7": 47.3
+  },
+  {
+   "cna": "palo_alto",
+   "org": "palo_alto",
+   "n": 262,
+   "avg_cvss": 5.9,
+   "median_cvss": 6.0,
+   "pct_geq_9": 8.4,
+   "pct_geq_7": 32.1
   },
   {
    "cna": "Liferay",
@@ -564,20 +573,29 @@
   {
    "cna": "vmware",
    "org": "vmware",
-   "n": 560,
+   "n": 561,
    "avg_cvss": 6.6,
-   "median_cvss": 6.8,
+   "median_cvss": 6.7,
    "pct_geq_9": 8.0,
-   "pct_geq_7": 46.4
+   "pct_geq_7": 46.3
   },
   {
    "cna": "jpcert",
    "org": "jpcert",
-   "n": 684,
+   "n": 687,
    "avg_cvss": 6.8,
    "median_cvss": 6.9,
    "pct_geq_9": 7.3,
-   "pct_geq_7": 48.4
+   "pct_geq_7": 48.6
+  },
+  {
+   "cna": "CIRCL",
+   "org": "CIRCL",
+   "n": 399,
+   "avg_cvss": 6.6,
+   "median_cvss": 6.3,
+   "pct_geq_9": 7.3,
+   "pct_geq_7": 37.6
   },
   {
    "cna": "juniper",
@@ -591,38 +609,38 @@
   {
    "cna": "schneider",
    "org": "schneider",
-   "n": 152,
+   "n": 153,
    "avg_cvss": 7.2,
    "median_cvss": 7.2,
    "pct_geq_9": 7.2,
-   "pct_geq_7": 63.8
-  },
-  {
-   "cna": "CIRCL",
-   "org": "CIRCL",
-   "n": 359,
-   "avg_cvss": 6.6,
-   "median_cvss": 6.3,
-   "pct_geq_9": 7.0,
-   "pct_geq_7": 38.7
+   "pct_geq_7": 64.1
   },
   {
    "cna": "adobe",
    "org": "adobe",
-   "n": 2829,
+   "n": 2959,
    "avg_cvss": 6.6,
    "median_cvss": 5.5,
    "pct_geq_9": 6.8,
-   "pct_geq_7": 43.2
+   "pct_geq_7": 43.5
   },
   {
    "cna": "PostgreSQL",
    "org": "PostgreSQL",
-   "n": 250,
+   "n": 253,
    "avg_cvss": 7.1,
    "median_cvss": 7.5,
-   "pct_geq_9": 6.8,
-   "pct_geq_7": 62.8
+   "pct_geq_9": 6.7,
+   "pct_geq_7": 63.2
+  },
+  {
+   "cna": "OpenText",
+   "org": "OpenText",
+   "n": 178,
+   "avg_cvss": 6.5,
+   "median_cvss": 6.5,
+   "pct_geq_9": 6.7,
+   "pct_geq_7": 47.2
   },
   {
    "cna": "wolfSSL",
@@ -634,22 +652,13 @@
    "pct_geq_7": 27.7
   },
   {
-   "cna": "hp",
-   "org": "hp",
-   "n": 105,
-   "avg_cvss": 7.1,
-   "median_cvss": 7.0,
-   "pct_geq_9": 6.7,
-   "pct_geq_7": 51.4
-  },
-  {
    "cna": "Wordfence",
    "org": "Wordfence",
-   "n": 11490,
+   "n": 11556,
    "avg_cvss": 6.4,
    "median_cvss": 6.4,
-   "pct_geq_9": 6.5,
-   "pct_geq_7": 28.7
+   "pct_geq_9": 6.4,
+   "pct_geq_7": 28.8
   },
   {
    "cna": "WPScan",
@@ -661,13 +670,13 @@
    "pct_geq_7": 17.4
   },
   {
-   "cna": "OpenText",
-   "org": "OpenText",
-   "n": 175,
-   "avg_cvss": 6.5,
-   "median_cvss": 6.5,
+   "cna": "EEF",
+   "org": "EEF",
+   "n": 490,
+   "avg_cvss": 6.4,
+   "median_cvss": 6.9,
    "pct_geq_9": 6.3,
-   "pct_geq_7": 47.4
+   "pct_geq_7": 45.1
   },
   {
    "cna": "Acronis",
@@ -681,20 +690,11 @@
   {
    "cna": "GRAFANA",
    "org": "GRAFANA",
-   "n": 136,
+   "n": 139,
    "avg_cvss": 6.4,
    "median_cvss": 6.5,
-   "pct_geq_9": 5.9,
-   "pct_geq_7": 39.0
-  },
-  {
-   "cna": "EEF",
-   "org": "EEF",
-   "n": 473,
-   "avg_cvss": 6.4,
-   "median_cvss": 6.9,
-   "pct_geq_9": 5.7,
-   "pct_geq_7": 44.6
+   "pct_geq_9": 5.8,
+   "pct_geq_7": 38.8
   },
   {
    "cna": "HashiCorp",
@@ -706,22 +706,13 @@
    "pct_geq_7": 49.6
   },
   {
-   "cna": "microsoft",
-   "org": "microsoft",
-   "n": 7896,
-   "avg_cvss": 7.4,
-   "median_cvss": 7.8,
-   "pct_geq_9": 5.0,
-   "pct_geq_7": 74.7
-  },
-  {
    "cna": "dell",
    "org": "dell",
-   "n": 1446,
+   "n": 1447,
    "avg_cvss": 6.5,
    "median_cvss": 6.7,
-   "pct_geq_9": 5.0,
-   "pct_geq_7": 44.5
+   "pct_geq_9": 5.1,
+   "pct_geq_7": 44.6
   },
   {
    "cna": "Zoom",
@@ -735,11 +726,11 @@
   {
    "cna": "nvidia",
    "org": "nvidia",
-   "n": 700,
-   "avg_cvss": 7.0,
+   "n": 719,
+   "avg_cvss": 7.1,
    "median_cvss": 7.6,
    "pct_geq_9": 4.7,
-   "pct_geq_7": 66.6
+   "pct_geq_7": 66.8
   },
   {
    "cna": "TYPO3",
@@ -751,22 +742,31 @@
    "pct_geq_7": 48.8
   },
   {
-   "cna": "Checkmk",
-   "org": "Checkmk",
-   "n": 108,
-   "avg_cvss": 6.0,
-   "median_cvss": 5.3,
-   "pct_geq_9": 4.6,
-   "pct_geq_7": 28.7
-  },
-  {
    "cna": "zdi",
    "org": "zdi",
-   "n": 2166,
+   "n": 2172,
    "avg_cvss": 7.4,
    "median_cvss": 7.8,
+   "pct_geq_9": 4.6,
+   "pct_geq_7": 78.8
+  },
+  {
+   "cna": "microsoft",
+   "org": "microsoft",
+   "n": 9221,
+   "avg_cvss": 7.4,
+   "median_cvss": 7.5,
    "pct_geq_9": 4.5,
-   "pct_geq_7": 78.9
+   "pct_geq_7": 73.5
+  },
+  {
+   "cna": "Checkmk",
+   "org": "Checkmk",
+   "n": 111,
+   "avg_cvss": 6.0,
+   "median_cvss": 5.4,
+   "pct_geq_9": 4.5,
+   "pct_geq_7": 27.9
   },
   {
    "cna": "qnap",
@@ -780,11 +780,11 @@
   {
    "cna": "redhat",
    "org": "redhat",
-   "n": 2183,
+   "n": 2224,
    "avg_cvss": 6.4,
    "median_cvss": 6.5,
    "pct_geq_9": 4.1,
-   "pct_geq_7": 40.2
+   "pct_geq_7": 40.4
   },
   {
    "cna": "JetBrains",
@@ -798,38 +798,38 @@
   {
    "cna": "VulDB",
    "org": "VulDB",
-   "n": 16004,
+   "n": 16051,
    "avg_cvss": 6.1,
    "median_cvss": 5.3,
-   "pct_geq_9": 3.6,
-   "pct_geq_7": 14.4
+   "pct_geq_9": 3.7,
+   "pct_geq_7": 14.5
   },
   {
    "cna": "mongodb",
    "org": "mongodb",
-   "n": 389,
+   "n": 429,
    "avg_cvss": 6.7,
    "median_cvss": 7.1,
-   "pct_geq_9": 3.6,
-   "pct_geq_7": 53.5
+   "pct_geq_9": 3.3,
+   "pct_geq_7": 54.3
   },
   {
    "cna": "qualcomm",
    "org": "qualcomm",
-   "n": 682,
+   "n": 703,
    "avg_cvss": 7.5,
    "median_cvss": 7.8,
-   "pct_geq_9": 3.2,
-   "pct_geq_7": 75.8
+   "pct_geq_9": 3.1,
+   "pct_geq_7": 76.2
   },
   {
    "cna": "GitLab",
    "org": "GitLab",
-   "n": 916,
+   "n": 945,
    "avg_cvss": 5.9,
    "median_cvss": 5.5,
    "pct_geq_9": 2.8,
-   "pct_geq_7": 28.5
+   "pct_geq_7": 27.8
   },
   {
    "cna": "Silabs",
@@ -859,22 +859,31 @@
    "pct_geq_7": 19.3
   },
   {
+   "cna": "HCL",
+   "org": "HCL",
+   "n": 528,
+   "avg_cvss": 4.8,
+   "median_cvss": 4.6,
+   "pct_geq_9": 1.5,
+   "pct_geq_7": 12.1
+  },
+  {
    "cna": "zephyr",
    "org": "zephyr",
-   "n": 341,
+   "n": 343,
    "avg_cvss": 6.1,
    "median_cvss": 6.4,
    "pct_geq_9": 1.5,
-   "pct_geq_7": 32.8
+   "pct_geq_7": 32.7
   },
   {
    "cna": "Mattermost",
    "org": "Mattermost",
-   "n": 433,
+   "n": 434,
    "avg_cvss": 5.0,
    "median_cvss": 4.3,
    "pct_geq_9": 1.4,
-   "pct_geq_7": 9.5
+   "pct_geq_7": 9.4
   },
   {
    "cna": "intel",
@@ -884,15 +893,6 @@
    "median_cvss": 5.9,
    "pct_geq_9": 1.3,
    "pct_geq_7": 26.0
-  },
-  {
-   "cna": "HCL",
-   "org": "HCL",
-   "n": 526,
-   "avg_cvss": 4.8,
-   "median_cvss": 4.6,
-   "pct_geq_9": 1.3,
-   "pct_geq_7": 12.0
   },
   {
    "cna": "TPLink",
@@ -906,11 +906,11 @@
   {
    "cna": "huawei",
    "org": "huawei",
-   "n": 525,
+   "n": 549,
    "avg_cvss": 5.9,
-   "median_cvss": 6.0,
+   "median_cvss": 6.1,
    "pct_geq_9": 1.1,
-   "pct_geq_7": 21.1
+   "pct_geq_7": 21.3
   },
   {
    "cna": "AMD",
@@ -969,11 +969,11 @@
   {
    "cna": "autodesk",
    "org": "autodesk",
-   "n": 247,
+   "n": 251,
    "avg_cvss": 7.6,
    "median_cvss": 7.8,
    "pct_geq_9": 0.4,
-   "pct_geq_7": 89.9
+   "pct_geq_7": 89.6
   },
   {
    "cna": "Tanium",

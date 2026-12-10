@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:40:42Z",
+ "generated_at": "2026-12-10T17:16:16Z",
  "universe": {
   "edition": "2026-11",
   "rule_version": 1,
@@ -8,15 +8,15 @@
   "download_floor": 5000
  },
  "observed": {
-  "first": "2026-12-02",
-  "last": "2026-12-08",
+  "first": "2026-12-04",
+  "last": "2026-12-10",
   "refresh_days": 7,
   "max_age_days": 14
  },
  "scorecard_dates": {
   "max_age_days": 45,
   "first": "2026-10-26",
-  "last": "2026-12-08"
+  "last": "2026-12-10"
  },
  "ecosystems": [
   {
@@ -217,11 +217,11 @@
      },
      {
       "label": "3",
-      "n": 37
+      "n": 38
      },
      {
       "label": "4\u20135",
-      "n": 43
+      "n": 42
      },
      {
       "label": "6\u201310",
@@ -245,7 +245,7 @@
     "pct": 22.0
    },
    "shared": {
-    "distinct_accounts": 484,
+    "distinct_accounts": 482,
     "top": [
      {
       "k": 1,
@@ -272,7 +272,7 @@
    "scorecard": {
     "github_packages": 237,
     "repos": 234,
-    "scored": 198,
+    "scored": 199,
     "old_results": 6,
     "median_score": 5.8,
     "checks": {
@@ -287,15 +287,15 @@
       },
       {
        "label": "1\u20134",
-       "n": 7
+       "n": 8
       },
       {
        "label": "5\u20137",
-       "n": 10
+       "n": 9
       },
       {
        "label": "8\u201310",
-       "n": 143
+       "n": 144
       }
      ],
      "Code-Review": [
@@ -313,11 +313,11 @@
       },
       {
        "label": "5\u20137",
-       "n": 58
+       "n": 57
       },
       {
        "label": "8\u201310",
-       "n": 56
+       "n": 58
       }
      ],
      "Branch-Protection": [
@@ -331,7 +331,7 @@
       },
       {
        "label": "1\u20134",
-       "n": 40
+       "n": 41
       },
       {
        "label": "5\u20137",
@@ -349,7 +349,7 @@
       },
       {
        "label": "0",
-       "n": 41
+       "n": 42
       },
       {
        "label": "1\u20134",
@@ -460,11 +460,11 @@
       },
       {
        "label": "0",
-       "n": 70
+       "n": 71
       },
       {
        "label": "1\u20134",
-       "n": 19
+       "n": 18
       },
       {
        "label": "5\u20137",
@@ -482,11 +482,11 @@
       },
       {
        "label": "0",
-       "n": 27
+       "n": 26
       },
       {
        "label": "1\u20134",
-       "n": 67
+       "n": 68
       },
       {
        "label": "5\u20137",
@@ -659,11 +659,11 @@
       },
       {
        "label": "0",
-       "n": 35
+       "n": 34
       },
       {
        "label": "1\u20134",
-       "n": 94
+       "n": 95
       },
       {
        "label": "5\u20137",
@@ -677,11 +677,11 @@
      "Branch-Protection": [
       {
        "label": "inconclusive",
-       "n": 67
+       "n": 66
       },
       {
        "label": "0",
-       "n": 97
+       "n": 98
       },
       {
        "label": "1\u20134",

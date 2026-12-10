@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:40:42Z",
+ "generated_at": "2026-12-10T17:16:16Z",
  "min_n": 10,
  "min_vendor_entries": 5,
  "years": [
@@ -35,30 +35,30 @@
   },
   {
    "year": 2026,
-   "total": 331,
-   "security": 55,
-   "pct_security": 16.6
+   "total": 340,
+   "security": 59,
+   "pct_security": 17.4
   }
  ],
  "vendors": [
   {
    "vendor": "Microsoft",
-   "entries": 393,
-   "dated_entries": 393,
+   "entries": 394,
+   "dated_entries": 394,
    "security_entries": 7,
    "pct_security": 1.8,
    "first_added": "2021-11-03",
-   "last_added": "2026-12-07",
+   "last_added": "2026-12-09",
    "median_gap_days": 0.0
   },
   {
    "vendor": "Cisco",
-   "entries": 104,
-   "dated_entries": 104,
+   "entries": 105,
+   "dated_entries": 105,
    "security_entries": 24,
-   "pct_security": 23.1,
+   "pct_security": 22.9,
    "first_added": "2021-11-03",
-   "last_added": "2026-11-20",
+   "last_added": "2026-12-09",
    "median_gap_days": 0.0
   },
   {
@@ -123,23 +123,23 @@
   },
   {
    "vendor": "Fortinet",
-   "entries": 32,
-   "dated_entries": 32,
-   "security_entries": 32,
+   "entries": 33,
+   "dated_entries": 33,
+   "security_entries": 33,
    "pct_security": 100.0,
    "first_added": "2021-11-03",
-   "last_added": "2026-10-16",
+   "last_added": "2026-12-10",
    "median_gap_days": 42.0
   },
   {
    "vendor": "Linux",
-   "entries": 32,
-   "dated_entries": 32,
+   "entries": 33,
+   "dated_entries": 33,
    "security_entries": 0,
    "pct_security": 0.0,
    "first_added": "2021-12-10",
-   "last_added": "2026-10-28",
-   "median_gap_days": 35.0
+   "last_added": "2026-12-09",
+   "median_gap_days": 35.5
   },
   {
    "vendor": "Citrix",
@@ -203,13 +203,13 @@
   },
   {
    "vendor": "Palo Alto Networks",
-   "entries": 16,
-   "dated_entries": 16,
-   "security_entries": 16,
+   "entries": 17,
+   "dated_entries": 17,
+   "security_entries": 17,
    "pct_security": 100.0,
    "first_added": "2022-01-10",
-   "last_added": "2026-10-14",
-   "median_gap_days": 42.0
+   "last_added": "2026-12-10",
+   "median_gap_days": 46.0
   },
   {
    "vendor": "Samsung",
@@ -322,6 +322,16 @@
    "median_gap_days": 45.0
   },
   {
+   "vendor": "F5",
+   "entries": 10,
+   "dated_entries": 10,
+   "security_entries": 10,
+   "pct_security": 100.0,
+   "first_added": "2021-11-03",
+   "last_added": "2026-12-09",
+   "median_gap_days": 78.0
+  },
+  {
    "vendor": "Arm",
    "entries": 9,
    "dated_entries": 9,
@@ -370,16 +380,6 @@
    "first_added": "2021-11-03",
    "last_added": "2023-03-07",
    "median_gap_days": 18.5
-  },
-  {
-   "vendor": "F5",
-   "entries": 8,
-   "dated_entries": 8,
-   "security_entries": 8,
-   "pct_security": 100.0,
-   "first_added": "2021-11-03",
-   "last_added": "2026-09-22",
-   "median_gap_days": 112.0
   },
   {
    "vendor": "Juniper",
@@ -522,6 +522,16 @@
    "median_gap_days": 389.0
   },
   {
+   "vendor": "JetBrains",
+   "entries": 5,
+   "dated_entries": 5,
+   "security_entries": 0,
+   "pct_security": 0.0,
+   "first_added": "2023-10-04",
+   "last_added": "2026-12-10",
+   "median_gap_days": 141.0
+  },
+  {
    "vendor": "Langflow",
    "entries": 5,
    "dated_entries": 5,
@@ -584,20 +594,20 @@
  ],
  "ransomware": {
   "security": {
-   "total": 225,
+   "total": 229,
    "known": 79,
-   "pct_known": 35.1
+   "pct_known": 34.5
   },
   "other": {
-   "total": 1590,
-   "known": 283,
+   "total": 1595,
+   "known": 284,
    "pct_known": 17.8
   }
  },
  "catalog": {
-  "total": 1815,
-  "security": 225,
-  "pct_security": 12.4,
+  "total": 1824,
+  "security": 229,
+  "pct_security": 12.6,
   "classifier_version": 2,
   "classifier_rules": 35
  }

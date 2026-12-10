@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:40:42Z",
+ "generated_at": "2026-12-10T17:16:16Z",
  "official_year": 2025,
  "official_years": [
   2023,
@@ -12,8 +12,8 @@
  },
  "window_years": 5,
  "min_n": 2000,
- "measured_total": 120201,
- "kev_total": 1600,
+ "measured_total": 120202,
+ "kev_total": 1609,
  "ranks": [
   {
    "cwe": "CWE-79",
@@ -103,7 +103,7 @@
    "measured_rank": 16,
    "measured_n": 1734,
    "measured_share": 1.4,
-   "kev_n": 72
+   "kev_n": 73
   },
   {
    "cwe": "CWE-120",
@@ -211,7 +211,7 @@
    "measured_rank": 24,
    "measured_n": 1258,
    "measured_share": 1.0,
-   "kev_n": 25
+   "kev_n": 27
   },
   {
    "cwe": "CWE-77",
@@ -229,14 +229,14 @@
    "measured_rank": 28,
    "measured_n": 861,
    "measured_share": 0.7,
-   "kev_n": 1
+   "kev_n": 2
   },
   {
    "cwe": "CWE-770",
    "name": "Unbounded resource allocation",
    "official_rank": 25,
    "measured_rank": 31,
-   "measured_n": 790,
+   "measured_n": 787,
    "measured_share": 0.7,
    "kev_n": 0
   }
@@ -250,6 +250,6 @@
   "in_measured_top25": 22,
   "outside_measured_top25": 3,
   "in_kev": 24,
-  "kev_coverage_pct": 63.7
+  "kev_coverage_pct": 63.6
  }
 }

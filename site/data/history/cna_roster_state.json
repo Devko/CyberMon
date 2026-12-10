@@ -1,6 +1,6 @@
 {
  "baseline_date": "2026-07-18",
- "last_observed": "2026-12-08",
+ "last_observed": "2026-12-10",
  "orgs": {
   "2N": {
    "cna_id": "CNA-2025-0060",
@@ -359,6 +359,13 @@
    "scope": "a37cf3e605e2",
    "type": "Open Source + Vendor"
   },
+  "Bareos": {
+   "cna_id": "CNA-2026-0096",
+   "country": "Germany",
+   "org": "Bareos GmbH & Co. KG",
+   "scope": "e8d86c24cee9",
+   "type": "Open Source + Vendor"
+  },
   "Baxter": {
    "cna_id": "CNA-2022-0002",
    "country": "USA",
@@ -679,6 +686,13 @@
    "country": "Austria",
    "org": "CyberDanube",
    "scope": "308a65a0f7f6",
+   "type": "Researcher + Vendor"
+  },
+  "Cyberwatch": {
+   "cna_id": "CNA-2026-0098",
+   "country": "France",
+   "org": "Cyberwatch SAS",
+   "scope": "b904ac137cf0",
    "type": "Researcher + Vendor"
   },
   "Cynet": {
@@ -1605,6 +1619,13 @@
    "scope": "86202ac7df7d",
    "type": "Vendor"
   },
+  "Mesalvo": {
+   "cna_id": "CNA-2026-0097",
+   "country": "Germany",
+   "org": "Mesalvo",
+   "scope": "c9a05e60b5c4",
+   "type": "Hosted Service + Vendor"
+  },
   "Meta": {
    "cna_id": "CNA-2018-0001",
    "country": "USA",
@@ -2207,6 +2228,13 @@
    "scope": "d490f4d9a089",
    "type": "Vendor"
   },
+  "RasterSec": {
+   "cna_id": "CNA-2026-0099",
+   "country": "Lithuania",
+   "org": "RasterSec",
+   "scope": "7643f09a4132",
+   "type": "Researcher + Vendor"
+  },
   "RealPage": {
    "cna_id": "CNA-2024-0046",
    "country": "USA",
@@ -2366,6 +2394,13 @@
    "country": "South Korea",
    "org": "Samsung Mobile",
    "scope": "8226c07c7b63",
+   "type": "Vendor"
+  },
+  "Satel": {
+   "cna_id": "CNA-2026-0100",
+   "country": "Poland",
+   "org": "Satel Sp. z o.o.",
+   "scope": "c74295a87f92",
    "type": "Vendor"
   },
   "Saviynt": {
@@ -2788,12 +2823,26 @@
    "scope": "8291d6ce1863",
    "type": "Hosted Service + Open Source + Researcher + Vendor"
   },
+  "Verkada": {
+   "cna_id": "CNA-2026-0094",
+   "country": "USA",
+   "org": "Verkada",
+   "scope": "bd675b856aef",
+   "type": "Vendor"
+  },
   "Vestel": {
    "cna_id": "CNA-2026-0010",
    "country": "T\u00fcrkiye",
    "org": "Vestel Electronics Industry & Trade Co.",
    "scope": "7f4055b9574d",
    "type": "Vendor"
+  },
+  "Vim": {
+   "cna_id": "CNA-2026-0095",
+   "country": "Germany",
+   "org": "Vim",
+   "scope": "708c3352b981",
+   "type": "Open Source"
   },
   "Vivo": {
    "cna_id": "CNA-2020-0008",
@@ -2908,7 +2957,7 @@
    "type": "Vendor"
   },
   "XWiki": {
-   "cna_id": "CNA-2026-0092",
+   "cna_id": "CNA-2026-0093",
    "country": "France",
    "org": "XWiki SAS",
    "scope": "8fa097de434a",
@@ -4530,6 +4579,10 @@
   [
    "2026-12-08",
    573
+  ],
+  [
+   "2026-12-10",
+   580
   ]
  ],
  "version": 1

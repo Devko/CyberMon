@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:40:42Z",
+ "generated_at": "2026-12-10T17:16:16Z",
  "window": "30_day",
  "world": {
   "cc": "XA",
@@ -638,14 +638,14 @@
    },
    {
     "month": "2026-12",
-    "validating_pc": 40.5
+    "validating_pc": 40.6
    }
   ],
   "latest": {
-   "date": "2026-12-06",
-   "validating_pc": 40.5,
-   "partial_pc": 8.9,
-   "seen": 583324363
+   "date": "2026-12-08",
+   "validating_pc": 40.6,
+   "partial_pc": 9.0,
+   "seen": 577747017
   },
   "baseline": {
    "month": "2016-12",
@@ -875,7 +875,7 @@
   {
    "cc": "IN",
    "name": "India",
-   "latest_pc": 59.8,
+   "latest_pc": 59.9,
    "series": [
     {
      "month": "2013-12",
@@ -1087,7 +1087,7 @@
     },
     {
      "month": "2026-12",
-     "validating_pc": 59.8
+     "validating_pc": 59.9
     }
    ]
   },
@@ -1313,7 +1313,7 @@
   {
    "cc": "BR",
    "name": "Brazil",
-   "latest_pc": 48.3,
+   "latest_pc": 48.2,
    "series": [
     {
      "month": "2013-12",
@@ -1525,14 +1525,14 @@
     },
     {
      "month": "2026-12",
-     "validating_pc": 48.3
+     "validating_pc": 48.2
     }
    ]
   },
   {
    "cc": "RU",
    "name": "Russia",
-   "latest_pc": 40.2,
+   "latest_pc": 40.4,
    "series": [
     {
      "month": "2013-12",
@@ -1744,14 +1744,14 @@
     },
     {
      "month": "2026-12",
-     "validating_pc": 40.2
+     "validating_pc": 40.4
     }
    ]
   },
   {
    "cc": "ID",
    "name": "Indonesia",
-   "latest_pc": 39.4,
+   "latest_pc": 39.3,
    "series": [
     {
      "month": "2013-12",
@@ -1963,14 +1963,14 @@
     },
     {
      "month": "2026-12",
-     "validating_pc": 39.4
+     "validating_pc": 39.3
     }
    ]
   },
   {
    "cc": "US",
    "name": "United States",
-   "latest_pc": 31.3,
+   "latest_pc": 31.1,
    "series": [
     {
      "month": "2013-12",
@@ -2182,7 +2182,7 @@
     },
     {
      "month": "2026-12",
-     "validating_pc": 31.3
+     "validating_pc": 31.1
     }
    ]
   },
@@ -2846,7 +2846,7 @@
  ],
  "spread": {
   "min_seen": 10000,
-  "n_economies": 206,
+  "n_economies": 204,
   "buckets": [
    {
     "bucket": "<10%",
@@ -2854,11 +2854,11 @@
    },
    {
     "bucket": "10-25%",
-    "n": 29
+    "n": 27
    },
    {
     "bucket": "25-50%",
-    "n": 44
+    "n": 43
    },
    {
     "bucket": "50-75%",
@@ -2866,7 +2866,7 @@
    },
    {
     "bucket": "75%+",
-    "n": 68
+    "n": 69
    }
   ]
  }

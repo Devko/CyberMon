@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T13:40:42Z",
- "as_of": "2026-12-08",
+ "generated_at": "2026-12-10T17:16:16Z",
+ "as_of": "2026-12-10",
  "ecosystems_read": [
   "GitHub Actions",
   "Go",
@@ -16,17 +16,17 @@
   "npm"
  ],
  "young_days": 90,
- "young_since": "2026-09-09",
+ "young_since": "2026-09-11",
  "min_n": 50,
  "catalog": {
-  "advisories": 37068,
-  "with_cve": 34202,
-  "without_cve": 2866,
-  "without_cve_young": 97,
-  "without_cve_pct": 7.7,
-  "withdrawn_excluded": 1306,
+  "advisories": 37209,
+  "with_cve": 34316,
+  "without_cve": 2893,
+  "without_cve_young": 123,
+  "without_cve_pct": 7.8,
+  "withdrawn_excluded": 1322,
   "not_reviewed": 0,
-  "multi_ecosystem": 325,
+  "multi_ecosystem": 327,
   "first_year": 2017,
   "last_year": 2026
  },
@@ -114,22 +114,22 @@
   },
   {
    "year": 2026,
-   "total": 12408,
-   "with_cve": 11731,
-   "without_cve": 677,
-   "without_cve_young": 97,
-   "without_cve_pct": 5.5,
+   "total": 12549,
+   "with_cve": 11845,
+   "without_cve": 704,
+   "without_cve_young": 123,
+   "without_cve_pct": 5.6,
    "partial": true
   }
  ],
  "ecosystems": [
   {
    "ecosystem": "npm",
-   "total": 7860,
-   "with_cve": 6794,
-   "without_cve": 1066,
-   "without_cve_young": 25,
-   "without_cve_pct": 13.6,
+   "total": 7908,
+   "with_cve": 6819,
+   "without_cve": 1089,
+   "without_cve_young": 47,
+   "without_cve_pct": 13.8,
    "years": [
     {
      "year": 2017,
@@ -205,18 +205,18 @@
     },
     {
      "year": 2026,
-     "total": 3610,
-     "with_cve": 3398,
-     "without_cve": 212,
-     "without_cve_young": 25,
-     "without_cve_pct": 5.9
+     "total": 3658,
+     "with_cve": 3423,
+     "without_cve": 235,
+     "without_cve_young": 47,
+     "without_cve_pct": 6.4
     }
    ]
   },
   {
    "ecosystem": "Maven",
-   "total": 7156,
-   "with_cve": 7060,
+   "total": 7194,
+   "with_cve": 7098,
    "without_cve": 96,
    "without_cve_young": 0,
    "without_cve_pct": 1.3,
@@ -295,21 +295,21 @@
     },
     {
      "year": 2026,
-     "total": 1070,
-     "with_cve": 1049,
+     "total": 1108,
+     "with_cve": 1087,
      "without_cve": 21,
      "without_cve_young": 0,
-     "without_cve_pct": 2.0
+     "without_cve_pct": 1.9
     }
    ]
   },
   {
    "ecosystem": "PyPI",
-   "total": 6753,
-   "with_cve": 6505,
-   "without_cve": 248,
-   "without_cve_young": 25,
-   "without_cve_pct": 3.7,
+   "total": 6772,
+   "with_cve": 6514,
+   "without_cve": 258,
+   "without_cve_young": 35,
+   "without_cve_pct": 3.8,
    "years": [
     {
      "year": 2017,
@@ -385,18 +385,18 @@
     },
     {
      "year": 2026,
-     "total": 2660,
-     "with_cve": 2557,
-     "without_cve": 103,
-     "without_cve_young": 25,
-     "without_cve_pct": 3.9
+     "total": 2679,
+     "with_cve": 2566,
+     "without_cve": 113,
+     "without_cve_young": 35,
+     "without_cve_pct": 4.2
     }
    ]
   },
   {
    "ecosystem": "Packagist",
-   "total": 6565,
-   "with_cve": 5952,
+   "total": 6568,
+   "with_cve": 5955,
    "without_cve": 613,
    "without_cve_young": 1,
    "without_cve_pct": 9.3,
@@ -475,21 +475,21 @@
     },
     {
      "year": 2026,
-     "total": 1538,
-     "with_cve": 1491,
+     "total": 1541,
+     "with_cve": 1494,
      "without_cve": 47,
      "without_cve_young": 1,
-     "without_cve_pct": 3.1
+     "without_cve_pct": 3.0
     }
    ]
   },
   {
    "ecosystem": "Go",
-   "total": 5054,
-   "with_cve": 4690,
-   "without_cve": 364,
-   "without_cve_young": 30,
-   "without_cve_pct": 7.2,
+   "total": 5069,
+   "with_cve": 4711,
+   "without_cve": 358,
+   "without_cve_young": 26,
+   "without_cve_pct": 7.1,
    "years": [
     {
      "year": 2017,
@@ -565,21 +565,21 @@
     },
     {
      "year": 2026,
-     "total": 2302,
-     "with_cve": 2160,
-     "without_cve": 142,
-     "without_cve_young": 30,
-     "without_cve_pct": 6.2
+     "total": 2317,
+     "with_cve": 2181,
+     "without_cve": 136,
+     "without_cve_young": 26,
+     "without_cve_pct": 5.9
     }
    ]
   },
   {
    "ecosystem": "crates.io",
-   "total": 1549,
-   "with_cve": 1168,
+   "total": 1554,
+   "with_cve": 1173,
    "without_cve": 381,
-   "without_cve_young": 11,
-   "without_cve_pct": 24.6,
+   "without_cve_young": 9,
+   "without_cve_pct": 24.5,
    "years": [
     {
      "year": 2017,
@@ -655,18 +655,18 @@
     },
     {
      "year": 2026,
-     "total": 517,
-     "with_cve": 395,
+     "total": 522,
+     "with_cve": 400,
      "without_cve": 122,
-     "without_cve_young": 11,
-     "without_cve_pct": 23.6
+     "without_cve_young": 9,
+     "without_cve_pct": 23.4
     }
    ]
   },
   {
    "ecosystem": "NuGet",
-   "total": 1181,
-   "with_cve": 1124,
+   "total": 1197,
+   "with_cve": 1140,
    "without_cve": 57,
    "without_cve_young": 4,
    "without_cve_pct": 4.8,
@@ -745,11 +745,11 @@
     },
     {
      "year": 2026,
-     "total": 436,
-     "with_cve": 411,
+     "total": 452,
+     "with_cve": 427,
      "without_cve": 25,
      "without_cve_young": 4,
-     "without_cve_pct": 5.7
+     "without_cve_pct": 5.5
     }
    ]
   },
@@ -1207,31 +1207,31 @@
  "severity": [
   {
    "level": "CRITICAL",
-   "with_cve": 4132,
+   "with_cve": 4147,
    "without_cve": 646,
    "with_cve_pct": 12.1,
-   "without_cve_pct": 22.5
+   "without_cve_pct": 22.3
   },
   {
    "level": "HIGH",
-   "with_cve": 12676,
-   "without_cve": 843,
+   "with_cve": 12726,
+   "without_cve": 847,
    "with_cve_pct": 37.1,
-   "without_cve_pct": 29.4
+   "without_cve_pct": 29.3
   },
   {
    "level": "MODERATE",
-   "with_cve": 15038,
-   "without_cve": 1014,
+   "with_cve": 15083,
+   "without_cve": 1036,
    "with_cve_pct": 44.0,
-   "without_cve_pct": 35.4
+   "without_cve_pct": 35.8
   },
   {
    "level": "LOW",
-   "with_cve": 2356,
-   "without_cve": 363,
+   "with_cve": 2360,
+   "without_cve": 364,
    "with_cve_pct": 6.9,
-   "without_cve_pct": 12.7
+   "without_cve_pct": 12.6
   },
   {
    "level": "UNRATED",
@@ -1242,8 +1242,8 @@
   }
  ],
  "cve_lag": {
-  "n": 28430,
-  "later_30d": 240,
+  "n": 28519,
+  "later_30d": 241,
   "later_90d": 114,
   "later_365d": 32
  }

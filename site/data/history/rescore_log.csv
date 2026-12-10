@@ -6259,3 +6259,14 @@ observed_date,cve,cna,change_type,version_old,score_old,version_new,score_new
 2026-12-08,CVE-2026-109694,Patchstack,rescore,v3.1,9.8,v3.1,7.5
 2026-12-08,CVE-2026-145357,VulnCheck,rescore,v4.0,6.3,v4.0,2.3
 2026-12-08,CVE-2026-18663,redhat,rescore,v3.1,5.9,v3.1,7.5
+2026-12-10,CVE-2020-35198,mitre,first_score,,,v3.1,7.3
+2026-12-10,CVE-2026-119009,huawei,rescore,v3.1,5.0,v3.1,6.3
+2026-12-10,CVE-2026-1237,canonical,rescore,v4.0,2.1,v4.0,9.3
+2026-12-10,CVE-2026-145492,VulnCheck,version_shift,v4.0,6.3,v3.1,5.3
+2026-12-10,CVE-2026-145803,VulnCheck,rescore,v4.0,7.6,v4.0,8.6
+2026-12-10,CVE-2026-3323,CERTVDE,version_shift,v3.1,7.5,v4.0,8.7
+2026-12-10,CVE-2026-64849,GitHub_M,rescore,v3.1,9.3,v3.1,8.6
+2026-12-10,CVE-2026-78225,icscert,rescore,v4.0,9.5,v4.0,9.0
+2026-12-10,CVE-2026-81855,icscert,rescore,v4.0,9.3,v4.0,9.0
+2026-12-10,CVE-2026-93583,OTRS,version_shift,v3.1,7.6,v4.0,7.0
+2026-12-10,CVE-2026-93584,OTRS,version_shift,v3.1,8.6,v4.0,8.7

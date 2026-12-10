@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08T13:40:42Z",
+ "generated_at": "2026-12-10T17:16:16Z",
  "roster_size": {
   "min_n": 2,
-  "current": 573,
-  "net_change": 43,
+  "current": 580,
+  "net_change": 50,
   "first_observed": "2026-07-18",
   "series": [
    {
@@ -521,6 +521,10 @@
    {
     "date": "2026-12-08",
     "size": 573
+   },
+   {
+    "date": "2026-12-10",
+    "size": 580
    }
   ]
  },
@@ -563,39 +567,39 @@
    },
    {
     "month": "2026-12",
-    "onboarded": 3,
+    "onboarded": 10,
     "departed": 1,
     "renamed": 0,
     "scope_changed": 1
    }
   ],
   "totals": {
-   "onboarded": 45,
+   "onboarded": 52,
    "departed": 2,
    "renamed": 2,
    "scope_changed": 19
   },
-  "events_total": 68,
+  "events_total": 75,
   "first_observed": "2026-07-21"
  },
  "roster_mix": {
-  "total": 573,
+  "total": 580,
   "by_type": [
    {
     "label": "Vendor",
-    "n": 464
+    "n": 470
    },
    {
     "label": "Open Source",
-    "n": 156
+    "n": 158
    },
    {
     "label": "Researcher",
-    "n": 128
+    "n": 130
    },
    {
     "label": "Hosted Service",
-    "n": 40
+    "n": 41
    },
    {
     "label": "CERT",
@@ -621,7 +625,7 @@
   "by_role": [
    {
     "label": "CNA",
-    "n": 569
+    "n": 576
    },
    {
     "label": "Root",
@@ -647,15 +651,15 @@
   "by_tlr": [
    {
     "label": "mitre",
-    "n": 447
+    "n": 448
    },
    {
     "label": "CISA",
-    "n": 92
+    "n": 93
    },
    {
     "label": "ENISA",
-    "n": 31
+    "n": 36
    },
    {
     "label": "n/a",
@@ -665,15 +669,15 @@
   "by_root": [
    {
     "label": "n/a",
-    "n": 428
+    "n": 435
    },
    {
     "label": "icscert",
-    "n": 90
+    "n": 91
    },
    {
     "label": "redhat",
-    "n": 21
+    "n": 20
    },
    {
     "label": "INCIBE",
@@ -695,11 +699,11 @@
   "by_country": [
    {
     "label": "USA",
-    "n": 296
+    "n": 297
    },
    {
     "label": "Germany",
-    "n": 29
+    "n": 32
    },
    {
     "label": "China",
@@ -711,7 +715,7 @@
    },
    {
     "label": "France",
-    "n": 15
+    "n": 16
    },
    {
     "label": "Japan",
@@ -802,11 +806,19 @@
     "n": 2
    },
    {
+    "label": "Lithuania",
+    "n": 2
+   },
+   {
     "label": "Luxembourg",
     "n": 2
    },
    {
     "label": "New Zealand",
+    "n": 2
+   },
+   {
+    "label": "Poland",
     "n": 2
    },
    {
@@ -858,14 +870,6 @@
     "n": 1
    },
    {
-    "label": "Lithuania",
-    "n": 1
-   },
-   {
-    "label": "Poland",
-    "n": 1
-   },
-   {
     "label": "Uzbekistan",
     "n": 1
    },
@@ -876,13 +880,13 @@
   ]
  },
  "headline": {
-  "roster_total": 573,
+  "roster_total": 580,
   "top_type": "Vendor",
-  "top_type_n": 464,
+  "top_type_n": 470,
   "country_count": 44,
   "root_count": 6,
-  "mitre_n": 447,
-  "cisa_n": 92,
-  "assigning_n": 572
+  "mitre_n": 448,
+  "cisa_n": 93,
+  "assigning_n": 579
  }
 }

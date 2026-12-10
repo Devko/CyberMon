@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08T13:40:42Z",
+ "generated_at": "2026-12-10T17:16:16Z",
  "status": "ok",
  "window": {
   "start": "2023-12-18",
-  "end": "2026-12-08"
+  "end": "2026-12-10"
  },
  "definitions": {
   "item_105": {
@@ -272,7 +272,7 @@
   },
   {
    "month": "2026-12",
-   "originals": 1,
+   "originals": 2,
    "amendments": 0,
    "voluntary": 2,
    "partial": true
@@ -365,22 +365,22 @@
   },
   {
    "quarter": "2026-Q4",
-   "originals": 2,
+   "originals": 3,
    "amendments": 0,
    "voluntary": 5,
    "partial": true
   }
  ],
  "totals": {
-  "originals": 60,
+  "originals": 61,
   "amendments": 26,
   "voluntary": 79,
-  "companies_105": 58,
+  "companies_105": 59,
   "companies_801": 62,
-  "latest_105": "2026-12-07"
+  "latest_105": "2026-12-08"
  },
  "amendment_lag": {
-  "originals": 60,
+  "originals": 61,
   "amended": 19,
   "matched_amendments": 25,
   "unmatched_amendments": 1,
@@ -414,6 +414,15 @@
   ]
  },
  "recent": [
+  {
+   "date": "2026-12-08",
+   "form": "8-K",
+   "company": "INTERNATIONAL BANCSHARES CORP",
+   "ticker": "IBOC",
+   "cik": "315709",
+   "adsh": "0001104659-26-135614",
+   "url": "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/0001104659-26-135614-index.htm"
+  },
   {
    "date": "2026-12-07",
    "form": "8-K",
@@ -639,22 +648,13 @@
    "cik": "732026",
    "adsh": "0001437749-26-009193",
    "url": "https://www.sec.gov/Archives/edgar/data/732026/000143774926009193/0001437749-26-009193-index.htm"
-  },
-  {
-   "date": "2026-02-24",
-   "form": "8-K",
-   "company": "UFP TECHNOLOGIES INC",
-   "ticker": "UFPT",
-   "cik": "914156",
-   "adsh": "0001628280-26-011152",
-   "url": "https://www.sec.gov/Archives/edgar/data/914156/000162828026011152/0001628280-26-011152-index.htm"
   }
  ],
  "diagnostics": {
-  "hits_105": 100,
-  "hits_801": 1267,
-  "filings_105": 100,
-  "filings_801": 1112,
+  "hits_105": 101,
+  "hits_801": 1269,
+  "filings_105": 101,
+  "filings_801": 1114,
   "dropped_105": 0,
   "dropped_801": 0,
   "phrase_fallback_105": 0,
