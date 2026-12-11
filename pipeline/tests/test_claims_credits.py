@@ -209,14 +209,22 @@ def check_lab_cohort_much_younger(d: dict) -> None:
     )
 
 
-def check_ai_credited_under_two_percent_of_baseline(d: dict) -> None:
-    # editorial.js (credits.html 02 methodology): "they are under two
-    # percent of it"
+def check_ai_credited_share_of_baseline(d: dict) -> None:
+    # editorial.js (credits.html 02 methodology): "The AI-credited ones are
+    # included; they are {aiShare} percent of it". credits_profile.js fills
+    # {aiShare} from these same fields, so the sentence states the measured
+    # share instead of a fixed bound. (It said "under two percent" until the
+    # share reached 2.0002% on 2026-12-11; it had risen 0.5 points a month.)
     ai = sum(d["kinds"][k]["funnel"]["credited"] for k in ("llm", "vendor"))
-    pct = 100.0 * ai / d["baseline"]["credited"]
-    assert pct < 2.0, (
-        f"'under two percent of it' needs the AI-credited CVEs under 2% of "
-        f"the baseline; they are {pct:.2f}%"
+    base = d["baseline"]["credited"]
+    assert base > 0, "the baseline credits no CVE; {aiShare} would divide by 0"
+    # "included": the baseline is every credited record bar retroactive ids,
+    # so the AI-credited subset can never outnumber it.
+    claims_support.record(ai, hi=base, unit="CVEs",
+                          note=f"AI-credited, of a {base} baseline")
+    assert ai <= base, (
+        f"'The AI-credited ones are included' needs the baseline to hold "
+        f"them; {ai} AI-credited against a baseline of {base}"
     )
 
 
@@ -563,8 +571,8 @@ CLAIMS = [
      "ai_credits.json", check_vendor_exploit_corpus_above_baseline_rate),
     ("the lab-credited cohort is much younger than the baseline",
      "ai_credits.json", check_lab_cohort_much_younger),
-    ("they are under two percent of it",
-     "ai_credits.json", check_ai_credited_under_two_percent_of_baseline),
+    ("The AI-credited ones are included; they are {aiShare} percent of it",
+     "ai_credits.json", check_ai_credited_share_of_baseline),
     ("One CVE moves the labs' exploit-corpus row by half a point or less.",
      "ai_credits.json", check_small_columns_and_low_epss_medians),
     ("The registry matches one credit before 2025.",

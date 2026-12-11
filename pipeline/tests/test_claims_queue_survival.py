@@ -114,8 +114,17 @@ def check_median_card(_d: dict) -> None:
         assert all(p["pct_waiting"] >= 50.0 for p in curve)
         assert block["horizon_days"] == curve[-1]["day"]
     else:
-        first = next(p for p in curve if p["pct_waiting"] <= 50.0)
-        assert first["day"] == block["median_days"]
+        # median_days is the first step with unrounded survival <= 0.5; the
+        # curve publishes round(100 * s, 1). A step with s just above 0.5
+        # therefore reads 50.0 (2026-12-11: day 36 read 50.0 and the median
+        # was day 37), so check what that rounding allows: every earlier
+        # point reads at least 50.0 and the median day's own point at most.
+        median = block["median_days"]
+        before = [p["pct_waiting"] for p in curve if p["day"] < median]
+        at = next((p for p in curve if p["day"] == median), None)
+        assert at is not None, f"median day {median} is not a curve step"
+        assert at["pct_waiting"] <= 50.0, at
+        assert all(v >= 50.0 for v in before), min(before)
 
 
 def check_stat_note_counts(_d: dict) -> None:

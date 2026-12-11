@@ -384,15 +384,17 @@ def check_handful_of_c2s(d: dict) -> None:
 
 # --------------------------------------------------- rescores / roster / ADP
 
-def check_rescores_mostly_down_and_small(d: dict) -> None:
+def check_rescores_mostly_small(d: dict) -> None:
+    # The headline also said "Most rescores lower the score" until
+    # 2026-12-11, when Joomla raised 22 of its own CVSS 4.0 scores in one
+    # night (mostly 5.9 -> 8.4) and lowered fell to 105 of 223. Direction
+    # turns on single-CNA batches, so the headline states magnitude only.
     m = d["magnitude"]
     small = sum(b["n"] for b in m["buckets"]
                 if b["bucket"] in ("-1.9..-0.1", "+0.1..+1.9"))
-    claims_support.record(m["down"], lo=m["n"] / 2, unit="rescores",
-                          note=f"lowered, of {m['n']}")
     claims_support.record(small, lo=m["n"] / 2, unit="rescores",
                           note=f"under two points, of {m['n']}")
-    assert m["down"] > m["n"] / 2 and small > m["n"] / 2, m
+    assert small > m["n"] / 2, m
 
 
 def check_handful_made_most(d: dict) -> None:
@@ -688,8 +690,8 @@ CLAIMS = [
     # night." (5 listed on 2026-11-04, unchanged since July.)
     ("Feodo Tracker's botnet C2 blocklist holds a handful of servers.",
      "botnet_weather.json", check_handful_of_c2s),
-    ("Most rescores lower the score, and most move it by less than two points.",
-     "rescore_log.json", check_rescores_mostly_down_and_small),
+    ("Most rescores move the score by less than two points.",
+     "rescore_log.json", check_rescores_mostly_small),
     ("A handful of CNAs made most of the rescores logged since July 2026.",
      "rescore_log.json", check_handful_made_most),
     ("Since July 2026, more organizations have joined the CVE roster than left it.",

@@ -138,6 +138,53 @@ days against the "after the record" floor of 0; the 2021 cohort is 388
 against the 450 ceiling. Pre-existing, not from this change: the January
 rehearsal fails `check_patch_tuesday_multiple` on committed data too.
 
+## Maintenance — claims drift (red nightlies 2026-12-09..12-11)
+
+The nightlies of 12-09 15:28, 12-11 01:59 and 12-11 18:39 failed the claims
+audit; 12-09 23:42 was an NVD feed HTTP 524 and cleared on its own. Four
+guards, reproduced locally from the cve_2026-12-11_1900Z release:
+
+- **AI Credits 02 methodology**, "under two percent": the AI-credited share
+  of the baseline reached 1,535 / 76,743 = 2.0002% after rising about half
+  a point a month (1.48% on 11-07).
+- **CVSS Score Changes 02 headline**, "Most rescores lower the score": Joomla
+  raised 22 of its own CVSS 4.0 scores in one night (mostly 5.9 → 8.4),
+  so lowered fell to 105 of 223.
+- **AI and PoC Timing hero**, "a three-week band around zero": the settled
+  2024 like-for-like cohort (n=72) went +11 → +13 → +17 days between 11-21
+  and 12-11. Between 12-01 and 12-11 Exploit-DB attached CVE ids to 618 old
+  entries and added none; links to existing 2024 CVEs (CVE-2024-22638,
+  -25415, -41819 …) move that cohort. 2005–2021 stay between −8 and +4.5.
+- **NVD queue median card**: a guard bug. `median_days` uses the unrounded
+  Kaplan–Meier survival, the curve publishes it rounded to 0.1, and day 36
+  (survival just above 0.5) read 50.0 against a day-37 median.
+
+**Decision (2026-12-11):** the credits sentence states the measured share
+(`{aiShare}`, filled by credits_profile.js) instead of a bound. The rescore
+headline keeps only magnitude ("Most rescores move the score by less than
+two points", 160 of 223). The hero now says 2005–2021 sit within ten days
+of disclosure and every settled year since sits after it, within four
+weeks; the page's own inflection verdict for that clock is "decelerated".
+The attention methodology's "less than two weeks" became "three weeks"
+pre-emptively: with 2024 at +17 the 2022–2024 window spans 11.5 days. The
+median guard checks what rounding allows instead of an exact match.
+
+Declined:
+- **Widen the band to four weeks.** 25 days against 28, on a cohort that
+  moved six days in a month.
+- **Round `median_days` to agree with the rounded curve.** The unrounded
+  first step at or below 0.5 is the Kaplan–Meier median; the curve's
+  rounding is display precision.
+- **Filter Exploit-DB link backfills out of settled cohorts.** Links to a
+  CVE's own era are the data the clock measures. Open question instead:
+  the 365-day `ARMING_INGESTION_ALLOWANCE_DAYS` assumes a cohort stops
+  changing once settled, and Exploit-DB's back-linking breaks that for thin
+  recent cohorts. A minimum n for settled years is one option.
+
+Thin margins to watch: 2009 at −8 against the ten-day bound (n=1,712,
+stable); 2022 at +5.5 against the "after disclosure" floor of 0; the
+attention window at 11.5 days against 21; 2024 at +17 against 28.
+
 ## Maintenance — one upstream outage costs the whole night — RESOLVED
 
 Filed and fixed 2026-08-30, after abuse.ch served `503 certificate has expired`

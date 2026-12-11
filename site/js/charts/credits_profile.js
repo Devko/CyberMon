@@ -52,6 +52,16 @@ function barCell(value, baseline, max, fmt, color) {
 export function render(slots, data) {
   const ed = editorial.sections.credits_profile;
   slots.chart.classList.remove("chart", "chart-tall");
+  // Methodology states the AI-credited share of the baseline as measured,
+  // filled before any early return so it never shows a raw {aiShare}.
+  // Guarded by test_claims_credits.check_ai_credited_share_of_baseline.
+  // The carousel renders this section without a methodology paragraph.
+  if (slots.methodText) {
+    const aiCredited = KINDS.reduce((sum, k) => sum + data.kinds[k].funnel.credited, 0);
+    slots.methodText.textContent = tpl(ed.methodology, {
+      aiShare: fmtNum((100 * aiCredited) / data.baseline.credited),
+    });
+  }
   const profile = data.profile;
   if (!profile) {
     slots.chart.append(el("div", "nodata-card", ed.nodata));

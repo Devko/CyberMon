@@ -2656,7 +2656,7 @@ export const editorial = {
       num: "02",
       kicker: "Magnitude",
       source: "cvelistV5 (MITRE) · CyberMon nightly diffs",
-      headline: "Most rescores lower the score, and most move it by less than two points.",
+      headline: "Most rescores move the score by less than two points.",
       caption:
         "Each bar counts rescores by their change: the new score minus the old, on " +
         "the same CVSS version. The buckets separate changes of under two points " +
@@ -3692,8 +3692,9 @@ export const editorial = {
         "AI-era date chosen in the menu. " +
         "The raw median made most of its move toward zero by 2013, a decade before " +
         "the ChatGPT band opens, and inside the band it moves later if it moves at " +
-        "all. On the pale line, every settled year since 2005 has sat inside a " +
-        "three-week band around zero. Where the two lines differ, the red line " +
+        "all. On the pale line, every settled year from 2005 to 2021 sits within " +
+        "ten days of disclosure, and every settled year since then sits after " +
+        "disclosure, within four weeks of it. Where the two lines differ, the red line " +
         "includes exploits outside the 90-day window: on the left, old exploits " +
         "that received CVE ids years later; on the right, exploit code published " +
         "months after the CVE. Right of the marked edge there is no complete year " +
@@ -3884,7 +3885,7 @@ export const editorial = {
         "share no unit and no sampling rate, so they have separate axes, and the " +
         "chart claims no correlation between them. The clock's axis always spans " +
         "at least plus or minus 90 days, an editorial choice, and widens if the " +
-        "data exceeds it. Over this window the clock varies by less than two " +
+        "data exceeds it. Over this window the clock varies by less than three " +
         "weeks, and an axis fitted to that range would stretch it to the full " +
         "chart height. The window is the Buzzword Attention module's 60 months, " +
         "and the note under the chart gives the month it starts. That is too " +
@@ -4065,8 +4066,8 @@ export const editorial = {
         "(reserved two or more calendar years after the year it carries). Most " +
         "of those records are listed in an exploit corpus, so they would raise " +
         "the baseline's exploit-corpus rate. The AI-credited ones are " +
-        "included; they are under two " +
-        "percent of it, and it may contain AI-assisted work whose credits do not " +
+        "included; they are {aiShare} percent of it, and it may contain " +
+        "AI-assisted work whose credits do not " +
         "say so. The severity rows use the recorded CVSS score described under " +
         "chart 01. “High or critical” is a score of 7.0 or more, as a share of all the " +
         "population's CVEs, unscored ones included. EPSS (the Exploit Prediction " +

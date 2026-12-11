@@ -39,9 +39,11 @@ async function boot() {
 
   const built = [];
   for (const cfg of SECTIONS) {
-    const { section, slots } = buildSection(cfg, null, { dataFiles: [DATA_FILE] });
+    const { section, slots, methodText } = buildSection(cfg, null, { dataFiles: [DATA_FILE] });
     main.append(section);
-    built.push({ cfg, slots });
+    // methodText rides along for sections whose methodology carries
+    // {placeholders} filled from the payload (02's AI share of the baseline).
+    built.push({ cfg, slots: { ...slots, methodText } });
   }
 
   jobs.push(

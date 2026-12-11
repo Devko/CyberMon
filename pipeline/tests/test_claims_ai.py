@@ -187,17 +187,21 @@ def check_attention_rose_clock_did_not(d: dict) -> None:
     )
 
 
-def check_clock_varies_under_two_weeks(d: dict) -> None:
+def check_clock_varies_under_three_weeks(d: dict) -> None:
     # editorial.js (ai.html · 3 methodology): "Over this window the clock
-    # varies by less than two weeks" (2026-10-03: 4.5 d to 11.0 d over
-    # 2021–2024, 6.5 days). Was "a few days", held only to 21 days.
+    # varies by less than three weeks" (2026-10-03: 4.5 d to 11.0 d over
+    # 2021–2024, 6.5 days). Was "a few days", held only to 21 days; then
+    # "two weeks" until 2026-12-11, when Exploit-DB's link backfill took
+    # the 2024 cohort to +17 d (5.5 d to 17 d over 2022–2024, 11.5 days).
     att = d["attention"]
     head = att.get("headline") if att.get("available") else None
     if head is None or att.get("clock_metric") is None:
         pytest.skip("no like-for-like attention clock in this edition")
     band = head["clock_max"] - head["clock_min"]
-    assert band < 14.0, (
-        f"'varies by less than two weeks' — the clock's annual median spans "
+    claims_support.record(band, hi=21, unit="days",
+                          note="spread of the attention window's clock")
+    assert band < 21.0, (
+        f"'varies by less than three weeks' — the clock's annual median spans "
         f"{band:.1f} days over the window ({head['clock_min']} to "
         f"{head['clock_max']})"
     )
@@ -362,32 +366,41 @@ def check_newest_milestones_sit_past_the_testable_edge(d: dict) -> None:
     )
 
 
-def check_like_for_like_holds_a_narrow_band(d: dict) -> None:
-    # editorial.js (ai.html hero): "every settled year since 2005 has sat
-    # inside a three-week band around zero". The like-for-like clock is
-    # the page's strongest evidence, so its headline description gets a
-    # hard check — over SETTLED years only, because the copy says so and
-    # a cohort still being indexed reads slow by construction.
-    # (Exploit-DB-dated clock, 2026-09-21: settled 2005-2024 medians run
-    # -8d to +11d, a 19-day spread.)
+def check_like_for_like_settled_years_near_disclosure(d: dict) -> None:
+    # editorial.js (ai.html hero): "every settled year from 2005 to 2021
+    # sits within ten days of disclosure, and every settled year since then
+    # sits after disclosure, within four weeks of it". The like-for-like
+    # clock is the page's strongest evidence, so its description gets a
+    # hard check — over SETTLED years only, because the copy says so and a
+    # cohort still being indexed reads slow by construction.
+    # History: until 2026-12-11 the copy said "inside a three-week band
+    # around zero" (2026-09-21: -8d to +11d). Exploit-DB keeps attaching
+    # CVE ids to old exploits, which reshapes settled cohorts: the thin
+    # 2024 cohort (n=72) went +11d -> +13d -> +17d between 11-21 and 12-11,
+    # while 2005-2021 stayed between -8d and +4.5d.
     if d.get("attention", {}).get("clock_metric") is None:
         pytest.skip("edition predates the Exploit-DB-only clock")
     rows = [r for r in d.get("like_for_like", {}).get("years", [])
             if r["year"] >= 2005 and not r.get("provisional")]
     if len(rows) < 5:
         pytest.skip("like-for-like series too short to judge")
-    lo = min(r["value"] for r in rows)
-    hi = max(r["value"] for r in rows)
-    assert hi - lo <= 21.0, (
-        f"'inside a three-week band' needs the settled like-for-like "
-        f"medians within 21 days of each other; they span {lo:+.0f}d to "
-        f"{hi:+.0f}d ({hi - lo:.0f} days)"
+    early = [r for r in rows if r["year"] <= 2021]
+    later = [r for r in rows if r["year"] >= 2022]
+    worst_early = max(early, key=lambda r: abs(r["value"]))
+    claims_support.record(abs(worst_early["value"]), hi=10, unit="days",
+                          note=f"furthest settled 2005-2021 year "
+                               f"({worst_early['year']})")
+    assert abs(worst_early["value"]) <= 10.0, (
+        f"'within ten days of disclosure' fails for {worst_early['year']}: "
+        f"{worst_early['value']:+.1f}d"
     )
-    # And the band must straddle zero — "arming happens at disclosure" is
-    # the claim, not "arming happens two weeks late".
-    assert lo <= 0.0 <= hi, (
-        f"the band should contain zero; it runs {lo:+.0f}d to {hi:+.0f}d"
-    )
+    for r in later:
+        claims_support.record(r["value"], lo=0, hi=28, unit="days",
+                              note=f"settled {r['year']}")
+        assert 0.0 < r["value"] <= 28.0, (
+            f"'sits after disclosure, within four weeks of it' fails for "
+            f"settled {r['year']}: {r['value']:+.1f}d"
+        )
 
 
 CLAIMS = [
@@ -412,9 +425,9 @@ CLAIMS = [
         check_attention_rose_clock_did_not,
     ),
     (
-        "Over this window the clock varies by less than two weeks",
+        "Over this window the clock varies by less than three weeks",
         "ai_alibi.json",
-        check_clock_varies_under_two_weeks,
+        check_clock_varies_under_three_weeks,
     ),
     (
         "The window is the Buzzword Attention module's 60 months, and the note under the chart gives the month it starts.",
@@ -452,9 +465,11 @@ CLAIMS = [
         check_newest_milestones_sit_past_the_testable_edge,
     ),
     (
-        "every settled year since 2005 has sat inside a three-week band",
+        "every settled year from 2005 to 2021 sits within ten days of "
+        "disclosure, and every settled year since then sits after "
+        "disclosure, within four weeks of it",
         "ai_alibi.json",
-        check_like_for_like_holds_a_narrow_band,
+        check_like_for_like_settled_years_near_disclosure,
     ),
 ]
 
