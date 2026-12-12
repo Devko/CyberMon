@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:16:16Z",
+ "generated_at": "2026-12-12T01:54:45Z",
  "schema_tags": [
   "unsupported-when-assigned",
   "disputed",
@@ -206,10 +206,10 @@
   },
   {
    "year": 2026,
-   "published": 115784,
+   "published": 117048,
    "counts": {
-    "unsupported-when-assigned": 617,
-    "disputed": 83,
+    "unsupported-when-assigned": 624,
+    "disputed": 90,
     "exclusively-hosted-service": 332
    }
   }
@@ -221,74 +221,74 @@
  },
  "boards": {
   "unsupported-when-assigned": {
-   "total": 1390,
-   "cna_count": 56,
-   "active_cnas": 514,
-   "top1_share_pct": 36.4,
+   "total": 1397,
+   "cna_count": 57,
+   "active_cnas": 515,
+   "top1_share_pct": 36.2,
    "top3_share_pct": 70.3,
    "min_n": 5,
    "cnas": [
     {
      "cna": "VulDB",
      "n": 506,
-     "share_pct": 36.4,
-     "cna_published": 18835,
+     "share_pct": 36.2,
+     "cna_published": 18857,
      "rate_pct": 2.7
     },
     {
      "cna": "VulnCheck",
-     "n": 356,
-     "share_pct": 25.6,
-     "cna_published": 14547,
+     "n": 361,
+     "share_pct": 25.8,
+     "cna_published": 14953,
      "rate_pct": 2.4
     },
     {
      "cna": "mitre",
      "n": 115,
-     "share_pct": 8.3,
-     "cna_published": 28792,
+     "share_pct": 8.2,
+     "cna_published": 28796,
      "rate_pct": 0.4
     },
     {
      "cna": "apache",
      "n": 48,
-     "share_pct": 3.5,
-     "cna_published": 2693,
+     "share_pct": 3.4,
+     "cna_published": 2716,
      "rate_pct": 1.8
     },
     {
      "cna": "icscert",
      "n": 46,
      "share_pct": 3.3,
-     "cna_published": 1965,
+     "cna_published": 1994,
      "rate_pct": 2.3
     },
     {
      "cna": "CERT-PL",
      "n": 44,
-     "share_pct": 3.2,
-     "cna_published": 660,
-     "rate_pct": 6.7
+     "share_pct": 3.1,
+     "cna_published": 662,
+     "rate_pct": 6.6
     },
     {
      "cna": "TR-CERT",
      "n": 32,
      "share_pct": 2.3,
-     "cna_published": 927,
-     "rate_pct": 3.5
+     "cna_published": 934,
+     "rate_pct": 3.4
     },
     {
      "cna": "INCIBE",
      "n": 30,
-     "share_pct": 2.2,
-     "cna_published": 1254,
+     "share_pct": 2.1,
+     "cna_published": 1255,
      "rate_pct": 2.4
     },
     {
      "cna": "jpcert",
      "n": 24,
      "share_pct": 1.7,
-     "cna_published": 1426,
+     "cna_published": 1427,
      "rate_pct": 1.7
     },
     {
@@ -302,39 +302,46 @@
      "cna": "twcert",
      "n": 17,
      "share_pct": 1.2,
-     "cna_published": 710,
+     "cna_published": 714,
      "rate_pct": 2.4
     },
     {
      "cna": "TPLink",
      "n": 13,
      "share_pct": 0.9,
-     "cna_published": 223,
+     "cna_published": 224,
      "rate_pct": 5.8
     }
    ]
   },
   "disputed": {
-   "total": 585,
+   "total": 592,
    "cna_count": 14,
-   "active_cnas": 514,
-   "top1_share_pct": 80.3,
-   "top3_share_pct": 97.3,
+   "active_cnas": 515,
+   "top1_share_pct": 79.4,
+   "top3_share_pct": 96.3,
    "min_n": 5,
    "cnas": [
     {
      "cna": "mitre",
      "n": 470,
-     "share_pct": 80.3,
-     "cna_published": 28792,
+     "share_pct": 79.4,
+     "cna_published": 28796,
      "rate_pct": 1.6
     },
     {
      "cna": "VulDB",
      "n": 92,
-     "share_pct": 15.7,
-     "cna_published": 18835,
+     "share_pct": 15.5,
+     "cna_published": 18857,
      "rate_pct": 0.5
+    },
+    {
+     "cna": "CERT-PL",
+     "n": 8,
+     "share_pct": 1.4,
+     "cna_published": 662,
+     "rate_pct": 1.2
     },
     {
      "cna": "VULSec",
@@ -348,42 +355,42 @@
  },
  "severity": {
   "all": {
-   "critical": 23959,
-   "high": 89591,
-   "medium": 105485,
-   "low": 9984,
-   "unscored": 28685
+   "critical": 24089,
+   "high": 90164,
+   "medium": 105981,
+   "low": 10032,
+   "unscored": 28702
   },
   "unsupported-when-assigned": {
    "tagged": {
-    "critical": 258,
-    "high": 518,
-    "medium": 524,
+    "critical": 260,
+    "high": 522,
+    "medium": 525,
     "low": 46,
     "unscored": 44
    },
    "same_cnas_untagged": {
-    "critical": 11690,
-    "high": 31688,
-    "medium": 48289,
-    "low": 3507,
-    "unscored": 10107
+    "critical": 11759,
+    "high": 32011,
+    "medium": 48560,
+    "low": 3523,
+    "unscored": 10108
    }
   },
   "disputed": {
    "tagged": {
     "critical": 78,
-    "high": 118,
-    "medium": 179,
+    "high": 120,
+    "medium": 184,
     "low": 49,
     "unscored": 161
    },
    "same_cnas_untagged": {
-    "critical": 7226,
-    "high": 17195,
-    "medium": 29484,
-    "low": 2657,
-    "unscored": 9139
+    "critical": 7267,
+    "high": 17422,
+    "medium": 29652,
+    "low": 2666,
+    "unscored": 9133
    }
   }
  },
@@ -391,15 +398,15 @@
   "private_tags": [
    {
     "tag": "x_open-source",
-    "n": 5393
+    "n": 5499
    },
    {
     "tag": "x_freeware",
-    "n": 2109
+    "n": 2114
    },
    {
     "tag": "x_known-exploited-vulnerability",
-    "n": 346
+    "n": 347
    },
    {
     "tag": "x_Charger",
@@ -422,8 +429,8 @@
    }
   ],
   "schema_totals": {
-   "unsupported-when-assigned": 1481,
-   "disputed": 1524,
+   "unsupported-when-assigned": 1488,
+   "disputed": 1531,
    "exclusively-hosted-service": 511
   }
  },
@@ -434,7 +441,7 @@
   "unsupported_latest": 423,
   "unsupported_latest_share_pct": 0.9,
   "current_year": 2026,
-  "unsupported_current": 617,
+  "unsupported_current": 624,
   "disputed_from": 2020,
   "disputed_to": 2025,
   "disputed_min": 85,

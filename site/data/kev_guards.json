@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:16:16Z",
+ "generated_at": "2026-12-12T01:54:45Z",
  "min_n": 10,
  "min_vendor_entries": 5,
  "years": [
@@ -35,20 +35,20 @@
   },
   {
    "year": 2026,
-   "total": 340,
+   "total": 342,
    "security": 59,
-   "pct_security": 17.4
+   "pct_security": 17.3
   }
  ],
  "vendors": [
   {
    "vendor": "Microsoft",
-   "entries": 394,
-   "dated_entries": 394,
+   "entries": 395,
+   "dated_entries": 395,
    "security_entries": 7,
    "pct_security": 1.8,
    "first_added": "2021-11-03",
-   "last_added": "2026-12-09",
+   "last_added": "2026-12-10",
    "median_gap_days": 0.0
   },
   {
@@ -599,15 +599,15 @@
    "pct_known": 34.5
   },
   "other": {
-   "total": 1595,
-   "known": 284,
+   "total": 1597,
+   "known": 285,
    "pct_known": 17.8
   }
  },
  "catalog": {
-  "total": 1824,
+  "total": 1826,
   "security": 229,
-  "pct_security": 12.6,
+  "pct_security": 12.5,
   "classifier_version": 2,
   "classifier_rules": 35
  }

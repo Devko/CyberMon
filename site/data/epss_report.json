@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:16:16Z",
+ "generated_at": "2026-12-12T01:54:45Z",
  "min_n": 10,
  "model_eras": [
   {
@@ -96,15 +96,15 @@
   },
   {
    "year": 2026,
-   "graded": 244,
+   "graded": 245,
    "n_below_1pct": 129,
-   "n_1_to_10pct": 57,
+   "n_1_to_10pct": 58,
    "n_above_10pct": 58,
-   "pct_below_1pct": 52.9,
-   "pct_1_to_10pct": 23.4,
-   "pct_above_10pct": 23.8,
-   "ungradeable": 90,
-   "pending": 6
+   "pct_below_1pct": 52.7,
+   "pct_1_to_10pct": 23.7,
+   "pct_above_10pct": 23.7,
+   "ungradeable": 94,
+   "pending": 3
   }
  ],
  "distribution": {
@@ -157,11 +157,11 @@
    },
    {
     "model": "v5",
-    "n": 141,
+    "n": 142,
     "counts": {
      "<0.1%": 0,
      "0.1-1%": 78,
-     "1-10%": 39,
+     "1-10%": 40,
      "\u226510%": 24
     }
    }
@@ -186,8 +186,8 @@
    },
    {
     "bucket": "75-90",
-    "n": 197,
-    "pct": 13.3
+    "n": 198,
+    "pct": 13.4
    },
    {
     "bucket": "90-99",
@@ -200,7 +200,7 @@
     "pct": 19.0
    }
   ],
-  "n": 1478,
+  "n": 1479,
   "bottom_half": {
    "n": 454,
    "pct": 30.7
@@ -208,17 +208,17 @@
   "median_percentile": 82.0
  },
  "catalog": {
-  "total": 1824,
-  "graded": 1478,
+  "total": 1826,
+  "graded": 1479,
   "ungradeable": {
    "pre_epss": 0,
-   "listed_before_publication": 240,
-   "no_prior_score": 100
+   "listed_before_publication": 243,
+   "no_prior_score": 101
   },
-  "pending_backfill": 6
+  "pending_backfill": 3
  },
  "headline": {
-  "graded": 1478,
+  "graded": 1479,
   "pct_below_1pct": 33.6,
   "latest_year": 2025,
   "graded_latest": 184,
@@ -16561,6 +16561,42 @@
    "reason": "no_score_for_date"
   },
   {
+   "cve": "CVE-2026-131530",
+   "date_added": "2026-12-09",
+   "score_date": "2026-12-08",
+   "epss": null,
+   "percentile": null,
+   "model": null,
+   "reason": "no_score_for_date"
+  },
+  {
+   "cve": "CVE-2026-142748",
+   "date_added": "2026-12-09",
+   "score_date": "2026-12-08",
+   "epss": null,
+   "percentile": null,
+   "model": null,
+   "reason": "no_score_for_date"
+  },
+  {
+   "cve": "CVE-2026-144435",
+   "date_added": "2026-12-09",
+   "score_date": "2026-12-08",
+   "epss": null,
+   "percentile": null,
+   "model": null,
+   "reason": "no_score_for_date"
+  },
+  {
+   "cve": "CVE-2026-145717",
+   "date_added": "2026-12-09",
+   "score_date": "2026-12-08",
+   "epss": null,
+   "percentile": null,
+   "model": null,
+   "reason": "no_score_for_date"
+  },
+  {
    "cve": "CVE-2026-23871",
    "date_added": "2026-12-09",
    "score_date": "2026-12-08",
@@ -16584,6 +16620,15 @@
    "score_date": "2026-12-09",
    "epss": 0.01662,
    "percentile": 0.77731,
+   "model": "v5",
+   "reason": null
+  },
+  {
+   "cve": "CVE-2026-140097",
+   "date_added": "2026-12-11",
+   "score_date": "2026-12-10",
+   "epss": 0.0233,
+   "percentile": 0.8427,
    "model": "v5",
    "reason": null
   }

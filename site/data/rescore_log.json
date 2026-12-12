@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:16:16Z",
+ "generated_at": "2026-12-12T01:54:45Z",
  "weeks": [
   {
    "week": "2026-W29",
@@ -171,18 +171,18 @@
   },
   {
    "week": "2026-W50",
-   "rescore_up": 5,
-   "rescore_down": 5,
-   "first_score": 2,
+   "rescore_up": 30,
+   "rescore_down": 6,
+   "first_score": 12,
    "version_shift": 4,
    "score_removed": 0
   }
  ],
  "magnitude": {
   "min_n": 30,
-  "n": 200,
-  "up": 95,
-  "down": 105,
+  "n": 226,
+  "up": 120,
+  "down": 106,
   "buckets": [
    {
     "bucket": "<=-4.0",
@@ -194,37 +194,43 @@
    },
    {
     "bucket": "-1.9..-0.1",
-    "n": 83
+    "n": 84
    },
    {
     "bucket": "+0.1..+1.9",
-    "n": 70
+    "n": 77
    },
    {
     "bucket": "+2.0..+3.9",
-    "n": 15
+    "n": 33
    },
    {
     "bucket": ">=+4.0",
     "n": 10
    }
   ],
-  "median_delta": -0.1
+  "median_delta": 0.3
  },
  "cna_board": {
   "min_events": 3,
   "cnas": [
    {
     "cna": "VulnCheck",
-    "rescores": 63,
-    "up": 21,
-    "down": 42
+    "rescores": 65,
+    "up": 22,
+    "down": 43
    },
    {
     "cna": "redhat",
-    "rescores": 28,
-    "up": 16,
+    "rescores": 29,
+    "up": 17,
     "down": 12
+   },
+   {
+    "cna": "Joomla",
+    "rescores": 24,
+    "up": 23,
+    "down": 1
    },
    {
     "cna": "microsoft",
@@ -271,15 +277,15 @@
   ]
  },
  "catalog": {
-  "state_size": 424661,
-  "corpus_release": "cve_2026-12-10_1600Z",
+  "state_size": 425925,
+  "corpus_release": "cve_2026-12-12_0100Z",
   "totals": {
-   "rescore": 200,
+   "rescore": 226,
    "version_shift": 37,
-   "first_score": 6027,
+   "first_score": 6037,
    "score_removed": 7
   },
-  "events_total": 6271,
+  "events_total": 6307,
   "first_observed": "2026-07-15"
  }
 }

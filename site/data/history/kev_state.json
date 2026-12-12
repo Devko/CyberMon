@@ -17518,6 +17518,17 @@
    "ransom": "Unknown",
    "vendor": "Ivanti"
   },
+  "CVE-2026-105519": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-10",
+   "desc": "e87de4aeed1f",
+   "due": "2026-12-13",
+   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "notes": "8c0a57739257",
+   "product": "Windows",
+   "ransom": "Unknown",
+   "vendor": "Microsoft"
+  },
   "CVE-2026-106931": {
    "action": "ba0d649eb29b",
    "added": "2026-10-20",
@@ -18013,6 +18024,17 @@
    "ransom": "Unknown",
    "vendor": "Microsoft"
   },
+  "CVE-2026-140097": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-11",
+   "desc": "cef06161e94d",
+   "due": "2026-12-14",
+   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+   "notes": "5cdc4df03613",
+   "product": "Vite",
+   "ransom": "Unknown",
+   "vendor": "Vite"
+  },
   "CVE-2026-142748": {
    "action": "ba0d649eb29b",
    "added": "2026-12-09",
@@ -18021,7 +18043,7 @@
    "name": "Microsoft .NET Framework Code Injection Vulnerability",
    "notes": "c47780135e37",
    "product": ".NET Framework",
-   "ransom": "Unknown",
+   "ransom": "Known",
    "vendor": "Microsoft"
   },
   "CVE-2026-144435": {
@@ -20071,7 +20093,7 @@
    "vendor": "GitLab"
   }
  },
- "last_observed": "2026-12-10",
+ "last_observed": "2026-12-12",
  "removed": {
   "CVE-2021-4043": {
    "added": "2024-09-30",

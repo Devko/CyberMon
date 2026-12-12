@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10T17:16:16Z",
+ "generated_at": "2026-12-12T01:54:45Z",
  "status": "ok",
  "window": {
   "start": "2023-12-18",
-  "end": "2026-12-10"
+  "end": "2026-12-12"
  },
  "definitions": {
   "item_105": {
@@ -274,7 +274,7 @@
    "month": "2026-12",
    "originals": 2,
    "amendments": 0,
-   "voluntary": 2,
+   "voluntary": 3,
    "partial": true
   }
  ],
@@ -367,16 +367,16 @@
    "quarter": "2026-Q4",
    "originals": 3,
    "amendments": 0,
-   "voluntary": 5,
+   "voluntary": 6,
    "partial": true
   }
  ],
  "totals": {
   "originals": 61,
   "amendments": 26,
-  "voluntary": 79,
+  "voluntary": 80,
   "companies_105": 59,
-  "companies_801": 62,
+  "companies_801": 63,
   "latest_105": "2026-12-08"
  },
  "amendment_lag": {
@@ -652,9 +652,9 @@
  ],
  "diagnostics": {
   "hits_105": 101,
-  "hits_801": 1269,
+  "hits_801": 1272,
   "filings_105": 101,
-  "filings_801": 1114,
+  "filings_801": 1116,
   "dropped_105": 0,
   "dropped_801": 0,
   "phrase_fallback_105": 0,

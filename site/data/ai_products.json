@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:16:16Z",
+ "generated_at": "2026-12-12T01:54:45Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -159,14 +159,14 @@
   },
   {
    "year": 2026,
-   "published": 115784,
-   "named": 112325,
-   "ai": 3546,
+   "published": 117048,
+   "named": 113598,
+   "ai": 3579,
    "by_category": {
     "frameworks": 260,
-    "serving": 431,
-    "platforms": 195,
-    "apps": 2660
+    "serving": 442,
+    "platforms": 214,
+    "apps": 2663
    },
    "top_product": {
     "label": "OpenClaw",
@@ -189,24 +189,24 @@
    },
    {
     "year": 2025,
-    "pct": 14.5
+    "pct": 14.4
    },
    {
     "year": 2026,
-    "pct": 74.3
+    "pct": 74.5
    }
   ]
  },
  "cwe": {
-  "n": 4771,
-  "no_cwe": 9,
+  "n": 4804,
+  "no_cwe": 8,
   "no_cwe_pct": 0.2,
-  "baseline_no_cwe_pct": 10.5,
+  "baseline_no_cwe_pct": 10.4,
   "top": [
    {
     "cwe": "CWE-918",
     "name": "Server-side request forgery (SSRF)",
-    "n": 386,
+    "n": 387,
     "pct": 8.1,
     "baseline_pct": 1.6
    },
@@ -220,36 +220,36 @@
    {
     "cwe": "CWE-502",
     "name": "Deserialization of untrusted data",
-    "n": 243,
+    "n": 244,
     "pct": 5.1,
     "baseline_pct": 1.2
    },
    {
     "cwe": "CWE-94",
     "name": "Code injection",
-    "n": 232,
-    "pct": 4.9,
+    "n": 240,
+    "pct": 5.0,
     "baseline_pct": 1.2
    },
    {
     "cwe": "CWE-862",
     "name": "Missing authorization",
     "n": 213,
-    "pct": 4.5,
+    "pct": 4.4,
     "baseline_pct": 5.0
    },
    {
     "cwe": "CWE-863",
     "name": "Incorrect authorization",
     "n": 213,
-    "pct": 4.5,
+    "pct": 4.4,
     "baseline_pct": 2.0
    },
    {
     "cwe": "CWE-639",
     "name": "Authz bypass via user-controlled key",
-    "n": 155,
-    "pct": 3.2,
+    "n": 158,
+    "pct": 3.3,
     "baseline_pct": 1.8
    },
    {
@@ -264,7 +264,7 @@
     "name": "OS command injection",
     "n": 150,
     "pct": 3.1,
-    "baseline_pct": 2.0
+    "baseline_pct": 2.1
    },
    {
     "cwe": "CWE-306",
@@ -285,20 +285,20 @@
   }
  },
  "exploited": {
-  "n": 4771,
-  "baseline_n": 227934,
+  "n": 4804,
+  "baseline_n": 229165,
   "kev": 12,
-  "kev_pct": 0.3,
+  "kev_pct": 0.2,
   "kev_baseline_pct": 0.3,
-  "kev_expected": 13.0,
+  "kev_expected": 13.1,
   "poc": 32,
   "poc_pct": 0.7,
   "poc_baseline_pct": 1.5,
-  "poc_expected": 70.8,
+  "poc_expected": 74.1,
   "nuclei": 134,
   "nuclei_pct": 2.8,
-  "nuclei_baseline_pct": 0.9,
-  "nuclei_expected": 40.6,
+  "nuclei_baseline_pct": 0.8,
+  "nuclei_expected": 40.7,
   "kev_cves": [
    {
     "cve": "CVE-2025-3248",
@@ -427,13 +427,13 @@
    "key": "vllm",
    "label": "vLLM",
    "category": "serving",
-   "n": 146,
-   "all_years": 146,
+   "n": 147,
+   "all_years": 147,
    "first_year": 2025,
    "kev": 0,
    "poc": 0,
    "top_cna": "GitHub_M",
-   "top_cna_pct": 48.6
+   "top_cna_pct": 48.3
   },
   {
    "key": "nvidia_nemo",
@@ -451,13 +451,25 @@
    "key": "mcp_sdk",
    "label": "Model Context Protocol SDKs and tools",
    "category": "apps",
-   "n": 103,
-   "all_years": 103,
+   "n": 105,
+   "all_years": 105,
    "first_year": 2025,
    "kev": 0,
    "poc": 0,
    "top_cna": "GitHub_M",
-   "top_cna_pct": 78.6
+   "top_cna_pct": 79.0
+  },
+  {
+   "key": "mlflow",
+   "label": "MLflow",
+   "category": "platforms",
+   "n": 103,
+   "all_years": 104,
+   "first_year": 2022,
+   "kev": 1,
+   "poc": 0,
+   "top_cna": "@huntr_ai",
+   "top_cna_pct": 46.6
   },
   {
    "key": "claw_family",
@@ -470,18 +482,6 @@
    "poc": 0,
    "top_cna": "VulDB",
    "top_cna_pct": 62.1
-  },
-  {
-   "key": "mlflow",
-   "label": "MLflow",
-   "category": "platforms",
-   "n": 93,
-   "all_years": 94,
-   "first_year": 2022,
-   "kev": 1,
-   "poc": 0,
-   "top_cna": "@huntr_ai",
-   "top_cna_pct": 51.6
   },
   {
    "key": "lollms",
@@ -534,23 +534,23 @@
  ],
  "product_count": 152,
  "cnas": {
-  "n": 4771,
+  "n": 4804,
   "cna_count": 42,
   "top": [
    {
     "cna": "GitHub_M",
-    "n": 1330,
-    "pct": 27.9
+    "n": 1334,
+    "pct": 27.8
    },
    {
     "cna": "VulnCheck",
-    "n": 1183,
-    "pct": 24.8
+    "n": 1186,
+    "pct": 24.7
    },
    {
     "cna": "@huntr_ai",
     "n": 703,
-    "pct": 14.7
+    "pct": 14.6
    },
    {
     "cna": "VulDB",
@@ -563,17 +563,17 @@
     "pct": 5.3
    }
   ],
-  "top3_pct": 67.4
+  "top3_pct": 67.1
  },
  "headline": {
   "latest_year": 2025,
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3546,
+  "current_ai": 3579,
   "current_share_pct": 3.1,
   "lead_label": "OpenClaw",
   "lead_n": 678,
-  "lead_pct": 14.2
+  "lead_pct": 14.1
  }
 }

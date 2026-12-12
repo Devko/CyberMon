@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:16:16Z",
+ "generated_at": "2026-12-12T01:54:45Z",
  "universe": {
   "edition": "2026-11",
   "rule_version": 1,
@@ -8,15 +8,15 @@
   "download_floor": 5000
  },
  "observed": {
-  "first": "2026-12-04",
-  "last": "2026-12-10",
+  "first": "2026-12-06",
+  "last": "2026-12-12",
   "refresh_days": 7,
   "max_age_days": 14
  },
  "scorecard_dates": {
   "max_age_days": 45,
-  "first": "2026-10-26",
-  "last": "2026-12-10"
+  "first": "2026-11-02",
+  "last": "2026-12-12"
  },
  "ecosystems": [
   {
@@ -68,7 +68,7 @@
     "pct": 0.0
    },
    "shared": {
-    "distinct_accounts": 404,
+    "distinct_accounts": 403,
     "top": [
      {
       "k": 1,
@@ -95,8 +95,8 @@
    "scorecard": {
     "github_packages": 248,
     "repos": 192,
-    "scored": 161,
-    "old_results": 7,
+    "scored": 160,
+    "old_results": 9,
     "median_score": 5.4,
     "checks": {
      "Maintained": [
@@ -118,7 +118,7 @@
       },
       {
        "label": "8\u201310",
-       "n": 83
+       "n": 82
       }
      ],
      "Code-Review": [
@@ -132,15 +132,15 @@
       },
       {
        "label": "1\u20134",
-       "n": 73
+       "n": 71
       },
       {
        "label": "5\u20137",
-       "n": 26
+       "n": 28
       },
       {
        "label": "8\u201310",
-       "n": 36
+       "n": 35
       }
      ],
      "Branch-Protection": [
@@ -154,7 +154,7 @@
       },
       {
        "label": "1\u20134",
-       "n": 20
+       "n": 19
       },
       {
        "label": "5\u20137",
@@ -168,7 +168,7 @@
      "Signed-Releases": [
       {
        "label": "inconclusive",
-       "n": 154
+       "n": 153
       },
       {
        "label": "0",
@@ -272,8 +272,8 @@
    "scorecard": {
     "github_packages": 237,
     "repos": 234,
-    "scored": 199,
-    "old_results": 6,
+    "scored": 200,
+    "old_results": 7,
     "median_score": 5.8,
     "checks": {
      "Maintained": [
@@ -291,7 +291,7 @@
       },
       {
        "label": "5\u20137",
-       "n": 9
+       "n": 10
       },
       {
        "label": "8\u201310",
@@ -305,15 +305,15 @@
       },
       {
        "label": "0",
-       "n": 33
+       "n": 35
       },
       {
        "label": "1\u20134",
-       "n": 50
+       "n": 51
       },
       {
        "label": "5\u20137",
-       "n": 57
+       "n": 55
       },
       {
        "label": "8\u201310",
@@ -323,15 +323,15 @@
      "Branch-Protection": [
       {
        "label": "inconclusive",
-       "n": 86
+       "n": 87
       },
       {
        "label": "0",
-       "n": 56
+       "n": 54
       },
       {
        "label": "1\u20134",
-       "n": 41
+       "n": 43
       },
       {
        "label": "5\u20137",
@@ -361,7 +361,7 @@
       },
       {
        "label": "8\u201310",
-       "n": 17
+       "n": 18
       }
      ]
     },
@@ -449,8 +449,8 @@
    "scorecard": {
     "github_packages": 246,
     "repos": 216,
-    "scored": 171,
-    "old_results": 8,
+    "scored": 172,
+    "old_results": 9,
     "median_score": 4.4,
     "checks": {
      "Maintained": [
@@ -460,7 +460,7 @@
       },
       {
        "label": "0",
-       "n": 71
+       "n": 72
       },
       {
        "label": "1\u20134",
@@ -486,15 +486,15 @@
       },
       {
        "label": "1\u20134",
-       "n": 68
+       "n": 70
       },
       {
        "label": "5\u20137",
-       "n": 44
+       "n": 42
       },
       {
        "label": "8\u201310",
-       "n": 33
+       "n": 34
       }
      ],
      "Branch-Protection": [
@@ -508,7 +508,7 @@
       },
       {
        "label": "1\u20134",
-       "n": 19
+       "n": 20
       },
       {
        "label": "5\u20137",
@@ -522,11 +522,11 @@
      "Signed-Releases": [
       {
        "label": "inconclusive",
-       "n": 170
+       "n": 172
       },
       {
        "label": "0",
-       "n": 1
+       "n": 0
       },
       {
        "label": "1\u20134",
@@ -626,8 +626,8 @@
    "scorecard": {
     "github_packages": 241,
     "repos": 226,
-    "scored": 183,
-    "old_results": 4,
+    "scored": 175,
+    "old_results": 8,
     "median_score": 4.0,
     "checks": {
      "Maintained": [
@@ -637,7 +637,7 @@
       },
       {
        "label": "0",
-       "n": 77
+       "n": 74
       },
       {
        "label": "1\u20134",
@@ -645,11 +645,11 @@
       },
       {
        "label": "5\u20137",
-       "n": 12
+       "n": 11
       },
       {
        "label": "8\u201310",
-       "n": 70
+       "n": 66
       }
      ],
      "Code-Review": [
@@ -659,11 +659,11 @@
       },
       {
        "label": "0",
-       "n": 34
+       "n": 32
       },
       {
        "label": "1\u20134",
-       "n": 95
+       "n": 90
       },
       {
        "label": "5\u20137",
@@ -671,17 +671,17 @@
       },
       {
        "label": "8\u201310",
-       "n": 20
+       "n": 19
       }
      ],
      "Branch-Protection": [
       {
        "label": "inconclusive",
-       "n": 66
+       "n": 62
       },
       {
        "label": "0",
-       "n": 98
+       "n": 95
       },
       {
        "label": "1\u20134",
@@ -689,7 +689,7 @@
       },
       {
        "label": "5\u20137",
-       "n": 4
+       "n": 3
       },
       {
        "label": "8\u201310",
@@ -699,11 +699,11 @@
      "Signed-Releases": [
       {
        "label": "inconclusive",
-       "n": 167
+       "n": 161
       },
       {
        "label": "0",
-       "n": 13
+       "n": 12
       },
       {
        "label": "1\u20134",
@@ -715,7 +715,7 @@
       },
       {
        "label": "8\u201310",
-       "n": 2
+       "n": 1
       }
      ]
     },

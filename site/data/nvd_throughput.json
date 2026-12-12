@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10T17:16:16Z",
+ "generated_at": "2026-12-12T01:54:45Z",
  "min_known_duration": 30,
  "queue": {
   "median_days": 6.0,
-  "n_known_duration": 20627
+  "n_known_duration": 21015
  },
  "history": [
   {
@@ -1229,137 +1229,146 @@
    "deferred_from_awaiting": 292,
    "resweep": true,
    "after_resweep": false
+  },
+  {
+   "date": "2026-12-12",
+   "received_new": 297,
+   "entered_awaiting": 564,
+   "analyzed_from_awaiting": 389,
+   "deferred_from_awaiting": 359,
+   "resweep": false,
+   "after_resweep": true
   }
  ],
  "queue_survival": {
   "log_start": "2026-11-05",
-  "log_days": 35,
+  "log_days": 37,
   "min_exits": 30,
   "min_log_days": 28,
   "min_at_risk": 30,
   "ready": true,
   "exits": {
-   "analyzed": 4815,
+   "analyzed": 5203,
    "deferred": 1,
-   "other": 48
+   "other": 60
   },
   "censored": {
-   "waiting": 12611,
+   "waiting": 14703,
    "requeued": 0
   },
-  "horizon_days": 147,
+  "horizon_days": 149,
   "median_days": 40,
   "checkpoints": [
    {
     "day": 7,
-    "pct_waiting": 80.8,
-    "at_risk": 7271
+    "pct_waiting": 80.1,
+    "at_risk": 7901
    },
    {
     "day": 30,
     "pct_waiting": 51.9,
-    "at_risk": 4346
+    "at_risk": 4894
    },
    {
     "day": 90,
-    "pct_waiting": 43.7,
-    "at_risk": 1567
+    "pct_waiting": 43.9,
+    "at_risk": 1582
    }
   ],
   "curve": [
    {
     "day": 1,
-    "pct_waiting": 97.8,
-    "at_risk": 8238,
+    "pct_waiting": 98.3,
+    "at_risk": 10730,
     "exits": 183
    },
    {
     "day": 2,
-    "pct_waiting": 94.7,
-    "at_risk": 8640,
-    "exits": 276
+    "pct_waiting": 93.5,
+    "at_risk": 11132,
+    "exits": 548
    },
    {
     "day": 3,
-    "pct_waiting": 92.2,
-    "at_risk": 8392,
+    "pct_waiting": 91.1,
+    "at_risk": 8554,
     "exits": 219
    },
    {
     "day": 4,
-    "pct_waiting": 91.7,
-    "at_risk": 8168,
-    "exits": 39
+    "pct_waiting": 90.6,
+    "at_risk": 8336,
+    "exits": 41
    },
    {
     "day": 5,
-    "pct_waiting": 87.1,
-    "at_risk": 8125,
+    "pct_waiting": 86.1,
+    "at_risk": 8137,
     "exits": 409
    },
    {
     "day": 6,
-    "pct_waiting": 83.8,
-    "at_risk": 7620,
+    "pct_waiting": 83.0,
+    "at_risk": 7989,
     "exits": 287
    },
    {
     "day": 7,
-    "pct_waiting": 80.8,
-    "at_risk": 7271,
-    "exits": 267
+    "pct_waiting": 80.1,
+    "at_risk": 7901,
+    "exits": 274
    },
    {
     "day": 8,
-    "pct_waiting": 78.2,
-    "at_risk": 6684,
-    "exits": 215
+    "pct_waiting": 77.8,
+    "at_risk": 7497,
+    "exits": 216
    },
    {
     "day": 9,
-    "pct_waiting": 75.3,
-    "at_risk": 6627,
-    "exits": 240
+    "pct_waiting": 75.2,
+    "at_risk": 7188,
+    "exits": 242
    },
    {
     "day": 10,
-    "pct_waiting": 74.1,
-    "at_risk": 5328,
+    "pct_waiting": 74.2,
+    "at_risk": 6608,
     "exits": 89
    },
    {
     "day": 11,
-    "pct_waiting": 72.0,
-    "at_risk": 5459,
-    "exits": 153
+    "pct_waiting": 71.9,
+    "at_risk": 6724,
+    "exits": 202
    },
    {
     "day": 12,
-    "pct_waiting": 70.9,
+    "pct_waiting": 70.8,
     "at_risk": 5306,
     "exits": 80
    },
    {
     "day": 13,
-    "pct_waiting": 69.3,
+    "pct_waiting": 69.2,
     "at_risk": 5329,
     "exits": 123
    },
    {
     "day": 14,
-    "pct_waiting": 67.9,
+    "pct_waiting": 67.8,
     "at_risk": 5582,
     "exits": 114
    },
    {
     "day": 15,
-    "pct_waiting": 66.8,
+    "pct_waiting": 66.7,
     "at_risk": 6209,
     "exits": 99
    },
    {
     "day": 16,
-    "pct_waiting": 66.5,
+    "pct_waiting": 66.4,
     "at_risk": 6267,
     "exits": 25
    },
@@ -1371,81 +1380,81 @@
    },
    {
     "day": 18,
-    "pct_waiting": 66.3,
-    "at_risk": 6401,
+    "pct_waiting": 66.2,
+    "at_risk": 6403,
     "exits": 14
    },
    {
     "day": 19,
-    "pct_waiting": 61.2,
-    "at_risk": 6379,
+    "pct_waiting": 61.1,
+    "at_risk": 6389,
     "exits": 491
    },
    {
     "day": 20,
-    "pct_waiting": 60.9,
-    "at_risk": 5829,
+    "pct_waiting": 60.8,
+    "at_risk": 5896,
     "exits": 31
    },
    {
     "day": 21,
     "pct_waiting": 57.6,
-    "at_risk": 6030,
+    "at_risk": 6313,
     "exits": 328
    },
    {
     "day": 22,
-    "pct_waiting": 55.9,
-    "at_risk": 5789,
-    "exits": 165
+    "pct_waiting": 56.0,
+    "at_risk": 6083,
+    "exits": 178
    },
    {
     "day": 23,
     "pct_waiting": 55.7,
-    "at_risk": 5772,
-    "exits": 19
+    "at_risk": 5963,
+    "exits": 30
    },
    {
     "day": 24,
-    "pct_waiting": 55.6,
-    "at_risk": 4617,
-    "exits": 7
+    "pct_waiting": 55.4,
+    "at_risk": 5874,
+    "exits": 25
    },
    {
     "day": 25,
-    "pct_waiting": 55.6,
-    "at_risk": 4610,
+    "pct_waiting": 55.4,
+    "at_risk": 5746,
     "exits": 5
    },
    {
     "day": 26,
-    "pct_waiting": 54.1,
+    "pct_waiting": 53.9,
     "at_risk": 4624,
     "exits": 122
    },
    {
     "day": 27,
-    "pct_waiting": 53.9,
+    "pct_waiting": 53.7,
     "at_risk": 4587,
     "exits": 19
    },
    {
     "day": 28,
-    "pct_waiting": 53.2,
+    "pct_waiting": 53.0,
     "at_risk": 4731,
     "exits": 63
    },
    {
     "day": 29,
     "pct_waiting": 52.1,
-    "at_risk": 4141,
+    "at_risk": 4689,
     "exits": 83
    },
    {
     "day": 30,
     "pct_waiting": 51.9,
-    "at_risk": 4346,
-    "exits": 14
+    "at_risk": 4894,
+    "exits": 16
    },
    {
     "day": 31,
@@ -1455,122 +1464,122 @@
    },
    {
     "day": 32,
-    "pct_waiting": 51.9,
-    "at_risk": 4262,
+    "pct_waiting": 51.8,
+    "at_risk": 4330,
     "exits": 3
    },
    {
     "day": 33,
-    "pct_waiting": 51.4,
-    "at_risk": 4256,
+    "pct_waiting": 51.3,
+    "at_risk": 4327,
     "exits": 43
    },
    {
     "day": 34,
-    "pct_waiting": 51.2,
-    "at_risk": 4663,
+    "pct_waiting": 51.1,
+    "at_risk": 4846,
     "exits": 17
    },
    {
     "day": 35,
-    "pct_waiting": 51.1,
-    "at_risk": 4602,
-    "exits": 7
+    "pct_waiting": 51.0,
+    "at_risk": 4826,
+    "exits": 8
    },
    {
     "day": 36,
     "pct_waiting": 50.9,
-    "at_risk": 4562,
+    "at_risk": 4639,
     "exits": 15
    },
    {
     "day": 38,
-    "pct_waiting": 50.9,
-    "at_risk": 4294,
-    "exits": 5
+    "pct_waiting": 50.8,
+    "at_risk": 4598,
+    "exits": 7
    },
    {
     "day": 39,
-    "pct_waiting": 50.8,
-    "at_risk": 4288,
+    "pct_waiting": 50.7,
+    "at_risk": 4417,
     "exits": 8
    },
    {
     "day": 40,
-    "pct_waiting": 50.0,
-    "at_risk": 4279,
+    "pct_waiting": 49.9,
+    "at_risk": 4281,
     "exits": 67
    },
    {
     "day": 41,
     "pct_waiting": 49.6,
-    "at_risk": 4024,
+    "at_risk": 4263,
     "exits": 28
    },
    {
     "day": 42,
-    "pct_waiting": 48.6,
-    "at_risk": 4109,
+    "pct_waiting": 48.7,
+    "at_risk": 4519,
     "exits": 85
    },
    {
     "day": 43,
-    "pct_waiting": 48.0,
-    "at_risk": 4247,
+    "pct_waiting": 48.1,
+    "at_risk": 4587,
     "exits": 49
    },
    {
     "day": 44,
-    "pct_waiting": 48.0,
-    "at_risk": 4123,
+    "pct_waiting": 48.1,
+    "at_risk": 4382,
     "exits": 2
    },
    {
     "day": 45,
     "pct_waiting": 48.0,
-    "at_risk": 3928,
-    "exits": 5
+    "at_risk": 4215,
+    "exits": 8
    },
    {
     "day": 46,
-    "pct_waiting": 47.7,
-    "at_risk": 3703,
+    "pct_waiting": 47.8,
+    "at_risk": 4119,
     "exits": 23
    },
    {
     "day": 47,
-    "pct_waiting": 46.9,
-    "at_risk": 3680,
+    "pct_waiting": 47.1,
+    "at_risk": 3900,
     "exits": 55
    },
    {
     "day": 48,
-    "pct_waiting": 46.8,
-    "at_risk": 3838,
+    "pct_waiting": 47.0,
+    "at_risk": 3928,
     "exits": 11
    },
    {
     "day": 49,
-    "pct_waiting": 46.5,
-    "at_risk": 3483,
-    "exits": 25
+    "pct_waiting": 46.6,
+    "at_risk": 3918,
+    "exits": 31
    },
    {
     "day": 50,
     "pct_waiting": 46.5,
-    "at_risk": 3738,
-    "exits": 1
+    "at_risk": 4179,
+    "exits": 9
    },
    {
     "day": 51,
     "pct_waiting": 46.4,
-    "at_risk": 3619,
+    "at_risk": 3853,
     "exits": 6
    },
    {
     "day": 54,
-    "pct_waiting": 46.3,
-    "at_risk": 3471,
+    "pct_waiting": 46.4,
+    "at_risk": 3473,
     "exits": 3
    },
    {
@@ -1581,175 +1590,181 @@
    },
    {
     "day": 56,
-    "pct_waiting": 45.5,
-    "at_risk": 3176,
+    "pct_waiting": 45.6,
+    "at_risk": 3616,
     "exits": 35
    },
    {
     "day": 57,
-    "pct_waiting": 45.2,
-    "at_risk": 3492,
+    "pct_waiting": 45.3,
+    "at_risk": 4069,
     "exits": 21
    },
    {
     "day": 58,
-    "pct_waiting": 45.0,
-    "at_risk": 3295,
+    "pct_waiting": 45.2,
+    "at_risk": 3641,
     "exits": 13
    },
    {
     "day": 59,
-    "pct_waiting": 45.0,
-    "at_risk": 3282,
+    "pct_waiting": 45.2,
+    "at_risk": 3491,
     "exits": 1
    },
    {
     "day": 62,
-    "pct_waiting": 44.9,
-    "at_risk": 3183,
+    "pct_waiting": 45.1,
+    "at_risk": 3282,
     "exits": 5
    },
    {
     "day": 63,
-    "pct_waiting": 44.9,
-    "at_risk": 3177,
+    "pct_waiting": 45.0,
+    "at_risk": 3419,
     "exits": 5
    },
    {
     "day": 64,
-    "pct_waiting": 44.9,
-    "at_risk": 3176,
+    "pct_waiting": 45.0,
+    "at_risk": 3354,
+    "exits": 1
+   },
+   {
+    "day": 65,
+    "pct_waiting": 45.0,
+    "at_risk": 3365,
     "exits": 1
    },
    {
     "day": 67,
-    "pct_waiting": 44.8,
+    "pct_waiting": 45.0,
     "at_risk": 3085,
     "exits": 2
    },
    {
     "day": 68,
-    "pct_waiting": 44.7,
+    "pct_waiting": 44.9,
     "at_risk": 3264,
     "exits": 8
    },
    {
     "day": 69,
-    "pct_waiting": 44.7,
-    "at_risk": 2672,
+    "pct_waiting": 44.8,
+    "at_risk": 3256,
     "exits": 2
    },
    {
     "day": 70,
-    "pct_waiting": 44.7,
-    "at_risk": 2670,
+    "pct_waiting": 44.8,
+    "at_risk": 3254,
     "exits": 1
    },
    {
     "day": 73,
-    "pct_waiting": 44.7,
-    "at_risk": 2725,
+    "pct_waiting": 44.8,
+    "at_risk": 2776,
     "exits": 1
    },
    {
     "day": 75,
-    "pct_waiting": 44.6,
+    "pct_waiting": 44.8,
     "at_risk": 2736,
     "exits": 1
    },
    {
     "day": 76,
-    "pct_waiting": 44.6,
-    "at_risk": 2687,
+    "pct_waiting": 44.7,
+    "at_risk": 2735,
     "exits": 2
    },
    {
     "day": 77,
-    "pct_waiting": 44.0,
-    "at_risk": 2475,
+    "pct_waiting": 44.2,
+    "at_risk": 2806,
     "exits": 31
    },
    {
     "day": 78,
-    "pct_waiting": 44.0,
-    "at_risk": 2062,
-    "exits": 1
+    "pct_waiting": 44.2,
+    "at_risk": 2727,
+    "exits": 3
    },
    {
     "day": 79,
-    "pct_waiting": 43.9,
-    "at_risk": 2076,
+    "pct_waiting": 44.1,
+    "at_risk": 2474,
     "exits": 4
    },
    {
     "day": 83,
-    "pct_waiting": 43.9,
-    "at_risk": 1859,
+    "pct_waiting": 44.1,
+    "at_risk": 2159,
     "exits": 2
    },
    {
     "day": 85,
-    "pct_waiting": 43.8,
-    "at_risk": 1603,
+    "pct_waiting": 44.0,
+    "at_risk": 1904,
     "exits": 4
    },
    {
     "day": 87,
-    "pct_waiting": 43.7,
-    "at_risk": 1570,
+    "pct_waiting": 43.9,
+    "at_risk": 1605,
     "exits": 2
    },
    {
     "day": 92,
-    "pct_waiting": 43.7,
-    "at_risk": 968,
+    "pct_waiting": 43.9,
+    "at_risk": 1591,
     "exits": 1
    },
    {
     "day": 102,
-    "pct_waiting": 43.6,
-    "at_risk": 733,
+    "pct_waiting": 43.8,
+    "at_risk": 741,
     "exits": 2
    },
    {
     "day": 107,
-    "pct_waiting": 42.9,
-    "at_risk": 561,
+    "pct_waiting": 43.2,
+    "at_risk": 651,
     "exits": 9
    },
    {
     "day": 108,
-    "pct_waiting": 42.0,
-    "at_risk": 537,
+    "pct_waiting": 42.3,
+    "at_risk": 554,
     "exits": 11
    },
    {
     "day": 112,
-    "pct_waiting": 40.1,
-    "at_risk": 485,
+    "pct_waiting": 40.7,
+    "at_risk": 556,
     "exits": 22
    },
    {
     "day": 114,
-    "pct_waiting": 40.0,
-    "at_risk": 496,
+    "pct_waiting": 40.6,
+    "at_risk": 527,
     "exits": 1
    },
    {
     "day": 124,
-    "pct_waiting": 39.9,
-    "at_risk": 370,
+    "pct_waiting": 40.5,
+    "at_risk": 372,
     "exits": 1
    },
    {
     "day": 133,
-    "pct_waiting": 39.7,
-    "at_risk": 240,
+    "pct_waiting": 40.3,
+    "at_risk": 309,
     "exits": 1
    },
    {
-    "day": 147,
-    "pct_waiting": 39.7,
+    "day": 149,
+    "pct_waiting": 40.3,
     "at_risk": 84,
     "exits": 0
    }

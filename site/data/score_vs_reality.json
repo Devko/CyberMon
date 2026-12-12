@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-10T17:16:16Z",
+ "generated_at": "2026-12-12T01:54:45Z",
  "grid": [
   {
    "cvss_bucket": "0.0-3.9",
    "epss_bucket": "<0.1%",
-   "n": 237
+   "n": 238
   },
   {
    "cvss_bucket": "0.0-3.9",
    "epss_bucket": "0.1-1%",
-   "n": 9973
+   "n": 10023
   },
   {
    "cvss_bucket": "0.0-3.9",
    "epss_bucket": "1-10%",
-   "n": 782
+   "n": 767
   },
   {
    "cvss_bucket": "0.0-3.9",
@@ -24,42 +24,42 @@
   {
    "cvss_bucket": "4.0-6.9",
    "epss_bucket": "<0.1%",
-   "n": 1582
+   "n": 1586
   },
   {
    "cvss_bucket": "4.0-6.9",
    "epss_bucket": "0.1-1%",
-   "n": 102688
+   "n": 103183
   },
   {
    "cvss_bucket": "4.0-6.9",
    "epss_bucket": "1-10%",
-   "n": 9081
+   "n": 8994
   },
   {
    "cvss_bucket": "4.0-6.9",
    "epss_bucket": "\u226510%",
-   "n": 901
+   "n": 891
   },
   {
    "cvss_bucket": "7.0-8.9",
    "epss_bucket": "<0.1%",
-   "n": 1045
+   "n": 1051
   },
   {
    "cvss_bucket": "7.0-8.9",
    "epss_bucket": "0.1-1%",
-   "n": 78138
+   "n": 78567
   },
   {
    "cvss_bucket": "7.0-8.9",
    "epss_bucket": "1-10%",
-   "n": 16372
+   "n": 16380
   },
   {
    "cvss_bucket": "7.0-8.9",
    "epss_bucket": "\u226510%",
-   "n": 2355
+   "n": 2342
   },
   {
    "cvss_bucket": "9.0-10.0",
@@ -69,17 +69,17 @@
   {
    "cvss_bucket": "9.0-10.0",
    "epss_bucket": "0.1-1%",
-   "n": 16767
+   "n": 16848
   },
   {
    "cvss_bucket": "9.0-10.0",
    "epss_bucket": "1-10%",
-   "n": 7226
+   "n": 7237
   },
   {
    "cvss_bucket": "9.0-10.0",
    "epss_bucket": "\u226510%",
-   "n": 1902
+   "n": 1898
   }
  ],
  "cvss_buckets": [
@@ -95,13 +95,13 @@
   "\u226510%"
  ],
  "headline": {
-  "pct_critical_epss_below_1pct": 64.8,
-  "n_critical_with_epss": 25905
+  "pct_critical_epss_below_1pct": 64.9,
+  "n_critical_with_epss": 25993
  },
  "kev": {
-  "total": 1824,
+  "total": 1826,
   "below_high": 229,
-  "pct_below_high": 12.6,
+  "pct_below_high": 12.5,
   "cvss_distribution": [
    {
     "bucket": "0.0-3.9",
@@ -113,11 +113,11 @@
    },
    {
     "bucket": "7.0-8.9",
-    "n": 944
+    "n": 945
    },
    {
     "bucket": "9.0-10.0",
-    "n": 651
+    "n": 652
    }
   ]
  }
