@@ -1,153 +1,153 @@
 {
- "generated_at": "2026-12-12T01:54:45Z",
+ "generated_at": "2026-12-12T17:19:10Z",
  "sample": false,
  "sources": {
   "cvelist": {
-   "release": "cve_2026-12-12_0100Z",
+   "release": "cve_2026-12-12_1600Z",
    "cve_count": 445440
   },
   "epss": {
    "model_version": "v2026.06.15",
-   "score_date": "2026-12-11",
-   "row_count": 425631
+   "score_date": "2026-12-12",
+   "row_count": 425994
   },
   "kev": {
    "catalog_version": "2026.12.11",
    "count": 1826
   },
   "nvd": {
-   "fetched_at": "2026-12-12T01:54:45Z",
-   "throughput_events": 1609
+   "fetched_at": "2026-12-12T17:19:10Z",
+   "throughput_events": 55
   },
   "market": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "term_count": 14,
    "backfill_remaining": 0,
    "stale_sources": []
   },
   "hibp": {
-   "fetched_at": "2026-12-12T01:54:45Z",
-   "breach_count": 1061
+   "fetched_at": "2026-12-12T17:19:10Z",
+   "breach_count": 1062
   },
   "ransomwhere": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "address_count": 11186,
    "tx_count": 21802
   },
   "attack": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "latest_version": "20.1",
    "version_count": 43
   },
   "epss_history": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "graded": 1479,
    "pending_backfill": 3
   },
   "apnic": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "economy_count": 10,
    "spread_economy_count": 204
   },
   "rescores": {
    "events_total": 6307,
-   "state_release": "cve_2026-12-12_0100Z"
+   "state_release": "cve_2026-12-12_1600Z"
   },
   "kev_changelog": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "events_total": 4477,
    "last_observed": "2026-12-12"
   },
   "naming": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "version": "20.1",
    "group_count": 178
   },
   "top25": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "official_year": 2025,
    "list_count": 3
   },
   "adp": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "cisa_records": 237741
   },
   "epssvol": {
-   "score_date": "2026-12-11",
-   "days_observed": 126
+   "score_date": "2026-12-12",
+   "days_observed": 127
   },
   "roster": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "org_count": 580,
    "events_total": 75
   },
   "exploitdb": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "entry_count": 47182,
    "cve_count": 28197
   },
   "metasploit": {
-   "fetched_at": "2026-12-12T01:54:45Z",
-   "module_count": 7291,
-   "cve_count": 2615
+   "fetched_at": "2026-12-12T17:19:10Z",
+   "module_count": 7292,
+   "cve_count": 2617
   },
   "nuclei": {
-   "fetched_at": "2026-12-12T01:54:45Z",
-   "cve_count": 4962
+   "fetched_at": "2026-12-12T17:19:10Z",
+   "cve_count": 4968
   },
   "feodo": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "listed": 5,
    "online": 1
   },
   "sec_incidents": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "filings_105": 61,
    "amendments_105": 26,
    "filings_801": 80
   },
   "osv": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "ghsa_advisories": 37290,
-   "mal_reports": 243397,
+   "mal_reports": 243409,
    "ecosystems": 13,
-   "downloaded": 10,
-   "not_modified": 3
+   "downloaded": 4,
+   "not_modified": 9
   },
   "eol": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "products": 490,
-   "lines": 9534,
+   "lines": 9539,
    "not_modified": false
   },
   "atlas": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "version": "20.1",
    "node_count": 1726,
    "edge_count": 17589
   },
   "sigma": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "commit": "97a340da810a1dc0a0f937caf462c912a9923528",
    "commit_date": "2026-12-10",
    "rules": 3980,
    "attack_version": "20.1"
   },
   "oss": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "edition": "2026-11",
    "packages": 1000,
-   "lookups": 588,
+   "lookups": 0,
    "failed": 0,
    "oldest_observation": "2026-12-06"
   },
   "csaf": {
-   "fetched_at": "2026-12-12T01:54:45Z",
+   "fetched_at": "2026-12-12T17:19:10Z",
    "listed": 15,
    "measured": 13,
-   "documents": 136821,
-   "requests": 78,
-   "docs_fetched": 19
+   "documents": 136881,
+   "requests": 65,
+   "docs_fetched": 5
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T01:54:45Z",
+ "generated_at": "2026-12-12T17:19:10Z",
  "kinds": {
   "llm": {
    "headline": {
@@ -408,7 +408,7 @@
   "scored": 76935,
   "high_or_critical": 32495,
   "high_or_critical_pct": 42.2,
-  "poc": 1045,
+  "poc": 1047,
   "poc_pct": 1.4,
   "kev": 106,
   "kev_pct": 0.1,
@@ -425,7 +425,7 @@
    "n": 554,
    "median_cvss": 7.6,
    "median_epss_pctile": 35.6,
-   "epss_scored": 550,
+   "epss_scored": 554,
    "recent_days": 90,
    "recent_pct": 69.3,
    "poc_pct": 0.4,
@@ -441,7 +441,7 @@
   "vendor": {
    "n": 993,
    "median_cvss": 6.5,
-   "median_epss_pctile": 29.8,
+   "median_epss_pctile": 29.7,
    "epss_scored": 993,
    "recent_days": 90,
    "recent_pct": 52.1,
@@ -459,7 +459,7 @@
    "n": 77050,
    "median_cvss": 6.9,
    "median_epss_pctile": 28.7,
-   "epss_scored": 76844,
+   "epss_scored": 77050,
    "recent_days": 90,
    "recent_pct": 32.2,
    "poc_pct": 1.4,

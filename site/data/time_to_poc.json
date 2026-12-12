@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T01:54:45Z",
+ "generated_at": "2026-12-12T17:19:10Z",
  "hero": {
   "matched": {
    "dated_cves": 28197,
@@ -599,20 +599,20 @@
    "dated_cves": 28197
   },
   "metasploit": {
-   "modules": 7291,
-   "with_cve": 3164,
-   "exploit_modules_with_cve": 2441,
-   "cves": 2615,
+   "modules": 7292,
+   "with_cve": 3165,
+   "exploit_modules_with_cve": 2442,
+   "cves": 2617,
    "other_cves": 654,
    "dated_cves": 0,
-   "disclosure_dated_cves": 3103
+   "disclosure_dated_cves": 3105
   },
   "nuclei": {
-   "templates": 4962,
-   "cves": 4962
+   "templates": 4968,
+   "cves": 4968
   },
   "exploit_cves": 28903,
-  "union_cves": 32897,
+  "union_cves": 32903,
   "dated_cves": 28197,
   "matched_in_corpus": 28857
  }
