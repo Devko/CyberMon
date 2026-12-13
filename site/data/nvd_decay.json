@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T00:33:29Z",
+ "generated_at": "2026-12-13T16:39:36Z",
  "current": {
   "statuses": [
    {
@@ -12,7 +12,7 @@
    },
    {
     "status": "Deferred",
-    "n": 70622
+    "n": 70719
    },
    {
     "status": "Rejected",
@@ -20,18 +20,18 @@
    },
    {
     "status": "Awaiting Analysis",
-    "n": 15396
+    "n": 15429
    },
    {
     "status": "Received",
-    "n": 9235
+    "n": 9249
    },
    {
     "status": "Undergoing Analysis",
     "n": 1146
    }
   ],
-  "backlog_total": 25777
+  "backlog_total": 25824
  },
  "history": [
   {
@@ -736,8 +736,8 @@
   },
   {
    "date": "2026-12-13",
-   "backlog_total": 25777,
-   "awaiting_analysis": 15396
+   "backlog_total": 25824,
+   "awaiting_analysis": 15429
   }
  ]
 }

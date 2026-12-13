@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T00:33:29Z",
+ "generated_at": "2026-12-13T16:39:36Z",
  "min_known_duration": 30,
  "queue": {
   "median_days": 6.0,
@@ -1241,8 +1241,8 @@
   },
   {
    "date": "2026-12-13",
-   "received_new": 14,
-   "entered_awaiting": 6,
+   "received_new": 28,
+   "entered_awaiting": 39,
    "analyzed_from_awaiting": 0,
    "deferred_from_awaiting": 0,
    "resweep": false,

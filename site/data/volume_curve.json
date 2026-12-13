@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T00:33:29Z",
+ "generated_at": "2026-12-13T16:39:36Z",
  "years": [
   {
    "year": 1999,
@@ -138,13 +138,13 @@
   },
   {
    "year": 2026,
-   "published": 117048,
+   "published": 117255,
    "rejected": 382
   }
  ],
  "projection": {
   "year": 2026,
-  "published": 123120,
+  "published": 123337,
   "rejected": 402,
   "elapsed": 0.951
  },
@@ -288,13 +288,13 @@
    },
    {
     "year": 2026,
-    "published": 105963,
+    "published": 106170,
     "rejected": 325
    }
   ],
   "projection": {
    "year": 2026,
-   "published": 111460,
+   "published": 111677,
    "rejected": 342,
    "elapsed": 0.951
   }

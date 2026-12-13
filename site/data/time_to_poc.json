@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T00:33:29Z",
+ "generated_at": "2026-12-13T16:39:36Z",
  "hero": {
   "matched": {
    "dated_cves": 28197,
@@ -608,11 +608,11 @@
    "disclosure_dated_cves": 3105
   },
   "nuclei": {
-   "templates": 4968,
-   "cves": 4968
+   "templates": 4969,
+   "cves": 4969
   },
   "exploit_cves": 28903,
-  "union_cves": 32903,
+  "union_cves": 32904,
   "dated_cves": 28197,
   "matched_in_corpus": 28857
  }
