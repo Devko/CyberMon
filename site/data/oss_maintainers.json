@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:19:10Z",
+ "generated_at": "2026-12-13T00:33:29Z",
  "universe": {
   "edition": "2026-11",
   "rule_version": 1,
@@ -8,8 +8,8 @@
   "download_floor": 5000
  },
  "observed": {
-  "first": "2026-12-06",
-  "last": "2026-12-12",
+  "first": "2026-12-07",
+  "last": "2026-12-13",
   "refresh_days": 7,
   "max_age_days": 14
  },
@@ -95,7 +95,7 @@
    "scorecard": {
     "github_packages": 248,
     "repos": 192,
-    "scored": 160,
+    "scored": 161,
     "old_results": 9,
     "median_score": 5.4,
     "checks": {
@@ -110,7 +110,7 @@
       },
       {
        "label": "1\u20134",
-       "n": 17
+       "n": 18
       },
       {
        "label": "5\u20137",
@@ -136,7 +136,7 @@
       },
       {
        "label": "5\u20137",
-       "n": 28
+       "n": 29
       },
       {
        "label": "8\u201310",
@@ -146,7 +146,7 @@
      "Branch-Protection": [
       {
        "label": "inconclusive",
-       "n": 69
+       "n": 70
       },
       {
        "label": "0",
@@ -168,7 +168,7 @@
      "Signed-Releases": [
       {
        "label": "inconclusive",
-       "n": 153
+       "n": 154
       },
       {
        "label": "0",
@@ -305,11 +305,11 @@
       },
       {
        "label": "0",
-       "n": 35
+       "n": 34
       },
       {
        "label": "1\u20134",
-       "n": 51
+       "n": 52
       },
       {
        "label": "5\u20137",
@@ -449,7 +449,7 @@
    "scorecard": {
     "github_packages": 246,
     "repos": 216,
-    "scored": 172,
+    "scored": 173,
     "old_results": 9,
     "median_score": 4.4,
     "checks": {
@@ -472,7 +472,7 @@
       },
       {
        "label": "8\u201310",
-       "n": 72
+       "n": 73
       }
      ],
      "Code-Review": [
@@ -490,7 +490,7 @@
       },
       {
        "label": "5\u20137",
-       "n": 42
+       "n": 43
       },
       {
        "label": "8\u201310",
@@ -508,7 +508,7 @@
       },
       {
        "label": "1\u20134",
-       "n": 20
+       "n": 21
       },
       {
        "label": "5\u20137",
@@ -522,7 +522,7 @@
      "Signed-Releases": [
       {
        "label": "inconclusive",
-       "n": 172
+       "n": 173
       },
       {
        "label": "0",

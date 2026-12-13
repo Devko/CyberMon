@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:19:10Z",
+ "generated_at": "2026-12-13T00:33:29Z",
  "min_n": 10,
  "model_eras": [
   {
@@ -103,8 +103,8 @@
    "pct_below_1pct": 52.7,
    "pct_1_to_10pct": 23.7,
    "pct_above_10pct": 23.7,
-   "ungradeable": 94,
-   "pending": 3
+   "ungradeable": 97,
+   "pending": 0
   }
  ],
  "distribution": {
@@ -212,10 +212,10 @@
   "graded": 1479,
   "ungradeable": {
    "pre_epss": 0,
-   "listed_before_publication": 243,
-   "no_prior_score": 101
+   "listed_before_publication": 244,
+   "no_prior_score": 103
   },
-  "pending_backfill": 3
+  "pending_backfill": 0
  },
  "headline": {
   "graded": 1479,
@@ -16615,6 +16615,24 @@
    "reason": null
   },
   {
+   "cve": "CVE-2026-0342",
+   "date_added": "2026-12-10",
+   "score_date": "2026-12-09",
+   "epss": null,
+   "percentile": null,
+   "model": null,
+   "reason": "no_score_for_date"
+  },
+  {
+   "cve": "CVE-2026-105519",
+   "date_added": "2026-12-10",
+   "score_date": "2026-12-09",
+   "epss": null,
+   "percentile": null,
+   "model": null,
+   "reason": "no_score_for_date"
+  },
+  {
    "cve": "CVE-2026-136858",
    "date_added": "2026-12-10",
    "score_date": "2026-12-09",
@@ -16622,6 +16640,15 @@
    "percentile": 0.77731,
    "model": "v5",
    "reason": null
+  },
+  {
+   "cve": "CVE-2026-147577",
+   "date_added": "2026-12-10",
+   "score_date": "2026-12-09",
+   "epss": null,
+   "percentile": null,
+   "model": null,
+   "reason": "no_score_for_date"
   },
   {
    "cve": "CVE-2026-140097",

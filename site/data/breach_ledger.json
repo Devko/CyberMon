@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:19:10Z",
+ "generated_at": "2026-12-13T00:33:29Z",
  "min_n": 10,
  "catalog": {
   "total": 1062,
@@ -384,7 +384,7 @@
  },
  "projection": {
   "year": 2026,
-  "breaches": 131,
-  "elapsed": 0.948
+  "breaches": 130,
+  "elapsed": 0.951
  }
 }

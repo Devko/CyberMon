@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:19:10Z",
+ "generated_at": "2026-12-13T00:33:29Z",
  "hero": {
   "matched": {
    "dated_cves": 28197,
@@ -272,7 +272,7 @@
  "arming": {
   "horizon_days": 90,
   "ingestion_allowance_days": 365,
-  "observed_through": "2026-09-13",
+  "observed_through": "2026-09-14",
   "min_n": 30,
   "years": [
    {

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:19:10Z",
+ "generated_at": "2026-12-13T00:33:29Z",
  "kinds": {
   "llm": {
    "headline": {
@@ -444,7 +444,7 @@
    "median_epss_pctile": 29.7,
    "epss_scored": 993,
    "recent_days": 90,
-   "recent_pct": 52.1,
+   "recent_pct": 52.0,
    "poc_pct": 1.7,
    "kev_pct": 0.3,
    "memory_pct": 34.7,
@@ -461,7 +461,7 @@
    "median_epss_pctile": 28.7,
    "epss_scored": 77050,
    "recent_days": 90,
-   "recent_pct": 32.2,
+   "recent_pct": 32.0,
    "poc_pct": 1.4,
    "kev_pct": 0.1,
    "memory_pct": 9.6,
