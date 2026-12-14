@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:39:36Z",
+ "generated_at": "2026-12-14T00:08:35Z",
  "years": [
   {
    "year": 1999,
@@ -144,9 +144,9 @@
  ],
  "projection": {
   "year": 2026,
-  "published": 123337,
-  "rejected": 402,
-  "elapsed": 0.951
+  "published": 122983,
+  "rejected": 401,
+  "elapsed": 0.953
  },
  "without_linux": {
   "cna": "Linux",
@@ -294,9 +294,9 @@
   ],
   "projection": {
    "year": 2026,
-   "published": 111677,
-   "rejected": 342,
-   "elapsed": 0.951
+   "published": 111356,
+   "rejected": 341,
+   "elapsed": 0.953
   }
  }
 }

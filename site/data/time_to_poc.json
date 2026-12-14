@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:39:36Z",
+ "generated_at": "2026-12-14T00:08:35Z",
  "hero": {
   "matched": {
    "dated_cves": 28197,
@@ -272,7 +272,7 @@
  "arming": {
   "horizon_days": 90,
   "ingestion_allowance_days": 365,
-  "observed_through": "2026-09-14",
+  "observed_through": "2026-09-15",
   "min_n": 30,
   "years": [
    {
@@ -485,10 +485,10 @@
    },
    {
     "year": 2026,
-    "n": 95,
+    "n": 97,
     "median_days": 31.0,
-    "pct_within_week": 16.8,
-    "pct_negative": 14.7,
+    "pct_within_week": 18.6,
+    "pct_negative": 16.5,
     "provisional": true
    }
   ]

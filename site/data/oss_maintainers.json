@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:39:36Z",
+ "generated_at": "2026-12-14T00:08:35Z",
  "universe": {
   "edition": "2026-11",
   "rule_version": 1,
@@ -8,15 +8,15 @@
   "download_floor": 5000
  },
  "observed": {
-  "first": "2026-12-07",
-  "last": "2026-12-13",
+  "first": "2026-12-08",
+  "last": "2026-12-14",
   "refresh_days": 7,
   "max_age_days": 14
  },
  "scorecard_dates": {
   "max_age_days": 45,
   "first": "2026-11-02",
-  "last": "2026-12-12"
+  "last": "2026-12-13"
  },
  "ecosystems": [
   {
@@ -272,7 +272,7 @@
    "scorecard": {
     "github_packages": 237,
     "repos": 234,
-    "scored": 200,
+    "scored": 201,
     "old_results": 7,
     "median_score": 5.8,
     "checks": {
@@ -283,7 +283,7 @@
       },
       {
        "label": "0",
-       "n": 38
+       "n": 39
       },
       {
        "label": "1\u20134",
@@ -309,11 +309,11 @@
       },
       {
        "label": "1\u20134",
-       "n": 52
+       "n": 54
       },
       {
        "label": "5\u20137",
-       "n": 55
+       "n": 54
       },
       {
        "label": "8\u201310",
@@ -327,7 +327,7 @@
       },
       {
        "label": "0",
-       "n": 54
+       "n": 55
       },
       {
        "label": "1\u20134",
@@ -345,7 +345,7 @@
      "Signed-Releases": [
       {
        "label": "inconclusive",
-       "n": 134
+       "n": 135
       },
       {
        "label": "0",

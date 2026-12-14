@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T16:39:36Z",
- "as_of": "2026-12-13",
+ "generated_at": "2026-12-14T00:08:35Z",
+ "as_of": "2026-12-14",
  "ecosystems_read": [
   "GitHub Actions",
   "Go",
@@ -16,7 +16,7 @@
   "npm"
  ],
  "young_days": 90,
- "young_since": "2026-09-14",
+ "young_since": "2026-09-15",
  "min_n": 50,
  "catalog": {
   "advisories": 37290,
