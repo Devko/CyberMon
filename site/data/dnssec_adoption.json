@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T00:08:35Z",
+ "generated_at": "2026-12-14T17:58:58Z",
  "window": "30_day",
  "world": {
   "cc": "XA",
@@ -642,10 +642,10 @@
    }
   ],
   "latest": {
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "validating_pc": 40.6,
    "partial_pc": 8.9,
-   "seen": 549554965
+   "seen": 543004952
   },
   "baseline": {
    "month": "2016-12",
@@ -656,7 +656,7 @@
   {
    "cc": "PH",
    "name": "Philippines",
-   "latest_pc": 93.3,
+   "latest_pc": 93.1,
    "series": [
     {
      "month": "2013-12",
@@ -868,7 +868,7 @@
     },
     {
      "month": "2026-12",
-     "validating_pc": 93.3
+     "validating_pc": 93.1
     }
    ]
   },
@@ -1094,7 +1094,7 @@
   {
    "cc": "NG",
    "name": "Nigeria",
-   "latest_pc": 59.2,
+   "latest_pc": 59.3,
    "series": [
     {
      "month": "2013-12",
@@ -1306,14 +1306,14 @@
     },
     {
      "month": "2026-12",
-     "validating_pc": 59.2
+     "validating_pc": 59.3
     }
    ]
   },
   {
    "cc": "BR",
    "name": "Brazil",
-   "latest_pc": 48.2,
+   "latest_pc": 48.0,
    "series": [
     {
      "month": "2013-12",
@@ -1525,14 +1525,14 @@
     },
     {
      "month": "2026-12",
-     "validating_pc": 48.2
+     "validating_pc": 48.0
     }
    ]
   },
   {
    "cc": "RU",
    "name": "Russia",
-   "latest_pc": 40.6,
+   "latest_pc": 40.9,
    "series": [
     {
      "month": "2013-12",
@@ -1744,14 +1744,14 @@
     },
     {
      "month": "2026-12",
-     "validating_pc": 40.6
+     "validating_pc": 40.9
     }
    ]
   },
   {
    "cc": "ID",
    "name": "Indonesia",
-   "latest_pc": 39.1,
+   "latest_pc": 38.9,
    "series": [
     {
      "month": "2013-12",
@@ -1963,7 +1963,7 @@
     },
     {
      "month": "2026-12",
-     "validating_pc": 39.1
+     "validating_pc": 38.9
     }
    ]
   },
@@ -2189,7 +2189,7 @@
   {
    "cc": "MX",
    "name": "Mexico",
-   "latest_pc": 22.4,
+   "latest_pc": 22.2,
    "series": [
     {
      "month": "2013-12",
@@ -2401,7 +2401,7 @@
     },
     {
      "month": "2026-12",
-     "validating_pc": 22.4
+     "validating_pc": 22.2
     }
    ]
   },
@@ -2627,7 +2627,7 @@
   {
    "cc": "CN",
    "name": "China",
-   "latest_pc": 0.7,
+   "latest_pc": 0.8,
    "series": [
     {
      "month": "2013-12",
@@ -2839,7 +2839,7 @@
     },
     {
      "month": "2026-12",
-     "validating_pc": 0.7
+     "validating_pc": 0.8
     }
    ]
   }

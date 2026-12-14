@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T00:08:35Z",
+ "generated_at": "2026-12-14T17:58:58Z",
  "kinds": {
   "llm": {
    "headline": {
@@ -257,9 +257,9 @@
   },
   "vendor": {
    "headline": {
-    "cves": 994,
+    "cves": 1022,
     "this_year": 2026,
-    "cves_this_year": 869,
+    "cves_this_year": 897,
     "finders": 17,
     "first_month": "2025-03"
    },
@@ -374,24 +374,24 @@
     },
     {
      "month": "2026-12",
-     "vendor": 114,
-     "total": 114
+     "vendor": 142,
+     "total": 142
     }
    ],
    "severity": {
     "critical": 60,
-    "high": 330,
-    "medium": 568,
-    "low": 36,
+    "high": 340,
+    "medium": 584,
+    "low": 38,
     "unscored": 0
    },
    "funnel": {
-    "credited": 994,
-    "scored": 994,
-    "high_or_critical": 390,
-    "high_or_critical_pct": 39.2,
-    "poc": 17,
-    "poc_pct": 1.7,
+    "credited": 1022,
+    "scored": 1022,
+    "high_or_critical": 400,
+    "high_or_critical_pct": 39.1,
+    "poc": 18,
+    "poc_pct": 1.8,
     "kev": 3,
     "kev_pct": 0.3
    },
@@ -404,19 +404,19 @@
  },
  "baseline": {
   "from_month": "2024-10",
-  "credited": 77243,
-  "scored": 77124,
-  "high_or_critical": 32579,
+  "credited": 77402,
+  "scored": 77283,
+  "high_or_critical": 32629,
   "high_or_critical_pct": 42.2,
-  "poc": 1047,
+  "poc": 1055,
   "poc_pct": 1.4,
   "kev": 106,
   "kev_pct": 0.1,
   "severity": {
-   "critical": 7298,
-   "high": 25281,
-   "medium": 41904,
-   "low": 2641,
+   "critical": 7302,
+   "high": 25327,
+   "medium": 42009,
+   "low": 2645,
    "unscored": 119
   }
  },
@@ -439,36 +439,36 @@
    }
   },
   "vendor": {
-   "n": 994,
+   "n": 1022,
    "median_cvss": 6.5,
-   "median_epss_pctile": 29.8,
-   "epss_scored": 994,
+   "median_epss_pctile": 28.7,
+   "epss_scored": 1022,
    "recent_days": 90,
-   "recent_pct": 51.4,
-   "poc_pct": 1.7,
+   "recent_pct": 52.7,
+   "poc_pct": 1.8,
    "kev_pct": 0.3,
-   "memory_pct": 34.7,
-   "cna_scored_pct": 86.8,
+   "memory_pct": 36.5,
+   "cna_scored_pct": 87.2,
    "top_cwe": {
     "cwe": "CWE-79",
     "n": 117,
-    "pct": 11.8
+    "pct": 11.4
    }
   },
   "baseline": {
-   "n": 77243,
+   "n": 77402,
    "median_cvss": 6.9,
    "median_epss_pctile": 28.8,
-   "epss_scored": 77243,
+   "epss_scored": 77402,
    "recent_days": 90,
-   "recent_pct": 31.9,
+   "recent_pct": 32.0,
    "poc_pct": 1.4,
    "kev_pct": 0.1,
    "memory_pct": 9.6,
-   "cna_scored_pct": 90.2,
+   "cna_scored_pct": 90.3,
    "top_cwe": {
     "cwe": "CWE-79",
-    "n": 14335,
+    "n": 14362,
     "pct": 18.6
    }
   }
@@ -483,11 +483,11 @@
      "pct": 40.9
     },
     "vendor": {
-     "n": 345,
-     "pct": 34.7
+     "n": 373,
+     "pct": 36.5
     },
     "baseline": {
-     "n": 7395,
+     "n": 7438,
      "pct": 9.6
     }
    },
@@ -500,10 +500,10 @@
     },
     "vendor": {
      "n": 184,
-     "pct": 18.5
+     "pct": 18.0
     },
     "baseline": {
-     "n": 26736,
+     "n": 26780,
      "pct": 34.6
     }
    },
@@ -516,10 +516,10 @@
     },
     "vendor": {
      "n": 104,
-     "pct": 10.5
+     "pct": 10.2
     },
     "baseline": {
-     "n": 20501,
+     "n": 20541,
      "pct": 26.5
     }
    },
@@ -532,10 +532,10 @@
     },
     "vendor": {
      "n": 81,
-     "pct": 8.1
+     "pct": 7.9
     },
     "baseline": {
-     "n": 6817,
+     "n": 6827,
      "pct": 8.8
     }
    },
@@ -548,10 +548,10 @@
     },
     "vendor": {
      "n": 31,
-     "pct": 3.1
+     "pct": 3.0
     },
     "baseline": {
-     "n": 1552,
+     "n": 1554,
      "pct": 2.0
     }
    },
@@ -564,10 +564,10 @@
     },
     "vendor": {
      "n": 133,
-     "pct": 13.4
+     "pct": 13.0
     },
     "baseline": {
-     "n": 5326,
+     "n": 5334,
      "pct": 6.9
     }
    },
@@ -580,10 +580,10 @@
     },
     "vendor": {
      "n": 114,
-     "pct": 11.5
+     "pct": 11.2
     },
     "baseline": {
-     "n": 7934,
+     "n": 7945,
      "pct": 10.3
     }
    },
@@ -599,7 +599,7 @@
      "pct": 0.2
     },
     "baseline": {
-     "n": 982,
+     "n": 983,
      "pct": 1.3
     }
    }
@@ -666,36 +666,36 @@
    ]
   },
   "vendor": {
-   "cves": 994,
-   "named": 994,
+   "cves": 1022,
+   "named": 1022,
    "distinct": 216,
    "top_share_n": 5,
-   "top_share_pct": 41.4,
+   "top_share_pct": 43.1,
    "projects": [
     {
      "label": "FFmpeg",
-     "n": 193,
-     "pct": 19.4
+     "n": 221,
+     "pct": 21.6
     },
     {
      "label": "Red Hat Enterprise Linux 10",
      "n": 133,
-     "pct": 13.4
+     "pct": 13.0
     },
     {
      "label": "curl",
      "n": 35,
-     "pct": 3.5
+     "pct": 3.4
     },
     {
      "label": "OpenSSL",
      "n": 26,
-     "pct": 2.6
+     "pct": 2.5
     },
     {
      "label": "Wireshark Foundation / Wireshark",
      "n": 25,
-     "pct": 2.5
+     "pct": 2.4
     },
     {
      "label": "Apache Software Foundation / Apache HTTP Server",
@@ -776,9 +776,9 @@
   },
   {
    "year": 2026,
-   "published": 117255,
-   "with_credits": 52179,
-   "pct": 44.5
+   "published": 117430,
+   "with_credits": 52338,
+   "pct": 44.6
   }
  ],
  "board": [
@@ -787,16 +787,16 @@
    "label": "AISLE",
    "group": "vendor",
    "kind": "vendor",
-   "cves": 612,
-   "counted": 612,
+   "cves": 640,
+   "counted": 640,
    "system": 105,
-   "org": 507,
+   "org": 535,
    "fix": 0,
    "severity": {
     "critical": 27,
-    "high": 215,
-    "medium": 339,
-    "low": 31,
+    "high": 225,
+    "medium": 355,
+    "low": 33,
     "unscored": 0
    },
    "poc": 0,
@@ -814,7 +814,7 @@
     },
     {
      "cna": "AISLE",
-     "n": 92
+     "n": 120
     }
    ]
   },
@@ -967,7 +967,7 @@
     "low": 2,
     "unscored": 0
    },
-   "poc": 4,
+   "poc": 5,
    "kev": 1,
    "first_month": "2026-04",
    "last_month": "2026-12",
@@ -1595,7 +1595,7 @@
    "live": true,
    "source": "https://aisle.com/cve-discoveries",
    "note": "",
-   "credited": 612
+   "credited": 640
   },
   {
    "finder": "zeropath",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T00:08:35Z",
+ "generated_at": "2026-12-14T17:58:58Z",
  "years": [
   {
    "year": 1999,
@@ -223,7 +223,7 @@
    "newcomer_count": 91,
    "top5_share": 45.5,
    "top10_share": 66.4,
-   "hhi": 561.3
+   "hhi": 561.0
   }
  ],
  "rejection_leaderboard": {
@@ -436,7 +436,7 @@
    },
    {
     "cna": "VulnCheck",
-    "total": 15154,
+    "total": 15167,
     "rejected": 122,
     "rejected_rate_pct": 0.8
    },
@@ -574,7 +574,7 @@
    },
    {
     "cna": "zephyr",
-    "total": 385,
+    "total": 390,
     "rejected": 1,
     "rejected_rate_pct": 0.3
    },
@@ -604,13 +604,13 @@
    },
    {
     "cna": "Patchstack",
-    "total": 20726,
+    "total": 20753,
     "rejected": 32,
     "rejected_rate_pct": 0.2
    },
    {
     "cna": "VulDB",
-    "total": 18933,
+    "total": 19014,
     "rejected": 45,
     "rejected_rate_pct": 0.2
    },
@@ -682,7 +682,7 @@
    },
    {
     "cna": "GitLab",
-    "total": 1341,
+    "total": 1349,
     "rejected": 2,
     "rejected_rate_pct": 0.1
    },
@@ -789,14 +789,14 @@
     "rejected_rate_pct": 0.0
    },
    {
-    "cna": "Samsung Mobile",
-    "total": 567,
+    "cna": "CPANSec",
+    "total": 578,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
    {
-    "cna": "CPANSec",
-    "total": 565,
+    "cna": "Samsung Mobile",
+    "total": 567,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -1071,6 +1071,12 @@
     "rejected_rate_pct": 0.0
    },
    {
+    "cna": "AISLE",
+    "total": 120,
+    "rejected": 0,
+    "rejected_rate_pct": 0.0
+   },
+   {
     "cna": "wolfSSL",
     "total": 120,
     "rejected": 0,
@@ -1187,12 +1193,6 @@
    {
     "cna": "bosch",
     "total": 93,
-    "rejected": 0,
-    "rejected_rate_pct": 0.0
-   },
-   {
-    "cna": "AISLE",
-    "total": 92,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -1716,7 +1716,7 @@
     "cna_count": 439,
     "top5_share": 46.0,
     "top10_share": 65.3,
-    "hhi": 575.6
+    "hhi": 575.4
    }
   ]
  },

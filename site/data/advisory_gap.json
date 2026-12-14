@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T00:08:35Z",
+ "generated_at": "2026-12-14T17:58:58Z",
  "as_of": "2026-12-14",
  "ecosystems_read": [
   "GitHub Actions",
@@ -19,12 +19,12 @@
  "young_since": "2026-09-15",
  "min_n": 50,
  "catalog": {
-  "advisories": 37290,
+  "advisories": 37295,
   "with_cve": 34383,
-  "without_cve": 2907,
-  "without_cve_young": 138,
+  "without_cve": 2912,
+  "without_cve_young": 143,
   "without_cve_pct": 7.8,
-  "withdrawn_excluded": 1332,
+  "withdrawn_excluded": 1333,
   "not_reviewed": 0,
   "multi_ecosystem": 327,
   "first_year": 2017,
@@ -114,10 +114,10 @@
   },
   {
    "year": 2026,
-   "total": 12630,
+   "total": 12635,
    "with_cve": 11912,
-   "without_cve": 718,
-   "without_cve_young": 138,
+   "without_cve": 723,
+   "without_cve_young": 143,
    "without_cve_pct": 5.7,
    "partial": true
   }
@@ -125,11 +125,11 @@
  "ecosystems": [
   {
    "ecosystem": "npm",
-   "total": 7933,
+   "total": 7938,
    "with_cve": 6830,
-   "without_cve": 1103,
-   "without_cve_young": 61,
-   "without_cve_pct": 13.9,
+   "without_cve": 1108,
+   "without_cve_young": 66,
+   "without_cve_pct": 14.0,
    "years": [
     {
      "year": 2017,
@@ -205,11 +205,11 @@
     },
     {
      "year": 2026,
-     "total": 3683,
+     "total": 3688,
      "with_cve": 3434,
-     "without_cve": 249,
-     "without_cve_young": 61,
-     "without_cve_pct": 6.8
+     "without_cve": 254,
+     "without_cve_young": 66,
+     "without_cve_pct": 6.9
     }
    ]
   },
@@ -1208,21 +1208,21 @@
   {
    "level": "CRITICAL",
    "with_cve": 4154,
-   "without_cve": 647,
+   "without_cve": 649,
    "with_cve_pct": 12.1,
    "without_cve_pct": 22.3
   },
   {
    "level": "HIGH",
    "with_cve": 12754,
-   "without_cve": 853,
+   "without_cve": 855,
    "with_cve_pct": 37.1,
-   "without_cve_pct": 29.3
+   "without_cve_pct": 29.4
   },
   {
    "level": "MODERATE",
    "with_cve": 15113,
-   "without_cve": 1043,
+   "without_cve": 1044,
    "with_cve_pct": 44.0,
    "without_cve_pct": 35.9
   },
@@ -1242,7 +1242,7 @@
   }
  ],
  "cve_lag": {
-  "n": 28572,
+  "n": 28573,
   "later_30d": 242,
   "later_90d": 114,
   "later_365d": 32
