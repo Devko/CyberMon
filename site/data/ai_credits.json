@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:40:31Z",
+ "generated_at": "2026-12-15T22:07:59Z",
  "kinds": {
   "llm": {
    "headline": {
@@ -390,8 +390,8 @@
     "scored": 1022,
     "high_or_critical": 400,
     "high_or_critical_pct": 39.1,
-    "poc": 18,
-    "poc_pct": 1.8,
+    "poc": 19,
+    "poc_pct": 1.9,
     "kev": 3,
     "kev_pct": 0.3
    },
@@ -408,9 +408,9 @@
   "scored": 77622,
   "high_or_critical": 32774,
   "high_or_critical_pct": 42.1,
-  "poc": 1055,
+  "poc": 1065,
   "poc_pct": 1.4,
-  "kev": 106,
+  "kev": 107,
   "kev_pct": 0.1,
   "severity": {
    "critical": 7348,
@@ -425,7 +425,7 @@
    "n": 561,
    "median_cvss": 7.6,
    "median_epss_pctile": 35.4,
-   "epss_scored": 555,
+   "epss_scored": 561,
    "recent_days": 90,
    "recent_pct": 67.4,
    "poc_pct": 0.4,
@@ -441,11 +441,11 @@
   "vendor": {
    "n": 1022,
    "median_cvss": 6.5,
-   "median_epss_pctile": 28.7,
+   "median_epss_pctile": 29.4,
    "epss_scored": 1022,
    "recent_days": 90,
    "recent_pct": 52.1,
-   "poc_pct": 1.8,
+   "poc_pct": 1.9,
    "kev_pct": 0.3,
    "memory_pct": 36.5,
    "cna_scored_pct": 87.2,
@@ -458,8 +458,8 @@
   "baseline": {
    "n": 77764,
    "median_cvss": 6.9,
-   "median_epss_pctile": 28.8,
-   "epss_scored": 77456,
+   "median_epss_pctile": 28.9,
+   "epss_scored": 77764,
    "recent_days": 90,
    "recent_pct": 31.8,
    "poc_pct": 1.4,
@@ -1003,7 +1003,7 @@
     "low": 0,
     "unscored": 0
    },
-   "poc": 0,
+   "poc": 1,
    "kev": 0,
    "first_month": "2026-03",
    "last_month": "2026-12",

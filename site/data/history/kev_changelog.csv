@@ -4476,3 +4476,7 @@ observed_date,cve,change_type,field,old,new,granularity
 2026-12-12,CVE-2026-105519,added,,,,daily
 2026-12-12,CVE-2026-140097,added,,,,daily
 2026-12-12,CVE-2026-142748,field_changed,knownRansomwareCampaignUse,Unknown,Known,daily
+2026-12-15,CVE-2026-123903,added,,,,daily
+2026-12-15,CVE-2026-142119,added,,,,daily
+2026-12-15,CVE-2023-20867,field_changed,knownRansomwareCampaignUse,Unknown,Known,daily
+2026-12-15,CVE-2025-54309,field_changed,knownRansomwareCampaignUse,Unknown,Known,daily

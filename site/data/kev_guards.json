@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:40:31Z",
+ "generated_at": "2026-12-15T22:07:59Z",
  "min_n": 10,
  "min_vendor_entries": 5,
  "years": [
@@ -35,9 +35,9 @@
   },
   {
    "year": 2026,
-   "total": 342,
+   "total": 344,
    "security": 59,
-   "pct_security": 17.3
+   "pct_security": 17.2
   }
  ],
  "vendors": [
@@ -382,6 +382,16 @@
    "median_gap_days": 18.5
   },
   {
+   "vendor": "Broadcom",
+   "entries": 8,
+   "dated_entries": 8,
+   "security_entries": 0,
+   "pct_security": 0.0,
+   "first_added": "2025-04-28",
+   "last_added": "2026-12-15",
+   "median_gap_days": 71.0
+  },
+  {
    "vendor": "Juniper",
    "entries": 8,
    "dated_entries": 8,
@@ -400,16 +410,6 @@
    "first_added": "2021-11-03",
    "last_added": "2022-09-08",
    "median_gap_days": 18.0
-  },
-  {
-   "vendor": "Broadcom",
-   "entries": 7,
-   "dated_entries": 7,
-   "security_entries": 0,
-   "pct_security": 0.0,
-   "first_added": "2025-04-28",
-   "last_added": "2026-11-20",
-   "median_gap_days": 78.0
   },
   {
    "vendor": "Drupal",
@@ -599,13 +599,13 @@
    "pct_known": 34.5
   },
   "other": {
-   "total": 1597,
-   "known": 285,
-   "pct_known": 17.8
+   "total": 1599,
+   "known": 287,
+   "pct_known": 17.9
   }
  },
  "catalog": {
-  "total": 1826,
+  "total": 1828,
   "security": 229,
   "pct_security": 12.5,
   "classifier_version": 2,

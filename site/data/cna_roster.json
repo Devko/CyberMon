@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15T05:40:31Z",
+ "generated_at": "2026-12-15T22:07:59Z",
  "roster_size": {
   "min_n": 2,
-  "current": 580,
-  "net_change": 50,
+  "current": 585,
+  "net_change": 55,
   "first_observed": "2026-07-18",
   "series": [
    {
@@ -540,7 +540,7 @@
    },
    {
     "date": "2026-12-15",
-    "size": 580
+    "size": 585
    }
   ]
  },
@@ -583,35 +583,35 @@
    },
    {
     "month": "2026-12",
-    "onboarded": 10,
+    "onboarded": 15,
     "departed": 1,
     "renamed": 0,
     "scope_changed": 1
    }
   ],
   "totals": {
-   "onboarded": 52,
+   "onboarded": 57,
    "departed": 2,
    "renamed": 2,
    "scope_changed": 19
   },
-  "events_total": 75,
+  "events_total": 80,
   "first_observed": "2026-07-21"
  },
  "roster_mix": {
-  "total": 580,
+  "total": 585,
   "by_type": [
    {
     "label": "Vendor",
-    "n": 470
+    "n": 472
    },
    {
     "label": "Open Source",
-    "n": 158
+    "n": 161
    },
    {
     "label": "Researcher",
-    "n": 130
+    "n": 133
    },
    {
     "label": "Hosted Service",
@@ -641,7 +641,7 @@
   "by_role": [
    {
     "label": "CNA",
-    "n": 576
+    "n": 581
    },
    {
     "label": "Root",
@@ -667,7 +667,7 @@
   "by_tlr": [
    {
     "label": "mitre",
-    "n": 448
+    "n": 452
    },
    {
     "label": "CISA",
@@ -675,7 +675,7 @@
    },
    {
     "label": "ENISA",
-    "n": 36
+    "n": 37
    },
    {
     "label": "n/a",
@@ -685,7 +685,7 @@
   "by_root": [
    {
     "label": "n/a",
-    "n": 435
+    "n": 440
    },
    {
     "label": "icscert",
@@ -715,7 +715,7 @@
   "by_country": [
    {
     "label": "USA",
-    "n": 297
+    "n": 299
    },
    {
     "label": "Germany",
@@ -723,7 +723,7 @@
    },
    {
     "label": "China",
-    "n": 25
+    "n": 26
    },
    {
     "label": "Taiwan",
@@ -818,6 +818,10 @@
     "n": 2
    },
    {
+    "label": "Greece",
+    "n": 2
+   },
+   {
     "label": "Ireland",
     "n": 2
    },
@@ -874,11 +878,11 @@
     "n": 1
    },
    {
-    "label": "Greece",
+    "label": "Hungary",
     "n": 1
    },
    {
-    "label": "Hungary",
+    "label": "Indonesia",
     "n": 1
    },
    {
@@ -896,13 +900,13 @@
   ]
  },
  "headline": {
-  "roster_total": 580,
+  "roster_total": 585,
   "top_type": "Vendor",
-  "top_type_n": 470,
-  "country_count": 44,
+  "top_type_n": 472,
+  "country_count": 45,
   "root_count": 6,
-  "mitre_n": 448,
+  "mitre_n": 452,
   "cisa_n": 93,
-  "assigning_n": 579
+  "assigning_n": 584
  }
 }

@@ -74,3 +74,8 @@ observed_date,short_name,change_type,org,country,type,from_short_name
 2026-12-10,Satel,onboarded,Satel Sp. z o.o.,Poland,Vendor,
 2026-12-10,Verkada,onboarded,Verkada,USA,Vendor,
 2026-12-10,Vim,onboarded,Vim,Germany,Open Source,
+2026-12-15,Dewaguard,onboarded,PT Dewaguard Nusantara Siber,Indonesia,Researcher + Vendor,
+2026-12-15,MottaSec,onboarded,MottaSec SA,Greece,Researcher,
+2026-12-15,NetFoundry,onboarded,NetFoundry,USA,Open Source + Vendor,
+2026-12-15,OpenCloudOS,onboarded,OpenCloudOS Community,China,Open Source + Researcher,
+2026-12-15,TrueNAS,onboarded,iXsystems dba TrueNAS,USA,Open Source,

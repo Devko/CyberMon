@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:40:31Z",
+ "generated_at": "2026-12-15T22:07:59Z",
  "window": {
   "from": 2021,
   "to": 2025,
@@ -128,7 +128,7 @@
     "cwe": 788,
     "affected": 779,
     "kev": 144,
-    "exploit": 998
+    "exploit": 999
    },
    "score_bins": [
     2,

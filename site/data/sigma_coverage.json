@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15T05:40:31Z",
+ "generated_at": "2026-12-15T22:07:59Z",
  "as_of": "2026-12-15",
  "source": {
-  "commit": "97a340da810a1dc0a0f937caf462c912a9923528",
-  "commit_date": "2026-12-10"
+  "commit": "f4a212d3de9f708b25982eac20488578be00dc20",
+  "commit_date": "2026-12-15"
  },
  "catalog": {
   "rules": 3980,

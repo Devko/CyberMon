@@ -11707,7 +11707,7 @@
    "name": "VMware Tools Authentication Bypass Vulnerability",
    "notes": "6cbff278f1c5",
    "product": "Tools",
-   "ransom": "Unknown",
+   "ransom": "Known",
    "vendor": "VMware"
   },
   "CVE-2023-20887": {
@@ -16866,7 +16866,7 @@
    "name": "CrushFTP Unprotected Alternate Channel Vulnerability",
    "notes": "ec831e64d26b",
    "product": "CrushFTP",
-   "ransom": "Unknown",
+   "ransom": "Known",
    "vendor": "CrushFTP"
   },
   "CVE-2025-54313": {
@@ -17771,6 +17771,17 @@
    "ransom": "Unknown",
    "vendor": "Broadcom"
   },
+  "CVE-2026-123903": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-15",
+   "desc": "56f872aa684f",
+   "due": "2026-12-18",
+   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "notes": "93492be20fc7",
+   "product": "VMware vCenter Server",
+   "ransom": "Unknown",
+   "vendor": "Broadcom"
+  },
   "CVE-2026-124194": {
    "action": "ba0d649eb29b",
    "added": "2026-11-10",
@@ -18034,6 +18045,17 @@
    "product": "Vite",
    "ransom": "Unknown",
    "vendor": "Vite"
+  },
+  "CVE-2026-142119": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-15",
+   "desc": "bc020ad0231e",
+   "due": "2026-12-18",
+   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "notes": "6baef476b83e",
+   "product": "Workspace",
+   "ransom": "Unknown",
+   "vendor": "ONLYOFFICE"
   },
   "CVE-2026-142748": {
    "action": "ba0d649eb29b",

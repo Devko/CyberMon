@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:40:31Z",
+ "generated_at": "2026-12-15T22:07:59Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -290,15 +290,15 @@
   "kev": 12,
   "kev_pct": 0.2,
   "kev_baseline_pct": 0.3,
-  "kev_expected": 13.0,
+  "kev_expected": 13.1,
   "poc": 32,
   "poc_pct": 0.7,
   "poc_baseline_pct": 1.5,
   "poc_expected": 73.8,
-  "nuclei": 135,
+  "nuclei": 137,
   "nuclei_pct": 2.8,
-  "nuclei_baseline_pct": 0.8,
-  "nuclei_expected": 41.0,
+  "nuclei_baseline_pct": 0.9,
+  "nuclei_expected": 41.4,
   "kev_cves": [
    {
     "cve": "CVE-2025-3248",

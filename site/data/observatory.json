@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:40:31Z",
+ "generated_at": "2026-12-15T22:07:59Z",
  "base_date": "2021-12-23",
  "last_observed": "2026-12-15",
  "missed_nights": [
@@ -57,7 +57,7 @@
    "first_observed": "2021-12-23",
    "capture_until": "2026-06-30",
    "nightly_from": "2026-07-11",
-   "events": 4477
+   "events": 4481
   },
   "rescore": {
    "first_observed": "2026-07-15",
@@ -65,8 +65,8 @@
   },
   "epss": {
    "first_observed": "2026-07-18",
-   "events": 117,
-   "nights": 129,
+   "events": 118,
+   "nights": 130,
    "excluded_reset": 0,
    "excluded_anomaly": 12,
    "excluded": [
@@ -109,9 +109,9 @@
   }
  },
  "counts": {
-  "kev_added": 1524,
+  "kev_added": 1526,
   "kev_removed": 9,
-  "kev_flag": 320,
+  "kev_flag": 322,
   "kev_due": 22,
   "kev_field": 785,
   "kev_text": 1817,
@@ -119,9 +119,9 @@
   "version_shift": 37,
   "first_score": 6037,
   "score_removed": 7,
-  "epss_move": 117
+  "epss_move": 118
  },
- "cves": 8191,
+ "cves": 8193,
  "events": [
   "26|CVE-2013-3900|0||1",
   "26|CVE-2015-7450|0||1",
@@ -11035,7 +11035,12 @@
   "1816|CVE-2026-148855|6|v4.0 7.1->v4.0 7.2 (VulnCheck)|0",
   "1816|CVE-2026-145705|10|0.12928->0.73983|0",
   "1817|CVE-2025-21042|10|0.33374->0.39370|0",
+  "1818|CVE-2026-123903|0||0",
+  "1818|CVE-2026-142119|0||0",
+  "1818|CVE-2023-20867|2|Unknown->Known|0",
+  "1818|CVE-2025-54309|2|Unknown->Known|0",
   "1818|CVE-2026-130134|6|v3.1 9.8->v3.1 7.8 (microsoft)|0",
-  "1818|CVE-2026-150496|6|v3.1 8.8->v3.1 9.9 (redhat)|0"
+  "1818|CVE-2026-150496|6|v3.1 8.8->v3.1 9.9 (redhat)|0",
+  "1818|CVE-2019-14241|10|0.07397->0.70240|0"
  ]
 }

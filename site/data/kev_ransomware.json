@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:40:31Z",
+ "generated_at": "2026-12-15T22:07:59Z",
  "min_n": 10,
  "years": [
   {
@@ -17,8 +17,8 @@
   {
    "year": 2023,
    "total": 187,
-   "known": 43,
-   "pct_known": 23.0
+   "known": 44,
+   "pct_known": 23.5
   },
   {
    "year": 2024,
@@ -29,19 +29,19 @@
   {
    "year": 2025,
    "total": 245,
-   "known": 31,
-   "pct_known": 12.7
+   "known": 32,
+   "pct_known": 13.1
   },
   {
    "year": 2026,
-   "total": 342,
+   "total": 344,
    "known": 30,
-   "pct_known": 8.8
+   "pct_known": 8.7
   }
  ],
  "catalog": {
-  "total": 1826,
-  "known": 364,
-  "pct_known": 19.9
+  "total": 1828,
+  "known": 366,
+  "pct_known": 20.0
  }
 }

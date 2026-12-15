@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:40:31Z",
+ "generated_at": "2026-12-15T22:07:59Z",
  "thresholds": {
   "lo": 0.001,
   "mid": 0.01,
@@ -163,18 +163,18 @@
    },
    {
     "week": "2026-W51",
-    "crossed_lo": 2,
-    "crossed_mid": 37,
-    "crossed_hi": 5,
-    "days": 1
+    "crossed_lo": 35,
+    "crossed_mid": 527,
+    "crossed_hi": 410,
+    "days": 2
    }
   ]
  },
  "gap": {
   "min_days": 3,
-  "trend_days": 109,
-  "prob_moved_pct": 1.1,
-  "pct_moved_pct": 97.4,
+  "trend_days": 110,
+  "prob_moved_pct": 1.2,
+  "pct_moved_pct": 97.5,
   "days": [
    {
     "date": "2026-07-18",
@@ -720,6 +720,11 @@
     "date": "2026-12-14",
     "prob_moved": 0.7,
     "pct_moved": 95.2
+   },
+   {
+    "date": "2026-12-15",
+    "prob_moved": 3.9,
+    "pct_moved": 99.3
    }
   ]
  },
@@ -846,6 +851,13 @@
     "delta": -0.62843
    },
    {
+    "cve": "CVE-2019-14241",
+    "observed_date": "2026-12-15",
+    "old": 0.07397,
+    "new": 0.7024,
+    "delta": 0.62843
+   },
+   {
     "cve": "CVE-2026-110447",
     "observed_date": "2026-10-29",
     "old": 0.11634,
@@ -858,22 +870,15 @@
     "old": 0.12928,
     "new": 0.73983,
     "delta": 0.61055
-   },
-   {
-    "cve": "CVE-2026-73570",
-    "observed_date": "2026-10-06",
-    "old": 0.11946,
-    "new": 0.71663,
-    "delta": 0.59717
    }
   ]
  },
  "catalog": {
   "state_model_version": "v2026.06.15",
-  "state_score_date": "2026-12-14",
-  "state_size": 426366,
-  "days_observed": 129,
-  "trend_days": 109,
+  "state_score_date": "2026-12-15",
+  "state_size": 427306,
+  "days_observed": 130,
+  "trend_days": 110,
   "resets_quarantined": 0,
   "gaps_quarantined": 8,
   "anomalies_quarantined": 12,
@@ -985,9 +990,9 @@
    }
   ],
   "crossed_totals": {
-   "lo": 2002,
-   "mid": 5677,
-   "hi": 1504
+   "lo": 2035,
+   "mid": 6167,
+   "hi": 1909
   },
   "first_observed": "2026-07-18"
  }

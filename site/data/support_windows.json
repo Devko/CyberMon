@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T05:40:31Z",
+ "generated_at": "2026-12-15T22:07:59Z",
  "as_of": "2026-12-15",
  "upstream": {
-  "generated_at": "2026-12-15T00:08:30+00:00",
+  "generated_at": "2026-12-15T11:08:22+00:00",
   "schema_version": "1.2.1"
  },
  "provisional_open_pct": 20.0,
@@ -11,12 +11,12 @@
  "catalog": {
   "products": 490,
   "categories": 9,
-  "lines": 9566,
+  "lines": 9567,
   "ended": 7054,
-  "scheduled": 1232,
+  "scheduled": 1233,
   "open": 728,
   "ended_undated": 552,
-  "unreleased": 0,
+  "unreleased": 2,
   "malformed": 0,
   "first_year": 1991,
   "last_year": 2026,
@@ -383,12 +383,12 @@
   },
   {
    "year": 2026,
-   "lines": 1048,
+   "lines": 1049,
    "products": 331,
    "median_days": 544,
    "median_at_least": null,
    "ended": 344,
-   "scheduled": 416,
+   "scheduled": 417,
    "open": 288,
    "ended_undated": 0,
    "open_pct": 39.6,
@@ -648,14 +648,14 @@
   {
    "category": "server-app",
    "products": 177,
-   "lines": 3538,
+   "lines": 3539,
    "median_days": 542,
    "median_at_least": null,
    "open_pct": 11.7,
    "no_supported_line": 3,
    "newest_line_ended": 3,
    "ended": 2899,
-   "scheduled": 294,
+   "scheduled": 295,
    "open": 210,
    "ended_undated": 135
   },

@@ -779,6 +779,13 @@
    "scope": "9c9da3bcbb1b",
    "type": "Hosted Service + Open Source + Vendor"
   },
+  "Dewaguard": {
+   "cna_id": "CNA-2026-0105",
+   "country": "Indonesia",
+   "org": "PT Dewaguard Nusantara Siber",
+   "scope": "5f6576473306",
+   "type": "Researcher + Vendor"
+  },
   "Dfinity": {
    "cna_id": "CNA-2023-0072",
    "country": "Switzerland",
@@ -1661,6 +1668,13 @@
    "scope": "0b244ed08a0e",
    "type": "Vendor"
   },
+  "MottaSec": {
+   "cna_id": "CNA-2026-0104",
+   "country": "Greece",
+   "org": "MottaSec SA",
+   "scope": "b8e245a98649",
+   "type": "Researcher"
+  },
   "Moxa": {
    "cna_id": "CNA-2023-0029",
    "country": "Taiwan",
@@ -1772,6 +1786,13 @@
    "org": "Network Device Education Foundation",
    "scope": "fd0ea7e5a7f4",
    "type": "Open Source"
+  },
+  "NetFoundry": {
+   "cna_id": "CNA-2026-0103",
+   "country": "USA",
+   "org": "NetFoundry",
+   "scope": "b291f88e74f3",
+   "type": "Open Source + Vendor"
   },
   "NetRise": {
    "cna_id": "CNA-2022-0036",
@@ -1933,6 +1954,13 @@
    "org": "OnLogic",
    "scope": "afb7e6ce2ff9",
    "type": "Vendor"
+  },
+  "OpenCloudOS": {
+   "cna_id": "CNA-2026-0101",
+   "country": "China",
+   "org": "OpenCloudOS Community",
+   "scope": "b75623c9c16d",
+   "type": "Open Source + Researcher"
   },
   "OpenHarmony": {
    "cna_id": "CNA-2022-0026",
@@ -2759,6 +2787,13 @@
    "org": "Trellix",
    "scope": "81714743e0ee",
    "type": "Researcher + Vendor"
+  },
+  "TrueNAS": {
+   "cna_id": "CNA-2026-0102",
+   "country": "USA",
+   "org": "iXsystems dba TrueNAS",
+   "scope": "0a4a11c827ae",
+   "type": "Open Source"
   },
   "TuranSec": {
    "cna_id": "CNA-2026-0013",
@@ -4598,7 +4633,7 @@
   ],
   [
    "2026-12-15",
-   580
+   585
   ]
  ],
  "version": 1

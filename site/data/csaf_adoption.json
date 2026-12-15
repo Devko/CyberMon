@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-15T05:40:31Z",
+ "generated_at": "2026-12-15T22:07:59Z",
  "current_year": 2026,
  "lister": {
   "name": "CSAF Lister des Bundesamts f\u00fcr Sicherheit in der Informationstechnik",
   "url": "https://wid.cert-bund.de/.well-known/csaf-aggregator/aggregator.json",
-  "last_updated": "2026-12-15T06:00:48.981+00:00",
+  "last_updated": "2026-12-15T22:00:41.255+00:00",
   "listed": 15,
   "providers": 14,
   "publishers": 1
@@ -24,7 +24,7 @@
    "status": "measured",
    "detail": "",
    "measured_on": "2026-12-15",
-   "documents": 116020,
+   "documents": 116268,
    "undated": 0,
    "by_year": [
     {
@@ -129,22 +129,22 @@
     },
     {
      "year": 2024,
-     "n": 8708
+     "n": 8709
     },
     {
      "year": 2025,
-     "n": 9348
+     "n": 9349
     },
     {
      "year": 2026,
-     "n": 41098
+     "n": 41344
     }
    ],
    "first_year": 1999,
    "last_year": 2026,
    "mix": {
-    "vex": 82219,
-    "advisory": 33801,
+    "vex": 82314,
+    "advisory": 33954,
     "other": 0,
     "unsampled": 0
    },
@@ -180,7 +180,7 @@
    "status": "measured",
    "detail": "",
    "measured_on": "2026-12-15",
-   "documents": 15443,
+   "documents": 15473,
    "undated": 0,
    "by_year": [
     {
@@ -237,7 +237,7 @@
     },
     {
      "year": 2026,
-     "n": 5101
+     "n": 5131
     }
    ],
    "first_year": 2013,
@@ -245,7 +245,7 @@
    "mix": {
     "vex": 0,
     "advisory": 0,
-    "other": 15443,
+    "other": 15473,
     "unsampled": 0
    },
    "sample_n": 30,
@@ -273,7 +273,7 @@
    "status": "measured",
    "detail": "",
    "measured_on": "2026-12-15",
-   "documents": 4163,
+   "documents": 4182,
    "undated": 0,
    "by_year": [
     {
@@ -342,14 +342,14 @@
     },
     {
      "year": 2026,
-     "n": 590
+     "n": 609
     }
    ],
    "first_year": 2010,
    "last_year": 2026,
    "mix": {
     "vex": 126,
-    "advisory": 4037,
+    "advisory": 4056,
     "other": 0,
     "unsampled": 0
    },
@@ -385,7 +385,7 @@
    "status": "measured",
    "detail": "",
    "measured_on": "2026-12-15",
-   "documents": 893,
+   "documents": 894,
    "undated": 0,
    "by_year": [
     {
@@ -442,14 +442,14 @@
     },
     {
      "year": 2026,
-     "n": 133
+     "n": 134
     }
    ],
    "first_year": 2011,
    "last_year": 2026,
    "mix": {
     "vex": 0,
-    "advisory": 655,
+    "advisory": 656,
     "other": 238,
     "unsampled": 0
    },
@@ -478,81 +478,81 @@
    }
   },
   {
+   "name": "Schneider Electric CPCERT",
+   "category": "vendor",
+   "role": "csaf_trusted_provider",
+   "kind": "provider",
+   "status": "measured",
+   "detail": "",
+   "measured_on": "2026-12-15",
+   "documents": 299,
+   "undated": 0,
    "by_year": [
     {
-     "n": 1,
-     "year": 2015
+     "year": 2015,
+     "n": 1
     },
     {
-     "n": 2,
-     "year": 2018
+     "year": 2018,
+     "n": 2
     },
     {
-     "n": 4,
-     "year": 2019
+     "year": 2019,
+     "n": 4
     },
     {
-     "n": 49,
-     "year": 2020
+     "year": 2020,
+     "n": 49
     },
     {
-     "n": 41,
-     "year": 2021
+     "year": 2021,
+     "n": 41
     },
     {
-     "n": 47,
-     "year": 2022
+     "year": 2022,
+     "n": 47
     },
     {
-     "n": 40,
-     "year": 2023
+     "year": 2023,
+     "n": 40
     },
     {
-     "n": 35,
-     "year": 2024
+     "year": 2024,
+     "n": 35
     },
     {
-     "n": 42,
-     "year": 2025
+     "year": 2025,
+     "n": 42
     },
     {
-     "n": 38,
-     "year": 2026
+     "year": 2026,
+     "n": 38
     }
    ],
-   "category": "vendor",
-   "detail": "HTTP 403",
-   "documents": 299,
+   "first_year": 2015,
+   "last_year": 2026,
+   "mix": {
+    "vex": 0,
+    "advisory": 299,
+    "other": 0,
+    "unsampled": 0
+   },
+   "sample_n": 30,
    "fields": {
     "cvss": 93.3,
     "cwe": 90.0,
     "product_tree": 100.0,
     "remediation": 100.0
    },
-   "first_year": 2015,
-   "kind": "provider",
-   "last_year": 2026,
-   "measured_on": "2026-12-14",
-   "mix": {
-    "advisory": 299,
-    "other": 0,
-    "unsampled": 0,
-    "vex": 0
-   },
-   "name": "Schneider Electric CPCERT",
-   "role": "csaf_trusted_provider",
    "sample_groups": {
     "advisory": {
+     "n": 30,
      "cvss": 28,
      "cwe": 27,
-     "n": 30,
      "product_tree": 30,
      "remediation": 30
     }
-   },
-   "sample_n": 30,
-   "status": "carried",
-   "undated": 0
+   }
   },
   {
    "name": "ABB Product Security Incident Response Team (PSIRT)",
@@ -562,7 +562,7 @@
    "status": "measured",
    "detail": "",
    "measured_on": "2026-12-15",
-   "documents": 99,
+   "documents": 101,
    "undated": 0,
    "by_year": [
     {
@@ -575,14 +575,14 @@
     },
     {
      "year": 2026,
-     "n": 61
+     "n": 63
     }
    ],
    "first_year": 2024,
    "last_year": 2026,
    "mix": {
     "vex": 0,
-    "advisory": 99,
+    "advisory": 101,
     "other": 0,
     "unsampled": 0
    },
@@ -1175,31 +1175,31 @@
   },
   {
    "year": 2024,
-   "n": 12030,
+   "n": 12031,
    "providers": 12
   },
   {
    "year": 2025,
-   "n": 12885,
+   "n": 12886,
    "providers": 11
   },
   {
    "year": 2026,
-   "n": 47110,
+   "n": 47408,
    "providers": 13
   }
  ],
  "totals": {
   "listed": 15,
   "measured": 13,
-  "carried": 1,
+  "carried": 0,
   "unmeasured": 2,
-  "documents": 137146,
+  "documents": 137446,
   "undated": 0,
   "mix": {
-   "vex": 82462,
-   "advisory": 39003,
-   "other": 15681,
+   "vex": 82557,
+   "advisory": 39178,
+   "other": 15711,
    "unsampled": 0
   },
   "vex_pct": 60.1,
