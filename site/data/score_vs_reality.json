@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:58:58Z",
+ "generated_at": "2026-12-15T05:40:31Z",
  "grid": [
   {
    "cvss_bucket": "0.0-3.9",
@@ -9,7 +9,7 @@
   {
    "cvss_bucket": "0.0-3.9",
    "epss_bucket": "0.1-1%",
-   "n": 10051
+   "n": 10074
   },
   {
    "cvss_bucket": "0.0-3.9",
@@ -29,7 +29,7 @@
   {
    "cvss_bucket": "4.0-6.9",
    "epss_bucket": "0.1-1%",
-   "n": 103458
+   "n": 103582
   },
   {
    "cvss_bucket": "4.0-6.9",
@@ -49,12 +49,12 @@
   {
    "cvss_bucket": "7.0-8.9",
    "epss_bucket": "0.1-1%",
-   "n": 78744
+   "n": 78757
   },
   {
    "cvss_bucket": "7.0-8.9",
    "epss_bucket": "1-10%",
-   "n": 16453
+   "n": 16455
   },
   {
    "cvss_bucket": "7.0-8.9",
@@ -69,12 +69,12 @@
   {
    "cvss_bucket": "9.0-10.0",
    "epss_bucket": "0.1-1%",
-   "n": 16874
+   "n": 16890
   },
   {
    "cvss_bucket": "9.0-10.0",
    "epss_bucket": "1-10%",
-   "n": 7273
+   "n": 7274
   },
   {
    "cvss_bucket": "9.0-10.0",
@@ -96,7 +96,7 @@
  ],
  "headline": {
   "pct_critical_epss_below_1pct": 64.8,
-  "n_critical_with_epss": 26059
+  "n_critical_with_epss": 26076
  },
  "kev": {
   "total": 1826,

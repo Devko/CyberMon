@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:58:58Z",
+ "generated_at": "2026-12-15T05:40:31Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -159,18 +159,18 @@
   },
   {
    "year": 2026,
-   "published": 117430,
-   "named": 113966,
-   "ai": 3585,
+   "published": 118243,
+   "named": 114773,
+   "ai": 3599,
    "by_category": {
     "frameworks": 260,
-    "serving": 444,
-    "platforms": 214,
-    "apps": 2667
+    "serving": 447,
+    "platforms": 213,
+    "apps": 2679
    },
    "top_product": {
     "label": "OpenClaw",
-    "n": 678
+    "n": 679
    }
   }
  ],
@@ -185,23 +185,23 @@
    },
    {
     "year": 2024,
-    "pct": 9.3
+    "pct": 9.2
    },
    {
     "year": 2025,
-    "pct": 14.4
+    "pct": 14.3
    },
    {
     "year": 2026,
-    "pct": 74.5
+    "pct": 74.6
    }
   ]
  },
  "cwe": {
-  "n": 4810,
+  "n": 4824,
   "no_cwe": 8,
   "no_cwe_pct": 0.2,
-  "baseline_no_cwe_pct": 10.4,
+  "baseline_no_cwe_pct": 10.5,
   "top": [
    {
     "cwe": "CWE-918",
@@ -214,7 +214,7 @@
     "cwe": "CWE-22",
     "name": "Path traversal",
     "n": 378,
-    "pct": 7.9,
+    "pct": 7.8,
     "baseline_pct": 2.7
    },
    {
@@ -232,6 +232,13 @@
     "baseline_pct": 1.2
    },
    {
+    "cwe": "CWE-863",
+    "name": "Incorrect authorization",
+    "n": 216,
+    "pct": 4.5,
+    "baseline_pct": 2.0
+   },
+   {
     "cwe": "CWE-862",
     "name": "Missing authorization",
     "n": 213,
@@ -239,17 +246,10 @@
     "baseline_pct": 5.0
    },
    {
-    "cwe": "CWE-863",
-    "name": "Incorrect authorization",
-    "n": 213,
-    "pct": 4.4,
-    "baseline_pct": 2.0
-   },
-   {
     "cwe": "CWE-639",
     "name": "Authz bypass via user-controlled key",
-    "n": 158,
-    "pct": 3.3,
+    "n": 164,
+    "pct": 3.4,
     "baseline_pct": 1.8
    },
    {
@@ -269,7 +269,7 @@
    {
     "cwe": "CWE-306",
     "name": "Missing authentication",
-    "n": 135,
+    "n": 136,
     "pct": 2.8,
     "baseline_pct": 1.5
    }
@@ -285,20 +285,20 @@
   }
  },
  "exploited": {
-  "n": 4810,
-  "baseline_n": 229541,
+  "n": 4824,
+  "baseline_n": 230340,
   "kev": 12,
   "kev_pct": 0.2,
   "kev_baseline_pct": 0.3,
-  "kev_expected": 13.1,
+  "kev_expected": 13.0,
   "poc": 32,
   "poc_pct": 0.7,
   "poc_baseline_pct": 1.5,
-  "poc_expected": 74.0,
+  "poc_expected": 73.8,
   "nuclei": 135,
   "nuclei_pct": 2.8,
-  "nuclei_baseline_pct": 0.9,
-  "nuclei_expected": 41.1,
+  "nuclei_baseline_pct": 0.8,
+  "nuclei_expected": 41.0,
   "kev_cves": [
    {
     "cve": "CVE-2025-3248",
@@ -355,8 +355,8 @@
    "key": "openclaw",
    "label": "OpenClaw",
    "category": "apps",
-   "n": 678,
-   "all_years": 678,
+   "n": 679,
+   "all_years": 679,
    "first_year": 2026,
    "kev": 0,
    "poc": 0,
@@ -379,13 +379,13 @@
    "key": "mcp_servers",
    "label": "Named MCP servers",
    "category": "apps",
-   "n": 184,
-   "all_years": 184,
+   "n": 186,
+   "all_years": 186,
    "first_year": 2025,
    "kev": 0,
    "poc": 1,
    "top_cna": "GitHub_M",
-   "top_cna_pct": 53.8
+   "top_cna_pct": 53.2
   },
   {
    "key": "praison",
@@ -412,6 +412,18 @@
    "top_cna_pct": 81.8
   },
   {
+   "key": "vllm",
+   "label": "vLLM",
+   "category": "serving",
+   "n": 150,
+   "all_years": 150,
+   "first_year": 2025,
+   "kev": 0,
+   "poc": 0,
+   "top_cna": "GitHub_M",
+   "top_cna_pct": 47.3
+  },
+  {
    "key": "flowise",
    "label": "Flowise",
    "category": "apps",
@@ -422,18 +434,6 @@
    "poc": 5,
    "top_cna": "GitHub_M",
    "top_cna_pct": 50.0
-  },
-  {
-   "key": "vllm",
-   "label": "vLLM",
-   "category": "serving",
-   "n": 147,
-   "all_years": 147,
-   "first_year": 2025,
-   "kev": 0,
-   "poc": 0,
-   "top_cna": "GitHub_M",
-   "top_cna_pct": 48.3
   },
   {
    "key": "nvidia_nemo",
@@ -534,7 +534,7 @@
  ],
  "product_count": 152,
  "cnas": {
-  "n": 4810,
+  "n": 4824,
   "cna_count": 42,
   "top": [
    {
@@ -544,7 +544,7 @@
    },
    {
     "cna": "VulnCheck",
-    "n": 1188,
+    "n": 1192,
     "pct": 24.7
    },
    {
@@ -554,8 +554,8 @@
    },
    {
     "cna": "VulDB",
-    "n": 493,
-    "pct": 10.2
+    "n": 503,
+    "pct": 10.4
    },
    {
     "cna": "nvidia",
@@ -563,17 +563,17 @@
     "pct": 5.3
    }
   ],
-  "top3_pct": 67.0
+  "top3_pct": 66.9
  },
  "headline": {
   "latest_year": 2025,
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3585,
-  "current_share_pct": 3.1,
+  "current_ai": 3599,
+  "current_share_pct": 3.0,
   "lead_label": "OpenClaw",
-  "lead_n": 678,
+  "lead_n": 679,
   "lead_pct": 14.1
  }
 }

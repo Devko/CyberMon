@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:58:58Z",
+ "generated_at": "2026-12-15T05:40:31Z",
  "min_n": 10,
  "months": [
   {
@@ -825,7 +825,7 @@
   "edits_total": 2953,
   "additions_excluded": 1524,
   "first_observed": "2021-12-23",
-  "last_observed": "2026-12-14",
+  "last_observed": "2026-12-15",
   "backfill_captures": 53
  },
  "headline": {

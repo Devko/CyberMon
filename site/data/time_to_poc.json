@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-14T17:58:58Z",
+ "generated_at": "2026-12-15T05:40:31Z",
  "hero": {
   "matched": {
-   "dated_cves": 28197,
-   "matched_cves": 28154,
+   "dated_cves": 28164,
+   "matched_cves": 28121,
    "unmatched_cves": 43,
-   "retroactive_cves": 2811
+   "retroactive_cves": 2810
   },
   "years": [
    {
@@ -82,16 +82,16 @@
    },
    {
     "year": 2007,
-    "n": 2556,
+    "n": 2552,
     "median_days": -3.0,
     "p25_days": -5.0,
     "p75_days": -1.0,
-    "pct_negative": 89.5,
+    "pct_negative": 89.6,
     "pct_within_week": 95.7
    },
    {
     "year": 2008,
-    "n": 2538,
+    "n": 2536,
     "median_days": -5.0,
     "p25_days": -10.0,
     "p75_days": -2.0,
@@ -100,7 +100,7 @@
    },
    {
     "year": 2009,
-    "n": 2633,
+    "n": 2632,
     "median_days": -21.0,
     "p25_days": -118.0,
     "p75_days": -4.0,
@@ -109,11 +109,11 @@
    },
    {
     "year": 2010,
-    "n": 1362,
+    "n": 1361,
     "median_days": -8.0,
-    "p25_days": -45.8,
+    "p25_days": -46.0,
     "p75_days": -3.0,
-    "pct_negative": 87.5,
+    "pct_negative": 87.6,
     "pct_within_week": 91.0
    },
    {
@@ -127,37 +127,37 @@
    },
    {
     "year": 2012,
-    "n": 833,
+    "n": 830,
     "median_days": -22.0,
     "p25_days": -199.0,
     "p75_days": -4.0,
-    "pct_negative": 82.1,
+    "pct_negative": 82.2,
     "pct_within_week": 88.4
    },
    {
     "year": 2013,
-    "n": 561,
+    "n": 556,
     "median_days": -7.0,
-    "p25_days": -52.0,
+    "p25_days": -51.2,
     "p75_days": 6.0,
-    "pct_negative": 67.6,
-    "pct_within_week": 75.8
+    "pct_negative": 67.8,
+    "pct_within_week": 75.5
    },
    {
     "year": 2014,
-    "n": 826,
+    "n": 822,
     "median_days": -8.0,
-    "p25_days": -70.8,
+    "p25_days": -71.8,
     "p75_days": 0.0,
-    "pct_negative": 73.4,
-    "pct_within_week": 80.1
+    "pct_negative": 73.5,
+    "pct_within_week": 79.8
    },
    {
     "year": 2015,
-    "n": 665,
+    "n": 664,
     "median_days": -1.0,
     "p25_days": -14.0,
-    "p75_days": 11.0,
+    "p75_days": 11.2,
     "pct_negative": 54.4,
     "pct_within_week": 71.4
    },
@@ -172,12 +172,12 @@
    },
    {
     "year": 2017,
-    "n": 1324,
+    "n": 1322,
     "median_days": -1.0,
     "p25_days": -12.0,
     "p75_days": 5.0,
-    "pct_negative": 52.3,
-    "pct_within_week": 80.7
+    "pct_negative": 52.4,
+    "pct_within_week": 80.6
    },
    {
     "year": 2018,
@@ -190,30 +190,30 @@
    },
    {
     "year": 2019,
-    "n": 910,
+    "n": 909,
     "median_days": -1.0,
-    "p25_days": -60.5,
+    "p25_days": -61.0,
     "p75_days": 7.0,
     "pct_negative": 51.0,
     "pct_within_week": 76.0
    },
    {
     "year": 2020,
-    "n": 681,
+    "n": 674,
     "median_days": 0.0,
-    "p25_days": -1691.0,
+    "p25_days": -1638.8,
     "p75_days": 14.0,
-    "pct_negative": 48.5,
-    "pct_within_week": 70.2
+    "pct_negative": 47.9,
+    "pct_within_week": 69.9
    },
    {
     "year": 2021,
-    "n": 403,
+    "n": 402,
     "median_days": 1.0,
     "p25_days": -22.0,
-    "p75_days": 20.0,
-    "pct_negative": 40.7,
-    "pct_within_week": 67.5
+    "p75_days": 18.8,
+    "pct_negative": 40.8,
+    "pct_within_week": 67.7
    },
    {
     "year": 2022,
@@ -272,7 +272,7 @@
  "arming": {
   "horizon_days": 90,
   "ingestion_allowance_days": 365,
-  "observed_through": "2026-09-15",
+  "observed_through": "2026-09-16",
   "min_n": 30,
   "years": [
    {
@@ -333,7 +333,7 @@
    },
    {
     "year": 2007,
-    "n": 2391,
+    "n": 2387,
     "median_days": -3.0,
     "pct_within_week": 97.9,
     "pct_negative": 91.3,
@@ -341,7 +341,7 @@
    },
    {
     "year": 2008,
-    "n": 2358,
+    "n": 2356,
     "median_days": -5.0,
     "pct_within_week": 98.0,
     "pct_negative": 95.3,
@@ -357,10 +357,10 @@
    },
    {
     "year": 2010,
-    "n": 1031,
+    "n": 1030,
     "median_days": -6.0,
     "pct_within_week": 93.4,
-    "pct_negative": 88.7,
+    "pct_negative": 88.8,
     "provisional": false
    },
    {
@@ -373,26 +373,26 @@
    },
    {
     "year": 2012,
-    "n": 467,
+    "n": 466,
     "median_days": -6.0,
-    "pct_within_week": 88.9,
-    "pct_negative": 77.7,
+    "pct_within_week": 89.1,
+    "pct_negative": 77.9,
     "provisional": false
    },
    {
     "year": 2013,
-    "n": 405,
+    "n": 402,
     "median_days": -5.0,
-    "pct_within_week": 80.5,
-    "pct_negative": 69.1,
+    "pct_within_week": 80.3,
+    "pct_negative": 69.7,
     "provisional": false
    },
    {
     "year": 2014,
-    "n": 578,
+    "n": 574,
     "median_days": -5.0,
-    "pct_within_week": 80.6,
-    "pct_negative": 70.9,
+    "pct_within_week": 80.1,
+    "pct_negative": 71.1,
     "provisional": false
    },
    {
@@ -413,10 +413,10 @@
    },
    {
     "year": 2017,
-    "n": 1024,
+    "n": 1022,
     "median_days": 0.0,
     "pct_within_week": 83.8,
-    "pct_negative": 47.2,
+    "pct_negative": 47.3,
     "provisional": false
    },
    {
@@ -429,18 +429,18 @@
    },
    {
     "year": 2019,
-    "n": 630,
+    "n": 629,
     "median_days": 0.0,
     "pct_within_week": 82.7,
-    "pct_negative": 46.5,
+    "pct_negative": 46.6,
     "provisional": false
    },
    {
     "year": 2020,
-    "n": 392,
+    "n": 391,
     "median_days": 1.0,
-    "pct_within_week": 68.6,
-    "pct_negative": 30.9,
+    "pct_within_week": 68.5,
+    "pct_negative": 30.7,
     "provisional": false
    },
    {
@@ -595,8 +595,8 @@
   "exploitdb": {
    "entries": 47182,
    "with_cve": 30590,
-   "cves": 28197,
-   "dated_cves": 28197
+   "cves": 28164,
+   "dated_cves": 28164
   },
   "metasploit": {
    "modules": 7292,
@@ -611,9 +611,9 @@
    "templates": 4980,
    "cves": 4980
   },
-  "exploit_cves": 28903,
-  "union_cves": 32914,
-  "dated_cves": 28197,
-  "matched_in_corpus": 28857
+  "exploit_cves": 28870,
+  "union_cves": 32884,
+  "dated_cves": 28164,
+  "matched_in_corpus": 28824
  }
 }

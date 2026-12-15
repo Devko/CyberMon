@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:58:58Z",
+ "generated_at": "2026-12-15T05:40:31Z",
  "c2_weather": {
   "first_observed": "2026-07-21",
   "families": [
@@ -1696,13 +1696,26 @@
     },
     "online_total": 1,
     "listed_total": 5
+   },
+   {
+    "date": "2026-12-15",
+    "online": {
+     "Emotet": 0,
+     "QakBot": 1
+    },
+    "listed": {
+     "Emotet": 1,
+     "QakBot": 4
+    },
+    "online_total": 1,
+    "listed_total": 5
    }
   ],
   "current_online": 1,
   "current_listed": 5
  },
  "c2_today": {
-  "snapshot_date": "2026-12-14",
+  "snapshot_date": "2026-12-15",
   "listed_total": 5,
   "online_total": 1,
   "families": [
@@ -1747,10 +1760,10 @@
   ]
  },
  "c2_age": {
-  "snapshot_date": "2026-12-14",
+  "snapshot_date": "2026-12-15",
   "n": 5,
-  "median_age_days": 335,
-  "oldest_age_days": 1654,
+  "median_age_days": 336,
+  "oldest_age_days": 1655,
   "buckets": [
    {
     "label": "under 30 days",
@@ -1783,7 +1796,7 @@
   ],
   "family_count": 2,
   "first_date": "2026-07-21",
-  "last_date": "2026-12-14",
-  "days_observed": 130
+  "last_date": "2026-12-15",
+  "days_observed": 131
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:58:58Z",
+ "generated_at": "2026-12-15T05:40:31Z",
  "weeks": [
   {
    "week": "2026-W29",
@@ -176,13 +176,21 @@
    "first_score": 12,
    "version_shift": 4,
    "score_removed": 0
+  },
+  {
+   "week": "2026-W51",
+   "rescore_up": 1,
+   "rescore_down": 1,
+   "first_score": 0,
+   "version_shift": 0,
+   "score_removed": 0
   }
  ],
  "magnitude": {
   "min_n": 30,
-  "n": 237,
-  "up": 123,
-  "down": 114,
+  "n": 239,
+  "up": 124,
+  "down": 115,
   "buckets": [
    {
     "bucket": "<=-4.0",
@@ -190,7 +198,7 @@
    },
    {
     "bucket": "-3.9..-2.0",
-    "n": 19
+    "n": 20
    },
    {
     "bucket": "-1.9..-0.1",
@@ -198,7 +206,7 @@
    },
    {
     "bucket": "+0.1..+1.9",
-    "n": 79
+    "n": 80
    },
    {
     "bucket": "+2.0..+3.9",
@@ -222,8 +230,8 @@
    },
    {
     "cna": "redhat",
-    "rescores": 29,
-    "up": 17,
+    "rescores": 30,
+    "up": 18,
     "down": 12
    },
    {
@@ -234,9 +242,9 @@
    },
    {
     "cna": "microsoft",
-    "rescores": 21,
+    "rescores": 22,
     "up": 15,
-    "down": 6
+    "down": 7
    },
    {
     "cna": "adobe",
@@ -277,15 +285,15 @@
   ]
  },
  "catalog": {
-  "state_size": 426307,
-  "corpus_release": "cve_2026-12-14_1700Z",
+  "state_size": 427120,
+  "corpus_release": "cve_2026-12-15_0500Z",
   "totals": {
-   "rescore": 237,
+   "rescore": 239,
    "version_shift": 37,
    "first_score": 6037,
    "score_removed": 7
   },
-  "events_total": 6318,
+  "events_total": 6320,
   "first_observed": "2026-07-15"
  }
 }
