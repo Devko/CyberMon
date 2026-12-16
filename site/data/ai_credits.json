@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:07:59Z",
+ "generated_at": "2026-12-16T03:57:12Z",
  "kinds": {
   "llm": {
    "headline": {
@@ -234,17 +234,17 @@
     }
    ],
    "severity": {
-    "critical": 66,
-    "high": 289,
-    "medium": 174,
+    "critical": 67,
+    "high": 297,
+    "medium": 177,
     "low": 9,
-    "unscored": 23
+    "unscored": 11
    },
    "funnel": {
     "credited": 561,
-    "scored": 538,
-    "high_or_critical": 355,
-    "high_or_critical_pct": 63.3,
+    "scored": 550,
+    "high_or_critical": 364,
+    "high_or_critical_pct": 64.9,
     "poc": 2,
     "poc_pct": 0.4,
     "kev": 2,
@@ -257,9 +257,9 @@
   },
   "vendor": {
    "headline": {
-    "cves": 1022,
+    "cves": 1027,
     "this_year": 2026,
-    "cves_this_year": 897,
+    "cves_this_year": 902,
     "finders": 17,
     "first_month": "2025-03"
    },
@@ -374,22 +374,22 @@
     },
     {
      "month": "2026-12",
-     "vendor": 142,
-     "total": 142
+     "vendor": 147,
+     "total": 147
     }
    ],
    "severity": {
     "critical": 60,
     "high": 340,
-    "medium": 584,
-    "low": 38,
+    "medium": 587,
+    "low": 40,
     "unscored": 0
    },
    "funnel": {
-    "credited": 1022,
-    "scored": 1022,
+    "credited": 1027,
+    "scored": 1027,
     "high_or_critical": 400,
-    "high_or_critical_pct": 39.1,
+    "high_or_critical_pct": 38.9,
     "poc": 19,
     "poc_pct": 1.9,
     "kev": 3,
@@ -404,33 +404,33 @@
  },
  "baseline": {
   "from_month": "2024-10",
-  "credited": 77764,
-  "scored": 77622,
-  "high_or_critical": 32774,
-  "high_or_critical_pct": 42.1,
+  "credited": 78276,
+  "scored": 78203,
+  "high_or_critical": 33021,
+  "high_or_critical_pct": 42.2,
   "poc": 1065,
   "poc_pct": 1.4,
   "kev": 107,
   "kev_pct": 0.1,
   "severity": {
-   "critical": 7348,
-   "high": 25426,
-   "medium": 42188,
-   "low": 2660,
-   "unscored": 142
+   "critical": 7401,
+   "high": 25620,
+   "medium": 42499,
+   "low": 2683,
+   "unscored": 73
   }
  },
  "profile": {
   "llm": {
    "n": 561,
-   "median_cvss": 7.6,
+   "median_cvss": 7.7,
    "median_epss_pctile": 35.4,
    "epss_scored": 561,
    "recent_days": 90,
-   "recent_pct": 67.4,
+   "recent_pct": 66.8,
    "poc_pct": 0.4,
    "kev_pct": 0.4,
-   "memory_pct": 40.8,
+   "memory_pct": 42.4,
    "cna_scored_pct": 48.1,
    "top_cwe": {
     "cwe": "CWE-416",
@@ -439,12 +439,12 @@
    }
   },
   "vendor": {
-   "n": 1022,
+   "n": 1027,
    "median_cvss": 6.5,
    "median_epss_pctile": 29.4,
    "epss_scored": 1022,
    "recent_days": 90,
-   "recent_pct": 52.1,
+   "recent_pct": 52.2,
    "poc_pct": 1.9,
    "kev_pct": 0.3,
    "memory_pct": 36.5,
@@ -456,10 +456,10 @@
    }
   },
   "baseline": {
-   "n": 77764,
+   "n": 78276,
    "median_cvss": 6.9,
    "median_epss_pctile": 28.9,
-   "epss_scored": 77764,
+   "epss_scored": 77930,
    "recent_days": 90,
    "recent_pct": 31.8,
    "poc_pct": 1.4,
@@ -468,7 +468,7 @@
    "cna_scored_pct": 90.3,
    "top_cwe": {
     "cwe": "CWE-79",
-    "n": 14386,
+    "n": 14477,
     "pct": 18.5
    }
   }
@@ -479,15 +479,15 @@
     "key": "memory",
     "label": "Memory safety",
     "llm": {
-     "n": 229,
-     "pct": 40.8
+     "n": 238,
+     "pct": 42.4
     },
     "vendor": {
-     "n": 373,
+     "n": 375,
      "pct": 36.5
     },
     "baseline": {
-     "n": 7473,
+     "n": 7529,
      "pct": 9.6
     }
    },
@@ -500,10 +500,10 @@
     },
     "vendor": {
      "n": 184,
-     "pct": 18.0
+     "pct": 17.9
     },
     "baseline": {
-     "n": 26861,
+     "n": 27042,
      "pct": 34.5
     }
    },
@@ -515,12 +515,12 @@
      "pct": 12.8
     },
     "vendor": {
-     "n": 104,
+     "n": 105,
      "pct": 10.2
     },
     "baseline": {
-     "n": 20635,
-     "pct": 26.5
+     "n": 20798,
+     "pct": 26.6
     }
    },
    {
@@ -535,7 +535,7 @@
      "pct": 7.9
     },
     "baseline": {
-     "n": 6860,
+     "n": 6905,
      "pct": 8.8
     }
    },
@@ -551,7 +551,7 @@
      "pct": 3.0
     },
     "baseline": {
-     "n": 1574,
+     "n": 1589,
      "pct": 2.0
     }
    },
@@ -563,11 +563,11 @@
      "pct": 12.1
     },
     "vendor": {
-     "n": 133,
-     "pct": 13.0
+     "n": 135,
+     "pct": 13.1
     },
     "baseline": {
-     "n": 5381,
+     "n": 5414,
      "pct": 6.9
     }
    },
@@ -575,15 +575,15 @@
     "key": "other",
     "label": "Other CWE",
     "llm": {
-     "n": 98,
-     "pct": 17.5
+     "n": 100,
+     "pct": 17.8
     },
     "vendor": {
      "n": 114,
-     "pct": 11.2
+     "pct": 11.1
     },
     "baseline": {
-     "n": 8015,
+     "n": 8099,
      "pct": 10.3
     }
    },
@@ -591,16 +591,16 @@
     "key": "none",
     "label": "No CWE listed",
     "llm": {
-     "n": 11,
-     "pct": 2.0
+     "n": 0,
+     "pct": 0.0
     },
     "vendor": {
      "n": 2,
      "pct": 0.2
     },
     "baseline": {
-     "n": 965,
-     "pct": 1.2
+     "n": 900,
+     "pct": 1.1
     }
    }
   ]
@@ -666,21 +666,21 @@
    ]
   },
   "vendor": {
-   "cves": 1022,
-   "named": 1022,
-   "distinct": 216,
+   "cves": 1027,
+   "named": 1027,
+   "distinct": 217,
    "top_share_n": 5,
    "top_share_pct": 43.1,
    "projects": [
     {
      "label": "FFmpeg",
      "n": 221,
-     "pct": 21.6
+     "pct": 21.5
     },
     {
      "label": "Red Hat Enterprise Linux 10",
-     "n": 133,
-     "pct": 13.0
+     "n": 136,
+     "pct": 13.2
     },
     {
      "label": "curl",
@@ -700,7 +700,7 @@
     {
      "label": "Apache Software Foundation / Apache HTTP Server",
      "n": 20,
-     "pct": 2.0
+     "pct": 1.9
     },
     {
      "label": "OpenClaw",
@@ -771,13 +771,13 @@
   {
    "year": 2025,
    "published": 48150,
-   "with_credits": 22712,
+   "with_credits": 22713,
    "pct": 47.2
   },
   {
    "year": 2026,
-   "published": 118243,
-   "with_credits": 52702,
+   "published": 119321,
+   "with_credits": 53215,
    "pct": 44.6
   }
  ],
@@ -787,16 +787,16 @@
    "label": "AISLE",
    "group": "vendor",
    "kind": "vendor",
-   "cves": 640,
-   "counted": 640,
-   "system": 105,
-   "org": 535,
+   "cves": 644,
+   "counted": 644,
+   "system": 108,
+   "org": 536,
    "fix": 0,
    "severity": {
     "critical": 27,
     "high": 225,
-    "medium": 355,
-    "low": 33,
+    "medium": 357,
+    "low": 35,
     "unscored": 0
    },
    "poc": 0,
@@ -810,11 +810,11 @@
     },
     {
      "cna": "redhat",
-     "n": 152
+     "n": 155
     },
     {
      "cna": "AISLE",
-     "n": 120
+     "n": 121
     }
    ]
   },
@@ -823,17 +823,17 @@
    "label": "Anthropic (Claude)",
    "group": "anthropic",
    "kind": "llm",
-   "cves": 724,
+   "cves": 725,
    "counted": 405,
    "system": 405,
-   "org": 144,
+   "org": 145,
    "fix": 175,
    "severity": {
     "critical": 57,
     "high": 182,
-    "medium": 148,
+    "medium": 149,
     "low": 6,
-    "unscored": 12
+    "unscored": 11
    },
    "poc": 1,
    "kev": 1,
@@ -891,17 +891,17 @@
    "label": "OpenAI (Codex / GPT)",
    "group": "openai",
    "kind": "llm",
-   "cves": 291,
+   "cves": 293,
    "counted": 125,
    "system": 125,
-   "org": 165,
+   "org": 167,
    "fix": 1,
    "severity": {
-    "critical": 9,
-    "high": 85,
-    "medium": 20,
+    "critical": 10,
+    "high": 93,
+    "medium": 22,
     "low": 0,
-    "unscored": 11
+    "unscored": 0
    },
    "poc": 0,
    "kev": 1,
@@ -1023,22 +1023,22 @@
    "label": "depthfirst",
    "group": "vendor",
    "kind": "vendor",
-   "cves": 22,
-   "counted": 22,
+   "cves": 23,
+   "counted": 23,
    "system": 0,
-   "org": 22,
+   "org": 23,
    "fix": 0,
    "severity": {
     "critical": 5,
     "high": 9,
-    "medium": 6,
+    "medium": 7,
     "low": 2,
     "unscored": 0
    },
    "poc": 0,
    "kev": 0,
    "first_month": "2026-05",
-   "last_month": "2026-11",
+   "last_month": "2026-12",
    "top_cnas": [
     {
      "cna": "apache",
@@ -1046,7 +1046,7 @@
     },
     {
      "cna": "VulnCheck",
-     "n": 6
+     "n": 7
     },
     {
      "cna": "f5",
@@ -1595,7 +1595,7 @@
    "live": true,
    "source": "https://aisle.com/cve-discoveries",
    "note": "",
-   "credited": 640
+   "credited": 644
   },
   {
    "finder": "zeropath",
@@ -1623,7 +1623,7 @@
    "live": false,
    "source": "https://depthfirst.com/research/21-zero-days-in-ffmpeg",
    "note": "",
-   "credited": 22
+   "credited": 23
   }
  ]
 }

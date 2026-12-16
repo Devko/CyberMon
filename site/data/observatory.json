@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-15T22:07:59Z",
+ "generated_at": "2026-12-16T03:57:12Z",
  "base_date": "2021-12-23",
- "last_observed": "2026-12-15",
+ "last_observed": "2026-12-16",
  "missed_nights": [
   "2026-08-02",
   "2026-08-28",
@@ -61,7 +61,7 @@
   },
   "rescore": {
    "first_observed": "2026-07-15",
-   "events": 6320
+   "events": 6322
   },
   "epss": {
    "first_observed": "2026-07-18",
@@ -115,13 +115,13 @@
   "kev_due": 22,
   "kev_field": 785,
   "kev_text": 1817,
-  "rescore": 239,
+  "rescore": 240,
   "version_shift": 37,
   "first_score": 6037,
-  "score_removed": 7,
+  "score_removed": 8,
   "epss_move": 118
  },
- "cves": 8193,
+ "cves": 8195,
  "events": [
   "26|CVE-2013-3900|0||1",
   "26|CVE-2015-7450|0||1",
@@ -11041,6 +11041,8 @@
   "1818|CVE-2025-54309|2|Unknown->Known|0",
   "1818|CVE-2026-130134|6|v3.1 9.8->v3.1 7.8 (microsoft)|0",
   "1818|CVE-2026-150496|6|v3.1 8.8->v3.1 9.9 (redhat)|0",
-  "1818|CVE-2019-14241|10|0.07397->0.70240|0"
+  "1818|CVE-2019-14241|10|0.07397->0.70240|0",
+  "1819|CVE-2026-92882|6|v4.0 2.3->v4.0 5.3 (Checkmk)|0",
+  "1819|CVE-2026-79062|9|v3.1 6.4->none (mitre)|0"
  ]
 }

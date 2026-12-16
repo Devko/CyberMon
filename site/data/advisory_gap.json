@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T22:07:59Z",
- "as_of": "2026-12-15",
+ "generated_at": "2026-12-16T03:57:12Z",
+ "as_of": "2026-12-16",
  "ecosystems_read": [
   "GitHub Actions",
   "Go",
@@ -16,13 +16,13 @@
   "npm"
  ],
  "young_days": 90,
- "young_since": "2026-09-16",
+ "young_since": "2026-09-17",
  "min_n": 50,
  "catalog": {
-  "advisories": 37307,
+  "advisories": 37308,
   "with_cve": 34395,
-  "without_cve": 2912,
-  "without_cve_young": 142,
+  "without_cve": 2913,
+  "without_cve_young": 143,
   "without_cve_pct": 7.8,
   "withdrawn_excluded": 1334,
   "not_reviewed": 0,
@@ -114,10 +114,10 @@
   },
   {
    "year": 2026,
-   "total": 12647,
+   "total": 12648,
    "with_cve": 11924,
-   "without_cve": 723,
-   "without_cve_young": 142,
+   "without_cve": 724,
+   "without_cve_young": 143,
    "without_cve_pct": 5.7,
    "partial": true
   }
@@ -485,11 +485,11 @@
   },
   {
    "ecosystem": "Go",
-   "total": 5083,
+   "total": 5084,
    "with_cve": 4725,
-   "without_cve": 358,
-   "without_cve_young": 26,
-   "without_cve_pct": 7.0,
+   "without_cve": 359,
+   "without_cve_young": 27,
+   "without_cve_pct": 7.1,
    "years": [
     {
      "year": 2017,
@@ -565,11 +565,11 @@
     },
     {
      "year": 2026,
-     "total": 2331,
+     "total": 2332,
      "with_cve": 2195,
-     "without_cve": 136,
-     "without_cve_young": 26,
-     "without_cve_pct": 5.8
+     "without_cve": 137,
+     "without_cve_young": 27,
+     "without_cve_pct": 5.9
     }
    ]
   },
@@ -1222,7 +1222,7 @@
   {
    "level": "MODERATE",
    "with_cve": 15115,
-   "without_cve": 1044,
+   "without_cve": 1045,
    "with_cve_pct": 43.9,
    "without_cve_pct": 35.9
   },
@@ -1242,8 +1242,8 @@
   }
  ],
  "cve_lag": {
-  "n": 28580,
-  "later_30d": 242,
+  "n": 28581,
+  "later_30d": 243,
   "later_90d": 114,
   "later_365d": 32
  }

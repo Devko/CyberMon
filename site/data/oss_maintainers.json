@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:07:59Z",
+ "generated_at": "2026-12-16T03:57:12Z",
  "universe": {
   "edition": "2026-11",
   "rule_version": 1,
@@ -9,7 +9,7 @@
  },
  "observed": {
   "first": "2026-12-10",
-  "last": "2026-12-15",
+  "last": "2026-12-16",
   "refresh_days": 7,
   "max_age_days": 14
  },
@@ -132,11 +132,11 @@
       },
       {
        "label": "1\u20134",
-       "n": 72
+       "n": 73
       },
       {
        "label": "5\u20137",
-       "n": 29
+       "n": 28
       },
       {
        "label": "8\u201310",
@@ -309,11 +309,11 @@
       },
       {
        "label": "1\u20134",
-       "n": 54
+       "n": 55
       },
       {
        "label": "5\u20137",
-       "n": 54
+       "n": 53
       },
       {
        "label": "8\u201310",
@@ -626,7 +626,7 @@
    "scorecard": {
     "github_packages": 241,
     "repos": 226,
-    "scored": 176,
+    "scored": 175,
     "old_results": 8,
     "median_score": 4.0,
     "checks": {
@@ -637,7 +637,7 @@
       },
       {
        "label": "0",
-       "n": 73
+       "n": 72
       },
       {
        "label": "1\u20134",
@@ -663,7 +663,7 @@
       },
       {
        "label": "1\u20134",
-       "n": 89
+       "n": 88
       },
       {
        "label": "5\u20137",
@@ -681,7 +681,7 @@
       },
       {
        "label": "0",
-       "n": 95
+       "n": 94
       },
       {
        "label": "1\u20134",
@@ -699,7 +699,7 @@
      "Signed-Releases": [
       {
        "label": "inconclusive",
-       "n": 161
+       "n": 160
       },
       {
        "label": "0",

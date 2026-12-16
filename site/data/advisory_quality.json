@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:07:59Z",
+ "generated_at": "2026-12-16T03:57:12Z",
  "min_n": 500,
  "years": [
   {
@@ -169,7 +169,7 @@
    "pct_missing_cwe": 98.9,
    "missing_cvss": 6356,
    "pct_missing_cvss": 98.4,
-   "missing_affected": 6162,
+   "missing_affected": 6161,
    "pct_missing_affected": 95.4
   },
   {
@@ -264,10 +264,10 @@
   },
   {
    "year": 2026,
-   "n": 118243,
-   "missing_cwe": 10867,
-   "pct_missing_cwe": 9.2,
-   "missing_cvss": 7831,
+   "n": 119321,
+   "missing_cwe": 10760,
+   "pct_missing_cwe": 9.0,
+   "missing_cvss": 7855,
    "pct_missing_cvss": 6.6,
    "missing_affected": 3356,
    "pct_missing_affected": 2.8

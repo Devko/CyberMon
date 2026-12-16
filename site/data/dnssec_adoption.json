@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:07:59Z",
+ "generated_at": "2026-12-16T03:57:12Z",
  "window": "30_day",
  "world": {
   "cc": "XA",
@@ -2869,5 +2869,6 @@
     "n": 68
    }
   ]
- }
+ },
+ "stale": true
 }
