@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T03:57:12Z",
+ "generated_at": "2026-12-16T13:44:22Z",
  "as_of": "2026-12-16",
  "upstream": {
-  "generated_at": "2026-12-16T01:10:51+00:00",
+  "generated_at": "2026-12-16T11:02:57+00:00",
   "schema_version": "1.2.1"
  },
  "provisional_open_pct": 20.0,
@@ -11,9 +11,9 @@
  "catalog": {
   "products": 490,
   "categories": 9,
-  "lines": 9568,
+  "lines": 9569,
   "ended": 7057,
-  "scheduled": 1231,
+  "scheduled": 1232,
   "open": 728,
   "ended_undated": 552,
   "unreleased": 2,
@@ -383,12 +383,12 @@
   },
   {
    "year": 2026,
-   "lines": 1050,
+   "lines": 1051,
    "products": 331,
    "median_days": 544,
    "median_at_least": null,
    "ended": 346,
-   "scheduled": 416,
+   "scheduled": 417,
    "open": 288,
    "ended_undated": 0,
    "open_pct": 39.6,
@@ -402,14 +402,14 @@
  ],
  "phases": {
   "products": 169,
-  "lines": 3295,
+  "lines": 3296,
   "active_median_days": 548,
   "active_median_at_least": null,
   "security_median_days": 1094,
   "security_median_at_least": null,
-  "gap_lines": 2458,
+  "gap_lines": 2459,
   "gap_median_days": 273,
-  "zero_gap_lines": 636,
+  "zero_gap_lines": 637,
   "gap_unknown_lines": 837,
   "years": [
    {
@@ -535,7 +535,7 @@
    },
    {
     "year": 2026,
-    "lines": 354,
+    "lines": 355,
     "products": 110,
     "active_median_days": 371,
     "active_median_at_least": null,
@@ -648,14 +648,14 @@
   {
    "category": "server-app",
    "products": 177,
-   "lines": 3539,
+   "lines": 3540,
    "median_days": 542,
    "median_at_least": null,
    "open_pct": 11.7,
    "no_supported_line": 3,
    "newest_line_ended": 3,
    "ended": 2902,
-   "scheduled": 292,
+   "scheduled": 293,
    "open": 210,
    "ended_undated": 135
   },

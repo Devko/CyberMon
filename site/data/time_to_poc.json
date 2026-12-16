@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:57:12Z",
+ "generated_at": "2026-12-16T13:44:22Z",
  "hero": {
   "matched": {
    "dated_cves": 28164,
@@ -574,7 +574,7 @@
     "total": 14770,
     "with_poc": 168,
     "pct": 1.1,
-    "with_detection": 154
+    "with_detection": 155
    },
    {
     "bucket": "9.0-10.0",
@@ -608,11 +608,11 @@
    "disclosure_dated_cves": 3106
   },
   "nuclei": {
-   "templates": 4997,
-   "cves": 4997
+   "templates": 5006,
+   "cves": 5006
   },
   "exploit_cves": 28871,
-  "union_cves": 32900,
+  "union_cves": 32907,
   "dated_cves": 28164,
   "matched_in_corpus": 28825
  }

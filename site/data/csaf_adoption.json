@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-16T03:57:12Z",
+ "generated_at": "2026-12-16T13:44:22Z",
  "current_year": 2026,
  "lister": {
   "name": "CSAF Lister des Bundesamts f\u00fcr Sicherheit in der Informationstechnik",
   "url": "https://wid.cert-bund.de/.well-known/csaf-aggregator/aggregator.json",
-  "last_updated": "2026-12-16T04:00:43.916+00:00",
+  "last_updated": "2026-12-16T14:00:52.744+00:00",
   "listed": 15,
   "providers": 14,
   "publishers": 1
@@ -24,144 +24,144 @@
    "status": "measured",
    "detail": "",
    "measured_on": "2026-12-16",
-   "documents": 116355,
+   "documents": 180369,
    "undated": 0,
    "by_year": [
     {
      "year": 1999,
-     "n": 9
+     "n": 15
     },
     {
      "year": 2000,
-     "n": 97
+     "n": 98
     },
     {
      "year": 2001,
-     "n": 173
+     "n": 178
     },
     {
      "year": 2002,
-     "n": 320
+     "n": 325
     },
     {
      "year": 2003,
-     "n": 429
+     "n": 436
     },
     {
      "year": 2004,
-     "n": 506
+     "n": 555
     },
     {
      "year": 2005,
-     "n": 728
+     "n": 1081
     },
     {
      "year": 2006,
-     "n": 556
+     "n": 905
     },
     {
      "year": 2007,
-     "n": 947
+     "n": 1390
     },
     {
      "year": 2008,
-     "n": 1113
+     "n": 1558
     },
     {
      "year": 2009,
-     "n": 1237
+     "n": 1774
     },
     {
      "year": 2010,
-     "n": 1551
+     "n": 2399
     },
     {
      "year": 2011,
-     "n": 1601
+     "n": 2431
     },
     {
      "year": 2012,
-     "n": 1931
+     "n": 3008
     },
     {
      "year": 2013,
-     "n": 2476
+     "n": 3958
     },
     {
      "year": 2014,
-     "n": 2566
+     "n": 4078
     },
     {
      "year": 2015,
-     "n": 2909
+     "n": 4781
     },
     {
      "year": 2016,
-     "n": 3474
+     "n": 5826
     },
     {
      "year": 2017,
-     "n": 3959
+     "n": 6587
     },
     {
      "year": 2018,
-     "n": 3595
+     "n": 5860
     },
     {
      "year": 2019,
-     "n": 3767
+     "n": 5916
     },
     {
      "year": 2020,
-     "n": 4440
+     "n": 6673
     },
     {
      "year": 2021,
-     "n": 4981
+     "n": 7575
     },
     {
      "year": 2022,
-     "n": 6743
+     "n": 10837
     },
     {
      "year": 2023,
-     "n": 6758
+     "n": 10278
     },
     {
      "year": 2024,
-     "n": 8709
+     "n": 13453
     },
     {
      "year": 2025,
-     "n": 9349
+     "n": 14057
     },
     {
      "year": 2026,
-     "n": 41431
+     "n": 64337
     }
    ],
    "first_year": 1999,
    "last_year": 2026,
    "mix": {
-    "vex": 82376,
-    "advisory": 33979,
+    "vex": 146367,
+    "advisory": 34002,
     "other": 0,
     "unsampled": 0
    },
-   "sample_n": 60,
+   "sample_n": 90,
    "fields": {
-    "cvss": 95.7,
-    "cwe": 83.3,
+    "cvss": 96.0,
+    "cwe": 86.9,
     "product_tree": 100.0,
-    "remediation": 76.4
+    "remediation": 75.3
    },
    "sample_groups": {
     "vex": {
-     "n": 30,
-     "cvss": 29,
-     "cwe": 25,
-     "product_tree": 30,
-     "remediation": 20
+     "n": 60,
+     "cvss": 58,
+     "cwe": 53,
+     "product_tree": 60,
+     "remediation": 42
     },
     "advisory": {
      "n": 30,
@@ -180,7 +180,7 @@
    "status": "measured",
    "detail": "",
    "measured_on": "2026-12-16",
-   "documents": 15473,
+   "documents": 15520,
    "undated": 0,
    "by_year": [
     {
@@ -217,7 +217,7 @@
     },
     {
      "year": 2021,
-     "n": 408
+     "n": 409
     },
     {
      "year": 2022,
@@ -237,7 +237,7 @@
     },
     {
      "year": 2026,
-     "n": 5131
+     "n": 5177
     }
    ],
    "first_year": 2013,
@@ -245,7 +245,7 @@
    "mix": {
     "vex": 0,
     "advisory": 0,
-    "other": 15473,
+    "other": 15520,
     "unsampled": 0
    },
    "sample_n": 30,
@@ -385,7 +385,7 @@
    "status": "measured",
    "detail": "",
    "measured_on": "2026-12-16",
-   "documents": 894,
+   "documents": 897,
    "undated": 0,
    "by_year": [
     {
@@ -442,15 +442,15 @@
     },
     {
      "year": 2026,
-     "n": 134
+     "n": 137
     }
    ],
    "first_year": 2011,
    "last_year": 2026,
    "mix": {
     "vex": 0,
-    "advisory": 656,
-    "other": 238,
+    "advisory": 658,
+    "other": 239,
     "unsampled": 0
    },
    "sample_n": 30,
@@ -562,7 +562,7 @@
    "status": "measured",
    "detail": "",
    "measured_on": "2026-12-16",
-   "documents": 101,
+   "documents": 102,
    "undated": 0,
    "by_year": [
     {
@@ -575,14 +575,14 @@
     },
     {
      "year": 2026,
-     "n": 63
+     "n": 64
     }
    ],
    "first_year": 2024,
    "last_year": 2026,
    "mix": {
     "vex": 0,
-    "advisory": 101,
+    "advisory": 102,
     "other": 0,
     "unsampled": 0
    },
@@ -1050,142 +1050,142 @@
  "years": [
   {
    "year": 1999,
-   "n": 9,
+   "n": 15,
    "providers": 1
   },
   {
    "year": 2000,
-   "n": 97,
+   "n": 98,
    "providers": 1
   },
   {
    "year": 2001,
-   "n": 173,
+   "n": 178,
    "providers": 1
   },
   {
    "year": 2002,
-   "n": 320,
+   "n": 325,
    "providers": 1
   },
   {
    "year": 2003,
-   "n": 429,
+   "n": 436,
    "providers": 1
   },
   {
    "year": 2004,
-   "n": 506,
+   "n": 555,
    "providers": 1
   },
   {
    "year": 2005,
-   "n": 728,
+   "n": 1081,
    "providers": 1
   },
   {
    "year": 2006,
-   "n": 556,
+   "n": 905,
    "providers": 1
   },
   {
    "year": 2007,
-   "n": 947,
+   "n": 1390,
    "providers": 1
   },
   {
    "year": 2008,
-   "n": 1113,
+   "n": 1558,
    "providers": 1
   },
   {
    "year": 2009,
-   "n": 1237,
+   "n": 1774,
    "providers": 1
   },
   {
    "year": 2010,
-   "n": 1557,
+   "n": 2405,
    "providers": 2
   },
   {
    "year": 2011,
-   "n": 1648,
+   "n": 2478,
    "providers": 3
   },
   {
    "year": 2012,
-   "n": 2014,
+   "n": 3091,
    "providers": 3
   },
   {
    "year": 2013,
-   "n": 2581,
+   "n": 4063,
    "providers": 3
   },
   {
    "year": 2014,
-   "n": 2701,
+   "n": 4213,
    "providers": 3
   },
   {
    "year": 2015,
-   "n": 3099,
+   "n": 4971,
    "providers": 5
   },
   {
    "year": 2016,
-   "n": 3687,
+   "n": 6039,
    "providers": 4
   },
   {
    "year": 2017,
-   "n": 4278,
+   "n": 6906,
    "providers": 4
   },
   {
    "year": 2018,
-   "n": 3978,
+   "n": 6243,
    "providers": 5
   },
   {
    "year": 2019,
-   "n": 4237,
+   "n": 6386,
    "providers": 7
   },
   {
    "year": 2020,
-   "n": 5044,
+   "n": 7277,
    "providers": 7
   },
   {
    "year": 2021,
-   "n": 5968,
+   "n": 8563,
    "providers": 7
   },
   {
    "year": 2022,
-   "n": 8278,
+   "n": 12372,
    "providers": 9
   },
   {
    "year": 2023,
-   "n": 9936,
+   "n": 13456,
    "providers": 8
   },
   {
    "year": 2024,
-   "n": 12031,
+   "n": 16775,
    "providers": 12
   },
   {
    "year": 2025,
-   "n": 12886,
+   "n": 17594,
    "providers": 11
   },
   {
    "year": 2026,
-   "n": 47495,
+   "n": 70451,
    "providers": 13
   }
  ],
@@ -1194,22 +1194,22 @@
   "measured": 13,
   "carried": 0,
   "unmeasured": 2,
-  "documents": 137533,
+  "documents": 201598,
   "undated": 0,
   "mix": {
-   "vex": 82619,
-   "advisory": 39203,
-   "other": 15711,
+   "vex": 146610,
+   "advisory": 39229,
+   "other": 15759,
    "unsampled": 0
   },
-  "vex_pct": 60.1,
+  "vex_pct": 72.7,
   "top_name": "Red Hat Product Security",
-  "top_share_pct": 84.6,
+  "top_share_pct": 89.5,
   "vex_top_name": "Red Hat Product Security",
-  "vex_top_share_pct": 99.7,
+  "vex_top_share_pct": 99.8,
   "providers_with_vex": 6,
   "sampled_providers": 13,
-  "sample_n": 376,
+  "sample_n": 406,
   "fields": {
    "cvss": {
     "nearly_all": 10,
@@ -1230,11 +1230,11 @@
   },
   "by_group": {
    "vex": {
-    "n": 131,
-    "cvss": 74.8,
-    "cwe": 71.0,
+    "n": 161,
+    "cvss": 78.9,
+    "cwe": 75.2,
     "product_tree": 100.0,
-    "remediation": 71.8
+    "remediation": 72.0
    },
    "advisory": {
     "n": 207,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:57:12Z",
+ "generated_at": "2026-12-16T13:44:22Z",
  "kinds": {
   "llm": {
    "headline": {
@@ -408,7 +408,7 @@
   "scored": 78203,
   "high_or_critical": 33021,
   "high_or_critical_pct": 42.2,
-  "poc": 1065,
+  "poc": 1068,
   "poc_pct": 1.4,
   "kev": 107,
   "kev_pct": 0.1,
@@ -424,7 +424,7 @@
   "llm": {
    "n": 561,
    "median_cvss": 7.7,
-   "median_epss_pctile": 35.4,
+   "median_epss_pctile": 35.8,
    "epss_scored": 561,
    "recent_days": 90,
    "recent_pct": 66.8,
@@ -442,7 +442,7 @@
    "n": 1027,
    "median_cvss": 6.5,
    "median_epss_pctile": 29.4,
-   "epss_scored": 1022,
+   "epss_scored": 1027,
    "recent_days": 90,
    "recent_pct": 52.2,
    "poc_pct": 1.9,
@@ -458,8 +458,8 @@
   "baseline": {
    "n": 78276,
    "median_cvss": 6.9,
-   "median_epss_pctile": 28.9,
-   "epss_scored": 77930,
+   "median_epss_pctile": 29.1,
+   "epss_scored": 78276,
    "recent_days": 90,
    "recent_pct": 31.8,
    "poc_pct": 1.4,

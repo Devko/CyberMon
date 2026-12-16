@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:57:12Z",
+ "generated_at": "2026-12-16T13:44:22Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -295,10 +295,10 @@
   "poc_pct": 0.7,
   "poc_baseline_pct": 1.5,
   "poc_expected": 73.9,
-  "nuclei": 137,
+  "nuclei": 138,
   "nuclei_pct": 2.8,
   "nuclei_baseline_pct": 0.9,
-  "nuclei_expected": 41.5,
+  "nuclei_expected": 41.6,
   "kev_cves": [
    {
     "cve": "CVE-2025-3248",
