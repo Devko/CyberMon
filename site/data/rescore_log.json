@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:44:22Z",
+ "generated_at": "2026-12-17T08:52:31Z",
  "weeks": [
   {
    "week": "2026-W29",
@@ -179,8 +179,8 @@
   },
   {
    "week": "2026-W51",
-   "rescore_up": 2,
-   "rescore_down": 1,
+   "rescore_up": 4,
+   "rescore_down": 3,
    "first_score": 0,
    "version_shift": 0,
    "score_removed": 1
@@ -188,9 +188,9 @@
  ],
  "magnitude": {
   "min_n": 30,
-  "n": 240,
-  "up": 125,
-  "down": 115,
+  "n": 244,
+  "up": 127,
+  "down": 117,
   "buckets": [
    {
     "bucket": "<=-4.0",
@@ -198,15 +198,15 @@
    },
    {
     "bucket": "-3.9..-2.0",
-    "n": 20
+    "n": 21
    },
    {
     "bucket": "-1.9..-0.1",
-    "n": 89
+    "n": 90
    },
    {
     "bucket": "+0.1..+1.9",
-    "n": 80
+    "n": 82
    },
    {
     "bucket": "+2.0..+3.9",
@@ -285,15 +285,15 @@
   ]
  },
  "catalog": {
-  "state_size": 428198,
-  "corpus_release": "cve_2026-12-16_1300Z",
+  "state_size": 429239,
+  "corpus_release": "cve_2026-12-17_0800Z",
   "totals": {
-   "rescore": 240,
+   "rescore": 244,
    "version_shift": 37,
    "first_score": 6037,
    "score_removed": 8
   },
-  "events_total": 6322,
+  "events_total": 6326,
   "first_observed": "2026-07-15"
  }
 }

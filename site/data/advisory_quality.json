@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:44:22Z",
+ "generated_at": "2026-12-17T08:52:31Z",
  "min_n": 500,
  "years": [
   {
@@ -264,11 +264,11 @@
   },
   {
    "year": 2026,
-   "n": 119321,
-   "missing_cwe": 10760,
-   "pct_missing_cwe": 9.0,
-   "missing_cvss": 7855,
-   "pct_missing_cvss": 6.6,
+   "n": 120362,
+   "missing_cwe": 11002,
+   "pct_missing_cwe": 9.1,
+   "missing_cvss": 7821,
+   "pct_missing_cvss": 6.5,
    "missing_affected": 3356,
    "pct_missing_affected": 2.8
   }

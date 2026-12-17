@@ -1,37 +1,37 @@
 {
- "generated_at": "2026-12-16T13:44:22Z",
+ "generated_at": "2026-12-17T08:52:31Z",
  "current": {
   "statuses": [
    {
     "status": "Modified",
-    "n": 246019
+    "n": 246013
    },
    {
     "status": "Analyzed",
-    "n": 84239
+    "n": 84374
    },
    {
     "status": "Deferred",
-    "n": 71378
+    "n": 71463
    },
    {
     "status": "Rejected",
-    "n": 19535
+    "n": 19543
    },
    {
     "status": "Awaiting Analysis",
-    "n": 15923
+    "n": 15958
    },
    {
     "status": "Received",
-    "n": 10068
+    "n": 10610
    },
    {
     "status": "Undergoing Analysis",
-    "n": 858
+    "n": 824
    }
   ],
-  "backlog_total": 26849
+  "backlog_total": 27392
  },
  "history": [
   {
@@ -753,6 +753,11 @@
    "date": "2026-12-16",
    "backlog_total": 26849,
    "awaiting_analysis": 15923
+  },
+  {
+   "date": "2026-12-17",
+   "backlog_total": 27392,
+   "awaiting_analysis": 15958
   }
  ]
 }

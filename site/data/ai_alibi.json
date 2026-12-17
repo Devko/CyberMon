@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:44:22Z",
+ "generated_at": "2026-12-17T08:52:31Z",
  "eras": [
   {
    "id": "chatgpt",
@@ -194,8 +194,8 @@
      },
      {
       "year": 2003,
-      "value": -12.5,
-      "n": 380,
+      "value": -14.0,
+      "n": 381,
       "provisional": false
      },
      {
@@ -273,7 +273,7 @@
      {
       "year": 2016,
       "value": 0.0,
-      "n": 458,
+      "n": 459,
       "provisional": false
      },
      {
@@ -364,8 +364,8 @@
      },
      {
       "year": 2003,
-      "value": 94.7,
-      "n": 380,
+      "value": 94.8,
+      "n": 381,
       "provisional": false
      },
      {
@@ -442,8 +442,8 @@
      },
      {
       "year": 2016,
-      "value": 71.4,
-      "n": 458,
+      "value": 71.5,
+      "n": 459,
       "provisional": false
      },
      {
@@ -534,8 +534,8 @@
      },
      {
       "year": 2003,
-      "value": 90.5,
-      "n": 380,
+      "value": 90.6,
+      "n": 381,
       "provisional": false
      },
      {
@@ -612,8 +612,8 @@
      },
      {
       "year": 2016,
-      "value": 48.7,
-      "n": 458,
+      "value": 48.8,
+      "n": 459,
       "provisional": false
      },
      {
@@ -680,7 +680,7 @@
   "unit": "days",
   "faster": "down",
   "horizon_days": 90,
-  "observed_through": "2026-09-17",
+  "observed_through": "2026-09-18",
   "first_year": 2000,
   "last_year": 2026,
   "years": [
@@ -705,7 +705,7 @@
    {
     "year": 2003,
     "value": -3.0,
-    "n": 221,
+    "n": 220,
     "provisional": false
    },
    {
@@ -783,7 +783,7 @@
    {
     "year": 2016,
     "value": -1.0,
-    "n": 383,
+    "n": 384,
     "provisional": false
    },
    {
@@ -866,7 +866,7 @@
       "early": {
        "value": -32.9,
        "years": 5,
-       "n": 1094
+       "n": 1093
       },
       "pre": {
        "value": 0.4,
@@ -890,7 +890,7 @@
       "early": {
        "value": -32.9,
        "years": 5,
-       "n": 1094
+       "n": 1093
       },
       "pre": {
        "value": 1.4,
@@ -914,7 +914,7 @@
       "early": {
        "value": -32.9,
        "years": 5,
-       "n": 1094
+       "n": 1093
       },
       "pre": {
        "value": 6.1,
@@ -945,9 +945,9 @@
       "cut_year": 2021,
       "post_start_year": 2023,
       "early": {
-       "value": -212.3,
+       "value": -212.6,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
        "value": -0.2,
@@ -969,9 +969,9 @@
       "cut_year": 2022,
       "post_start_year": 2024,
       "early": {
-       "value": -212.3,
+       "value": -212.6,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
        "value": 1.4,
@@ -993,9 +993,9 @@
       "cut_year": 2024,
       "post_start_year": 2026,
       "early": {
-       "value": -212.3,
+       "value": -212.6,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
        "value": 31.7,
@@ -1028,7 +1028,7 @@
       "early": {
        "value": 96.6,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
        "value": 74.1,
@@ -1052,7 +1052,7 @@
       "early": {
        "value": 96.6,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
        "value": 68.5,
@@ -1076,7 +1076,7 @@
       "early": {
        "value": 96.6,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
        "value": 50.0,
@@ -1109,7 +1109,7 @@
       "early": {
        "value": 95.7,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
        "value": 47.1,
@@ -1133,7 +1133,7 @@
       "early": {
        "value": 95.7,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
        "value": 44.4,
@@ -1157,7 +1157,7 @@
       "early": {
        "value": 95.7,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
        "value": 33.1,

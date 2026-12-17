@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:44:22Z",
+ "generated_at": "2026-12-17T08:52:31Z",
  "min_n": 10,
  "min_vendor_entries": 5,
  "years": [
@@ -35,61 +35,61 @@
   },
   {
    "year": 2026,
-   "total": 344,
-   "security": 59,
+   "total": 366,
+   "security": 63,
    "pct_security": 17.2
   }
  ],
  "vendors": [
   {
    "vendor": "Microsoft",
-   "entries": 395,
-   "dated_entries": 395,
+   "entries": 396,
+   "dated_entries": 396,
    "security_entries": 7,
    "pct_security": 1.8,
    "first_added": "2021-11-03",
-   "last_added": "2026-12-10",
+   "last_added": "2026-12-16",
    "median_gap_days": 0.0
   },
   {
    "vendor": "Cisco",
-   "entries": 105,
-   "dated_entries": 105,
-   "security_entries": 24,
-   "pct_security": 22.9,
+   "entries": 106,
+   "dated_entries": 106,
+   "security_entries": 25,
+   "pct_security": 23.6,
    "first_added": "2021-11-03",
-   "last_added": "2026-12-09",
+   "last_added": "2026-12-16",
    "median_gap_days": 0.0
   },
   {
    "vendor": "Apple",
-   "entries": 96,
-   "dated_entries": 96,
+   "entries": 98,
+   "dated_entries": 98,
    "security_entries": 0,
    "pct_security": 0.0,
    "first_added": "2021-11-03",
-   "last_added": "2026-11-04",
+   "last_added": "2026-12-16",
    "median_gap_days": 0.0
   },
   {
    "vendor": "Adobe",
-   "entries": 83,
-   "dated_entries": 83,
+   "entries": 84,
+   "dated_entries": 84,
    "security_entries": 0,
    "pct_security": 0.0,
    "first_added": "2021-11-03",
-   "last_added": "2026-10-27",
+   "last_added": "2026-12-16",
    "median_gap_days": 0.0
   },
   {
    "vendor": "Google",
-   "entries": 77,
-   "dated_entries": 77,
+   "entries": 78,
+   "dated_entries": 78,
    "security_entries": 0,
    "pct_security": 0.0,
    "first_added": "2021-11-03",
-   "last_added": "2026-11-10",
-   "median_gap_days": 7.5
+   "last_added": "2026-12-16",
+   "median_gap_days": 8.0
   },
   {
    "vendor": "Oracle",
@@ -103,12 +103,12 @@
   },
   {
    "vendor": "Apache",
-   "entries": 43,
-   "dated_entries": 43,
+   "entries": 45,
+   "dated_entries": 45,
    "security_entries": 0,
    "pct_security": 0.0,
    "first_added": "2021-11-03",
-   "last_added": "2026-11-20",
+   "last_added": "2026-12-16",
    "median_gap_days": 20.0
   },
   {
@@ -123,12 +123,12 @@
   },
   {
    "vendor": "Fortinet",
-   "entries": 33,
-   "dated_entries": 33,
-   "security_entries": 33,
+   "entries": 34,
+   "dated_entries": 34,
+   "security_entries": 34,
    "pct_security": 100.0,
    "first_added": "2021-11-03",
-   "last_added": "2026-12-10",
+   "last_added": "2026-12-16",
    "median_gap_days": 42.0
   },
   {
@@ -212,6 +212,16 @@
    "median_gap_days": 46.0
   },
   {
+   "vendor": "SAP",
+   "entries": 16,
+   "dated_entries": 16,
+   "security_entries": 0,
+   "pct_security": 0.0,
+   "first_added": "2021-11-03",
+   "last_added": "2026-12-16",
+   "median_gap_days": 16.0
+  },
+  {
    "vendor": "Samsung",
    "entries": 15,
    "dated_entries": 15,
@@ -220,16 +230,6 @@
    "first_added": "2022-11-08",
    "last_added": "2026-04-24",
    "median_gap_days": 19.5
-  },
-  {
-   "vendor": "SAP",
-   "entries": 15,
-   "dated_entries": 15,
-   "security_entries": 0,
-   "pct_security": 0.0,
-   "first_added": "2021-11-03",
-   "last_added": "2026-11-20",
-   "median_gap_days": 8.0
   },
   {
    "vendor": "Atlassian",
@@ -242,6 +242,16 @@
    "median_gap_days": 63.0
   },
   {
+   "vendor": "Zyxel",
+   "entries": 14,
+   "dated_entries": 14,
+   "security_entries": 6,
+   "pct_security": 42.9,
+   "first_added": "2021-11-03",
+   "last_added": "2026-12-16",
+   "median_gap_days": 52.0
+  },
+  {
    "vendor": "Mozilla",
    "entries": 13,
    "dated_entries": 13,
@@ -250,16 +260,6 @@
    "first_added": "2021-11-03",
    "last_added": "2025-10-06",
    "median_gap_days": 12.5
-  },
-  {
-   "vendor": "Zyxel",
-   "entries": 13,
-   "dated_entries": 13,
-   "security_entries": 5,
-   "pct_security": 38.5,
-   "first_added": "2021-11-03",
-   "last_added": "2026-09-21",
-   "median_gap_days": 48.5
   },
   {
    "vendor": "Mitel",
@@ -292,6 +292,16 @@
    "median_gap_days": 0.0
   },
   {
+   "vendor": "F5",
+   "entries": 11,
+   "dated_entries": 11,
+   "security_entries": 11,
+   "pct_security": 100.0,
+   "first_added": "2021-11-03",
+   "last_added": "2026-12-16",
+   "median_gap_days": 77.0
+  },
+  {
    "vendor": "QNAP",
    "entries": 11,
    "dated_entries": 11,
@@ -320,16 +330,6 @@
    "first_added": "2021-11-03",
    "last_added": "2026-06-05",
    "median_gap_days": 45.0
-  },
-  {
-   "vendor": "F5",
-   "entries": 10,
-   "dated_entries": 10,
-   "security_entries": 10,
-   "pct_security": 100.0,
-   "first_added": "2021-11-03",
-   "last_added": "2026-12-09",
-   "median_gap_days": 78.0
   },
   {
    "vendor": "Arm",
@@ -492,6 +492,16 @@
    "median_gap_days": 78.0
   },
   {
+   "vendor": "Veeam",
+   "entries": 6,
+   "dated_entries": 6,
+   "security_entries": 0,
+   "pct_security": 0.0,
+   "first_added": "2022-12-13",
+   "last_added": "2026-12-16",
+   "median_gap_days": 252.0
+  },
+  {
    "vendor": "DrayTek",
    "entries": 5,
    "dated_entries": 5,
@@ -594,20 +604,20 @@
  ],
  "ransomware": {
   "security": {
-   "total": 229,
+   "total": 233,
    "known": 79,
-   "pct_known": 34.5
+   "pct_known": 33.9
   },
   "other": {
-   "total": 1599,
+   "total": 1617,
    "known": 287,
-   "pct_known": 17.9
+   "pct_known": 17.7
   }
  },
  "catalog": {
-  "total": 1828,
-  "security": 229,
-  "pct_security": 12.5,
+  "total": 1850,
+  "security": 233,
+  "pct_security": 12.6,
   "classifier_version": 2,
   "classifier_rules": 35
  }

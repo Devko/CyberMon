@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:44:22Z",
+ "generated_at": "2026-12-17T08:52:31Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -159,14 +159,14 @@
   },
   {
    "year": 2026,
-   "published": 119321,
-   "named": 115832,
-   "ai": 3637,
+   "published": 120362,
+   "named": 116862,
+   "ai": 3640,
    "by_category": {
-    "frameworks": 261,
-    "serving": 447,
+    "frameworks": 262,
+    "serving": 448,
     "platforms": 213,
-    "apps": 2716
+    "apps": 2717
    },
    "top_product": {
     "label": "OpenClaw",
@@ -185,7 +185,7 @@
    },
    {
     "year": 2024,
-    "pct": 9.2
+    "pct": 9.1
    },
    {
     "year": 2025,
@@ -198,10 +198,10 @@
   ]
  },
  "cwe": {
-  "n": 4862,
+  "n": 4865,
   "no_cwe": 8,
   "no_cwe_pct": 0.2,
-  "baseline_no_cwe_pct": 10.3,
+  "baseline_no_cwe_pct": 10.4,
   "top": [
    {
     "cwe": "CWE-918",
@@ -220,8 +220,8 @@
    {
     "cwe": "CWE-502",
     "name": "Deserialization of untrusted data",
-    "n": 245,
-    "pct": 5.0,
+    "n": 246,
+    "pct": 5.1,
     "baseline_pct": 1.2
    },
    {
@@ -234,7 +234,7 @@
    {
     "cwe": "CWE-863",
     "name": "Incorrect authorization",
-    "n": 219,
+    "n": 220,
     "pct": 4.5,
     "baseline_pct": 2.0
    },
@@ -274,7 +274,7 @@
     "baseline_pct": 1.5
    }
   ],
-  "top_share_pct": 47.3,
+  "top_share_pct": 47.4,
   "ai_specific": {
    "ids": [
     "CWE-1039",
@@ -285,20 +285,20 @@
   }
  },
  "exploited": {
-  "n": 4862,
-  "baseline_n": 231380,
+  "n": 4865,
+  "baseline_n": 232418,
   "kev": 12,
   "kev_pct": 0.2,
   "kev_baseline_pct": 0.3,
-  "kev_expected": 13.1,
+  "kev_expected": 13.4,
   "poc": 32,
   "poc_pct": 0.7,
   "poc_baseline_pct": 1.5,
-  "poc_expected": 73.9,
+  "poc_expected": 73.5,
   "nuclei": 138,
   "nuclei_pct": 2.8,
   "nuclei_baseline_pct": 0.9,
-  "nuclei_expected": 41.6,
+  "nuclei_expected": 41.5,
   "kev_cves": [
    {
     "cve": "CVE-2025-3248",
@@ -415,13 +415,13 @@
    "key": "vllm",
    "label": "vLLM",
    "category": "serving",
-   "n": 150,
-   "all_years": 150,
+   "n": 151,
+   "all_years": 151,
    "first_year": 2025,
    "kev": 0,
    "poc": 0,
    "top_cna": "GitHub_M",
-   "top_cna_pct": 47.3
+   "top_cna_pct": 47.0
   },
   {
    "key": "flowise",
@@ -534,7 +534,7 @@
  ],
  "product_count": 152,
  "cnas": {
-  "n": 4862,
+  "n": 4865,
   "cna_count": 42,
   "top": [
    {
@@ -544,7 +544,7 @@
    },
    {
     "cna": "VulnCheck",
-    "n": 1227,
+    "n": 1228,
     "pct": 25.2
    },
    {
@@ -554,7 +554,7 @@
    },
    {
     "cna": "VulDB",
-    "n": 505,
+    "n": 507,
     "pct": 10.4
    },
    {
@@ -570,7 +570,7 @@
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3637,
+  "current_ai": 3640,
   "current_share_pct": 3.0,
   "lead_label": "OpenClaw",
   "lead_n": 679,

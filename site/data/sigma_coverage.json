@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T13:44:22Z",
- "as_of": "2026-12-16",
+ "generated_at": "2026-12-17T08:52:31Z",
+ "as_of": "2026-12-17",
  "source": {
   "commit": "f4a212d3de9f708b25982eac20488578be00dc20",
   "commit_date": "2026-12-15"
@@ -536,7 +536,7 @@
  "lag": {
   "follow_up_days": 730,
   "debut_after": "1.0",
-  "debut_through": "2024-12-16",
+  "debut_through": "2024-12-17",
   "n": 124,
   "before_debut": 50,
   "within_year": 16,
@@ -554,7 +554,7 @@
    "within_year": 5,
    "later": 7,
    "none": 1,
-   "min_follow_up_days": 2976,
+   "min_follow_up_days": 2977,
    "full_year": true
   },
   {
@@ -564,7 +564,7 @@
    "within_year": 4,
    "later": 9,
    "none": 5,
-   "min_follow_up_days": 2611,
+   "min_follow_up_days": 2612,
    "full_year": true
   },
   {
@@ -574,7 +574,7 @@
    "within_year": 4,
    "later": 10,
    "none": 8,
-   "min_follow_up_days": 2241,
+   "min_follow_up_days": 2242,
    "full_year": true
   },
   {
@@ -584,7 +584,7 @@
    "within_year": 2,
    "later": 5,
    "none": 2,
-   "min_follow_up_days": 1882,
+   "min_follow_up_days": 1883,
    "full_year": true
   },
   {
@@ -594,7 +594,7 @@
    "within_year": 1,
    "later": 0,
    "none": 2,
-   "min_follow_up_days": 1513,
+   "min_follow_up_days": 1514,
    "full_year": true
   },
   {
@@ -604,7 +604,7 @@
    "within_year": 0,
    "later": 1,
    "none": 6,
-   "min_follow_up_days": 1142,
+   "min_follow_up_days": 1143,
    "full_year": true
   },
   {
@@ -614,7 +614,7 @@
    "within_year": 0,
    "later": 0,
    "none": 2,
-   "min_follow_up_days": 776,
+   "min_follow_up_days": 777,
    "full_year": true
   },
   {
@@ -624,7 +624,7 @@
    "within_year": 0,
    "later": 0,
    "none": 12,
-   "min_follow_up_days": 414,
+   "min_follow_up_days": 415,
    "full_year": true
   },
   {
@@ -634,7 +634,7 @@
    "within_year": 0,
    "later": 0,
    "none": 10,
-   "min_follow_up_days": 64,
+   "min_follow_up_days": 65,
    "full_year": false
   }
  ],
