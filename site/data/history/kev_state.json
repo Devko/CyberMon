@@ -18079,6 +18079,17 @@
    "ransom": "Unknown",
    "vendor": "Optimizely"
   },
+  "CVE-2026-133146": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-17",
+   "desc": "55e9e68d005b",
+   "due": "2026-12-20",
+   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "notes": "0619b284fa84",
+   "product": "PingAM",
+   "ransom": "Unknown",
+   "vendor": "Ping Identity"
+  },
   "CVE-2026-133275": {
    "action": "ba0d649eb29b",
    "added": "2026-11-25",
@@ -18310,6 +18321,17 @@
    "ransom": "Unknown",
    "vendor": "Fortinet"
   },
+  "CVE-2026-151754": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-17",
+   "desc": "a9982ae246e9",
+   "due": "2026-12-20",
+   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "notes": "ccd55cf02842",
+   "product": "Email Security Gateway (ESG)",
+   "ransom": "Unknown",
+   "vendor": "Barracuda Networks"
+  },
   "CVE-2026-15409": {
    "action": "ba0d649eb29b",
    "added": "2026-07-14",
@@ -18331,6 +18353,17 @@
    "product": "SMA1000 Appliances",
    "ransom": "Known",
    "vendor": "SonicWall"
+  },
+  "CVE-2026-154269": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-17",
+   "desc": "9866acc20d2c",
+   "due": "2026-12-20",
+   "name": "Drupal Core Missing Authorization Vulnerability",
+   "notes": "cd07c8c7e194",
+   "product": "Core",
+   "ransom": "Unknown",
+   "vendor": "Drupal"
   },
   "CVE-2026-1603": {
    "action": "f09df147152e",
@@ -20357,7 +20390,7 @@
    "vendor": "GitLab"
   }
  },
- "last_observed": "2026-12-17",
+ "last_observed": "2026-12-18",
  "removed": {
   "CVE-2021-4043": {
    "added": "2024-09-30",

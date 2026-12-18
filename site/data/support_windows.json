@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T08:52:31Z",
- "as_of": "2026-12-17",
+ "generated_at": "2026-12-18T15:19:58Z",
+ "as_of": "2026-12-18",
  "upstream": {
-  "generated_at": "2026-12-17T06:45:40+00:00",
+  "generated_at": "2026-12-18T00:08:03+00:00",
   "schema_version": "1.2.1"
  },
  "provisional_open_pct": 20.0,
@@ -526,7 +526,7 @@
     "year": 2025,
     "lines": 377,
     "products": 120,
-    "active_median_days": 392,
+    "active_median_days": 393,
     "active_median_at_least": null,
     "security_median_days": 730,
     "security_median_at_least": null,

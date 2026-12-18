@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:52:31Z",
+ "generated_at": "2026-12-18T15:19:58Z",
  "weeks": [
   {
    "week": "2026-W29",
@@ -179,18 +179,18 @@
   },
   {
    "week": "2026-W51",
-   "rescore_up": 4,
-   "rescore_down": 3,
-   "first_score": 0,
+   "rescore_up": 5,
+   "rescore_down": 4,
+   "first_score": 76,
    "version_shift": 0,
    "score_removed": 1
   }
  ],
  "magnitude": {
   "min_n": 30,
-  "n": 244,
-  "up": 127,
-  "down": 117,
+  "n": 246,
+  "up": 128,
+  "down": 118,
   "buckets": [
    {
     "bucket": "<=-4.0",
@@ -198,7 +198,7 @@
    },
    {
     "bucket": "-3.9..-2.0",
-    "n": 21
+    "n": 22
    },
    {
     "bucket": "-1.9..-0.1",
@@ -206,7 +206,7 @@
    },
    {
     "bucket": "+0.1..+1.9",
-    "n": 82
+    "n": 83
    },
    {
     "bucket": "+2.0..+3.9",
@@ -230,9 +230,9 @@
    },
    {
     "cna": "redhat",
-    "rescores": 30,
+    "rescores": 31,
     "up": 18,
-    "down": 12
+    "down": 13
    },
    {
     "cna": "Joomla",
@@ -285,15 +285,15 @@
   ]
  },
  "catalog": {
-  "state_size": 429239,
-  "corpus_release": "cve_2026-12-17_0800Z",
+  "state_size": 430070,
+  "corpus_release": "cve_2026-12-18_1400Z",
   "totals": {
-   "rescore": 244,
+   "rescore": 246,
    "version_shift": 37,
-   "first_score": 6037,
+   "first_score": 6113,
    "score_removed": 8
   },
-  "events_total": 6326,
+  "events_total": 6404,
   "first_observed": "2026-07-15"
  }
 }

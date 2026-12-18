@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:52:31Z",
+ "generated_at": "2026-12-18T15:19:58Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -159,14 +159,14 @@
   },
   {
    "year": 2026,
-   "published": 120362,
-   "named": 116862,
-   "ai": 3640,
+   "published": 121193,
+   "named": 117693,
+   "ai": 3693,
    "by_category": {
     "frameworks": 262,
-    "serving": 448,
-    "platforms": 213,
-    "apps": 2717
+    "serving": 449,
+    "platforms": 218,
+    "apps": 2764
    },
    "top_product": {
     "label": "OpenClaw",
@@ -185,63 +185,63 @@
    },
    {
     "year": 2024,
-    "pct": 9.1
+    "pct": 9.0
    },
    {
     "year": 2025,
-    "pct": 14.2
+    "pct": 14.1
    },
    {
     "year": 2026,
-    "pct": 74.8
+    "pct": 75.1
    }
   ]
  },
  "cwe": {
-  "n": 4865,
+  "n": 4918,
   "no_cwe": 8,
   "no_cwe_pct": 0.2,
-  "baseline_no_cwe_pct": 10.4,
+  "baseline_no_cwe_pct": 10.3,
   "top": [
    {
     "cwe": "CWE-918",
     "name": "Server-side request forgery (SSRF)",
-    "n": 392,
-    "pct": 8.1,
+    "n": 395,
+    "pct": 8.0,
     "baseline_pct": 1.6
    },
    {
     "cwe": "CWE-22",
     "name": "Path traversal",
     "n": 382,
-    "pct": 7.9,
+    "pct": 7.8,
     "baseline_pct": 2.7
+   },
+   {
+    "cwe": "CWE-94",
+    "name": "Code injection",
+    "n": 252,
+    "pct": 5.1,
+    "baseline_pct": 1.2
    },
    {
     "cwe": "CWE-502",
     "name": "Deserialization of untrusted data",
     "n": 246,
-    "pct": 5.1,
-    "baseline_pct": 1.2
-   },
-   {
-    "cwe": "CWE-94",
-    "name": "Code injection",
-    "n": 240,
-    "pct": 4.9,
+    "pct": 5.0,
     "baseline_pct": 1.2
    },
    {
     "cwe": "CWE-863",
     "name": "Incorrect authorization",
-    "n": 220,
+    "n": 222,
     "pct": 4.5,
-    "baseline_pct": 2.0
+    "baseline_pct": 2.1
    },
    {
     "cwe": "CWE-862",
     "name": "Missing authorization",
-    "n": 215,
+    "n": 217,
     "pct": 4.4,
     "baseline_pct": 5.0
    },
@@ -262,7 +262,7 @@
    {
     "cwe": "CWE-78",
     "name": "OS command injection",
-    "n": 150,
+    "n": 152,
     "pct": 3.1,
     "baseline_pct": 2.0
    },
@@ -274,7 +274,7 @@
     "baseline_pct": 1.5
    }
   ],
-  "top_share_pct": 47.4,
+  "top_share_pct": 47.3,
   "ai_specific": {
    "ids": [
     "CWE-1039",
@@ -285,20 +285,20 @@
   }
  },
  "exploited": {
-  "n": 4865,
-  "baseline_n": 232418,
+  "n": 4918,
+  "baseline_n": 233196,
   "kev": 12,
   "kev_pct": 0.2,
   "kev_baseline_pct": 0.3,
-  "kev_expected": 13.4,
+  "kev_expected": 13.6,
   "poc": 32,
   "poc_pct": 0.7,
   "poc_baseline_pct": 1.5,
-  "poc_expected": 73.5,
+  "poc_expected": 73.9,
   "nuclei": 138,
   "nuclei_pct": 2.8,
   "nuclei_baseline_pct": 0.9,
-  "nuclei_expected": 41.5,
+  "nuclei_expected": 42.0,
   "kev_cves": [
    {
     "cve": "CVE-2025-3248",
@@ -367,13 +367,13 @@
    "key": "langflow",
    "label": "Langflow",
    "category": "apps",
-   "n": 263,
-   "all_years": 263,
+   "n": 306,
+   "all_years": 306,
    "first_year": 2024,
    "kev": 6,
    "poc": 13,
    "top_cna": "ibm",
-   "top_cna_pct": 81.4
+   "top_cna_pct": 84.0
   },
   {
    "key": "mcp_servers",
@@ -534,46 +534,46 @@
  ],
  "product_count": 152,
  "cnas": {
-  "n": 4865,
+  "n": 4918,
   "cna_count": 42,
   "top": [
    {
     "cna": "GitHub_M",
     "n": 1334,
-    "pct": 27.4
+    "pct": 27.1
    },
    {
     "cna": "VulnCheck",
     "n": 1228,
-    "pct": 25.2
+    "pct": 25.0
    },
    {
     "cna": "@huntr_ai",
     "n": 703,
-    "pct": 14.5
+    "pct": 14.3
    },
    {
     "cna": "VulDB",
-    "n": 507,
-    "pct": 10.4
+    "n": 509,
+    "pct": 10.3
    },
    {
-    "cna": "nvidia",
-    "n": 255,
-    "pct": 5.2
+    "cna": "ibm",
+    "n": 296,
+    "pct": 6.0
    }
   ],
-  "top3_pct": 67.1
+  "top3_pct": 66.4
  },
  "headline": {
   "latest_year": 2025,
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3640,
+  "current_ai": 3693,
   "current_share_pct": 3.0,
   "lead_label": "OpenClaw",
   "lead_n": 679,
-  "lead_pct": 14.0
+  "lead_pct": 13.8
  }
 }

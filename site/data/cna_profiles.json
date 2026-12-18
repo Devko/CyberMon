@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:52:31Z",
+ "generated_at": "2026-12-18T15:19:58Z",
  "window": {
   "from": 2021,
   "to": 2025,
@@ -32,7 +32,7 @@
  "all": {
   "cna_count": 428,
   "published": 162097,
-  "scored": 100602,
+  "scored": 100603,
   "score_bins": [
    34,
    178,
@@ -43,14 +43,14 @@
    20238,
    23505,
    13273,
-   7999
+   8000
   ],
   "score_median": 6.6
  },
  "rescore_log": {
   "first_observed": "2026-07-15",
-  "last_observed": "2026-12-17",
-  "rescores": 244
+  "last_observed": "2026-12-18",
+  "rescores": 246
  },
  "summary": {
   "score_median": {
@@ -192,7 +192,7 @@
     "scored_pct": 100.0,
     "affected_pct": 100.0,
     "rejected_pct": 0.1,
-    "rescores": 1,
+    "rescores": 2,
     "kev_pct": 0.0,
     "exploit_pct": 0.1
    },
@@ -202,7 +202,7 @@
     "scored_pct": 1,
     "affected_pct": 1,
     "rejected_pct": 53,
-    "rescores": 16,
+    "rescores": 10,
     "kev_pct": 59,
     "exploit_pct": 66
    }
@@ -246,7 +246,7 @@
     "scored_pct": 1,
     "affected_pct": 77,
     "rejected_pct": 45,
-    "rescores": 16,
+    "rescores": 17,
     "kev_pct": 59,
     "exploit_pct": 30
    }
@@ -331,7 +331,7 @@
    "ranks": {
     "score_median": 50,
     "cwe_pct": 23,
-    "scored_pct": 30,
+    "scored_pct": 31,
     "affected_pct": 49,
     "rejected_pct": 49,
     "rescores": 8,
@@ -378,7 +378,7 @@
     "scored_pct": 1,
     "affected_pct": 1,
     "rejected_pct": 38,
-    "rescores": 16,
+    "rescores": 17,
     "kev_pct": 59,
     "exploit_pct": 42
    }
@@ -720,7 +720,7 @@
     "scored_pct": 40.2,
     "affected_pct": 97.3,
     "rejected_pct": 11.4,
-    "rescores": 30,
+    "rescores": 31,
     "kev_pct": 0.4,
     "exploit_pct": 0.8
    },
@@ -818,7 +818,7 @@
     "scored_pct": 35,
     "affected_pct": 102,
     "rejected_pct": 53,
-    "rescores": 16,
+    "rescores": 17,
     "kev_pct": 19,
     "exploit_pct": 38
    }
@@ -903,7 +903,7 @@
    "ranks": {
     "score_median": 33,
     "cwe_pct": 1,
-    "scored_pct": 30,
+    "scored_pct": 31,
     "affected_pct": 105,
     "rejected_pct": 24,
     "rescores": 33,
@@ -947,7 +947,7 @@
    "ranks": {
     "score_median": 3,
     "cwe_pct": 28,
-    "scored_pct": 30,
+    "scored_pct": 31,
     "affected_pct": 76,
     "rejected_pct": 45,
     "rescores": 33,
@@ -1170,7 +1170,7 @@
     "scored_pct": 86,
     "affected_pct": 41,
     "rejected_pct": 49,
-    "rescores": 16,
+    "rescores": 17,
     "kev_pct": 59,
     "exploit_pct": 70
    }
@@ -1214,7 +1214,7 @@
     "scored_pct": 87,
     "affected_pct": 45,
     "rejected_pct": 53,
-    "rescores": 16,
+    "rescores": 17,
     "kev_pct": 48,
     "exploit_pct": 59
    }
@@ -1475,7 +1475,7 @@
    "ranks": {
     "score_median": 81,
     "cwe_pct": 80,
-    "scored_pct": 30,
+    "scored_pct": 31,
     "affected_pct": 1,
     "rejected_pct": 60,
     "rescores": 10,
@@ -1874,7 +1874,7 @@
     "scored_pct": 79,
     "affected_pct": 1,
     "rejected_pct": 25,
-    "rescores": 16,
+    "rescores": 17,
     "kev_pct": 12,
     "exploit_pct": 17
    }
@@ -2060,8 +2060,8 @@
    "published": 526,
    "rejected": 1,
    "counts": {
-    "scored": 525,
-    "cwe": 525,
+    "scored": 526,
+    "cwe": 526,
     "affected": 526,
     "kev": 0,
     "exploit": 1
@@ -2076,12 +2076,12 @@
     77,
     72,
     71,
-    213
+    214
    ],
    "values": {
     "score_median": 8.6,
-    "cwe_pct": 99.8,
-    "scored_pct": 99.8,
+    "cwe_pct": 100.0,
+    "scored_pct": 100.0,
     "affected_pct": 100.0,
     "rejected_pct": 0.2,
     "rescores": 0,
@@ -2090,8 +2090,8 @@
    },
    "ranks": {
     "score_median": 2,
-    "cwe_pct": 19,
-    "scored_pct": 34,
+    "cwe_pct": 1,
+    "scored_pct": 1,
     "affected_pct": 1,
     "rejected_pct": 49,
     "rescores": 33,
@@ -2182,7 +2182,7 @@
     "scored_pct": 1,
     "affected_pct": 1,
     "rejected_pct": 49,
-    "rescores": 16,
+    "rescores": 17,
     "kev_pct": 43,
     "exploit_pct": 70
    }
@@ -2226,7 +2226,7 @@
     "scored_pct": 78,
     "affected_pct": 52,
     "rejected_pct": 60,
-    "rescores": 16,
+    "rescores": 17,
     "kev_pct": 5,
     "exploit_pct": 7
    }
@@ -2266,7 +2266,7 @@
    },
    "ranks": {
     "score_median": 71,
-    "cwe_pct": 19,
+    "cwe_pct": 20,
     "scored_pct": 51,
     "affected_pct": 88,
     "rejected_pct": 60,
@@ -2622,7 +2622,7 @@
     "scored_pct": 1,
     "affected_pct": 1,
     "rejected_pct": 23,
-    "rescores": 16,
+    "rescores": 17,
     "kev_pct": 28,
     "exploit_pct": 34
    }
@@ -3106,7 +3106,7 @@
     "scored_pct": 42,
     "affected_pct": 92,
     "rejected_pct": 25,
-    "rescores": 16,
+    "rescores": 17,
     "kev_pct": 14,
     "exploit_pct": 10
    }
@@ -3238,7 +3238,7 @@
     "scored_pct": 89,
     "affected_pct": 52,
     "rejected_pct": 60,
-    "rescores": 16,
+    "rescores": 17,
     "kev_pct": 59,
     "exploit_pct": 37
    }
@@ -3282,7 +3282,7 @@
     "scored_pct": 1,
     "affected_pct": 78,
     "rejected_pct": 19,
-    "rescores": 16,
+    "rescores": 17,
     "kev_pct": 59,
     "exploit_pct": 2
    }
@@ -3326,7 +3326,7 @@
     "scored_pct": 45,
     "affected_pct": 1,
     "rejected_pct": 60,
-    "rescores": 16,
+    "rescores": 17,
     "kev_pct": 59,
     "exploit_pct": 70
    }
@@ -3590,7 +3590,7 @@
     "scored_pct": 58,
     "affected_pct": 73,
     "rejected_pct": 21,
-    "rescores": 16,
+    "rescores": 17,
     "kev_pct": 24,
     "exploit_pct": 11
    }
@@ -3898,7 +3898,7 @@
     "scored_pct": 1,
     "affected_pct": 1,
     "rejected_pct": 60,
-    "rescores": 16,
+    "rescores": 17,
     "kev_pct": 10,
     "exploit_pct": 9
    }
@@ -4250,7 +4250,7 @@
     "scored_pct": 70,
     "affected_pct": 61,
     "rejected_pct": 60,
-    "rescores": 16,
+    "rescores": 17,
     "kev_pct": 59,
     "exploit_pct": 16
    }
