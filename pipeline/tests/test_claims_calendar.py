@@ -184,11 +184,15 @@ def check_wednesday_baseline_and_clamps(d: dict) -> None:
         f"{comp['baseline_year']}'s peak weekday index is {peak} "
         f"(0 = Monday); it is not later than Tuesday; update the caption"
     )
-    # reservation methodology: "(the corpus currently contains none)"
-    # (clamped negative ID ages)
-    assert d["id_age"]["clamped_negative"] == 0, (
-        f"'the real corpus currently contains none' — clamped_negative is "
-        f"{d['id_age']['clamped_negative']}; update the methodology"
+    # reservation methodology: "The rare inverse, an ID published before its
+    # own year begins, is counted as age zero." Rare = under 0.1% of the
+    # charted records. It said "(the corpus currently contains none)" until
+    # MediaTek published nine CVE-2027 IDs on 2026-12-18.
+    clamped = d["id_age"]["clamped_negative"]
+    total = sum(y["n"] for y in d["id_age"]["years"])
+    assert clamped < total / 1000, (
+        f"'the rare inverse' — {clamped} of {total} records carry an ID "
+        f"year after their publication year; update the methodology"
     )
 
 

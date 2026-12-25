@@ -2514,8 +2514,8 @@ export const editorial = {
         "fixes an ID with the year the fix was made public. An old ID can " +
         "therefore mean a queued reservation, a long coordinated disclosure, a batch " +
         "conversion, or a new record for an old, already public flaw. The rare " +
-        "inverse, a next-year ID published in late December, is counted as age zero " +
-        "(the corpus currently contains none). Records without a datePublished take " +
+        "inverse, an ID published before its own year begins, is counted as age zero. " +
+        "Records without a datePublished take " +
         "their year from the ID and count as same-year. A year plots only with " +
         "at least 500 published records. The current year (marked *) is partial and " +
         "refills nightly. The stat compares the latest complete year with the year " +

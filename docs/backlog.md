@@ -68,8 +68,8 @@ verified and either disclosed in the page copy or left as the owner's call.
 - **Guards that will trip on purpose** (as of the 2026-10-03 audit, which
   replaced the credits lab ceiling of 280 and the vendor exploit-corpus
   "handful" with wording that survives batches):
-  - 2026-11-05: `test_claim_reading_is_fresh` (AI Credits' AISLE and
-    ZeroPath counters were last read 09-20; re-read them).
+  - 2027-02-08: `test_claim_reading_is_fresh` (AI Credits' AISLE and
+    ZeroPath counters were last read 2026-12-24; re-read them).
   - Jan–Feb 2027: ADP "about half" (45–55%; 50.7% and rising ~1.3 pts a
     month) — the copy will need "more than half".
   - 2027-01-01: the AI-milestones guard (see the year-rollover section).
@@ -137,6 +137,23 @@ the "Since 2021 … positive" sentence was cut); 2022 sits at 7 and 2025 at 8
 days against the "after the record" floor of 0; the 2021 cohort is 388
 against the 450 ceiling. Pre-existing, not from this change: the January
 rehearsal fails `check_patch_tuesday_multiple` on committed data too.
+
+## Maintenance — red nightlies 2026-12-19..12-24
+
+Two guards tripped as designed; nothing in the pipeline was broken. (The
+12-18 morning run was an NVD feed HTTP 524 and cleared on its own.)
+
+- **Calendar ID age methodology**, "(the corpus currently contains none)":
+  MediaTek published nine CVE-2027 IDs on 2026-12-18. The copy now states
+  only the rule (such an ID counts as age zero) and the guard checks "rare"
+  (under 0.1% of charted records).
+- **AI Credits claims**, from 12-20: the two live vendor counters passed
+  their 45-day limit. Re-read 2026-12-24: AISLE 978 (was 528), ZeroPath 13.
+
+Open: AISLE was acquired by Cohere on 2026-11-10 and says it now serves
+customers as Cohere Cyber. The finder registry matches only "aisle", so
+credits that name Cohere Cyber would go uncounted. Decide whether to add
+the name as an alias, and whether it stays in the vendor group.
 
 ## Maintenance — claims drift (red nightlies 2026-12-09..12-11)
 

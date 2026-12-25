@@ -964,10 +964,10 @@ counts toward the *next* day — the direction is documented, never hidden).
 `id_age`: how old the CVE ID's year prefix was at publication —
 `same_year` / `one_year` / `two_plus` (the three always sum to `n`).
 The ID year is reservation paperwork, not a discovery date; that is the
-chart's point. An ID year *after* the publication year (late-December
-reservations published under January's clock) clamps to `same_year` and
+chart's point. An ID year *after* the publication year (a next-year ID
+published before that year begins) clamps to `same_year` and
 increments `clamped_negative` (whole-corpus count; 0 in the real corpus
-today — the rule exists so a future occurrence is visible, not silent).
+until 2026-12-18, when MediaTek published nine CVE-2027 IDs).
 Records with no `datePublished` take their publication year from the ID
 and are `same_year` by construction; records whose ID year doesn't parse
 are skipped. `pct_prior_year` = `100 * (n - same_year) / n`, computed on
