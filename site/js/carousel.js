@@ -410,6 +410,7 @@ const charts = []; // every ECharts instance made on this page (for the fit pass
 // Boards keep at most this many rows — carousels are read on phones.
 const TABLE_ROWS_MAX = 10;
 const TABLE_ROWS_MIN = 6;
+const REMOVALS_MIN = 3;
 
 // ---- ECharts print patch ------------------------------------------------------
 
@@ -689,6 +690,22 @@ function fitSlides() {
       if (note) {
         note.textContent = tpl(editorial.carousel.tableMore,
                                { shown: keep, total: rows.length });
+      }
+      // The KEV removals under the most-edited table only ever accumulate
+      // (oldest first). Once the table is at its floor, the oldest removals
+      // give way, and the slide says how many it kept.
+      const removals = [...tableBox.querySelectorAll(".removals p.mono")];
+      let first = 0;
+      let removalsNote = null;
+      while (removals.length - first > REMOVALS_MIN
+             && tableBox.scrollHeight > tableBox.clientHeight) {
+        removals[first++].remove();
+        if (!removalsNote) {
+          removalsNote = el("p", "table-context slide-table-more");
+          removals[removals.length - 1].after(removalsNote);
+        }
+        removalsNote.textContent = tpl(editorial.carousel.removalsMore,
+          { shown: removals.length - first, total: removals.length });
       }
     }
   }

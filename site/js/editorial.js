@@ -2530,7 +2530,7 @@ export const editorial = {
       num: "02",
       kicker: "Weekday pattern",
       source: "cvelistV5 (MITRE)",
-      headline: "In the latest complete year, Tuesday carried about a quarter of all CVE publications.",
+      headline: "In the latest complete year, Tuesday carried between a fifth and a third of all CVE publications.",
       caption:
         "The share of each year's records published on each weekday, for the latest " +
         "complete year and the year a decade before it. In the latest complete year " +
@@ -2555,7 +2555,7 @@ export const editorial = {
       num: "03",
       kicker: "Patch Tuesday",
       source: "cvelistV5 (MITRE)",
-      headline: "In the latest complete year, Patch Tuesdays carried two to three times their calendar share of CVEs.",
+      headline: "In the latest complete year, Patch Tuesdays carried about three times their calendar share of CVEs.",
       caption:
         "Microsoft releases security updates on the second Tuesday of each month, and " +
         "several other vendors, Adobe and SAP among them, publish on the same day. " +
@@ -5700,6 +5700,7 @@ export const editorial = {
     // Printed under a board the fit pass had to cut — a truncated table
     // must say so (the full ranking lives on the site).
     tableMore: "Top {shown} of {total}; the full table is on the site.",
+    removalsMore: "Latest {shown} of {total} removals; the full list is on the site.",
     // Per-module primary upstreams, short enough for a slide footer. The
     // full attribution (editorial.footer.dataNote) stays on the site.
     sources: {

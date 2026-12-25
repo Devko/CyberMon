@@ -113,28 +113,29 @@ def check_2026_lowest_since_2008(d: dict) -> None:
 
 def check_tuesday_peak(d: dict) -> None:
     # editorial.js (calendar.html weekly beat headline + caption): "In the
-    # latest complete year, Tuesday carried about a quarter of all CVE
-    # publications" and "Saturday and Sunday carry few records". The
+    # latest complete year, Tuesday carried between a fifth and a third of
+    # all CVE publications" and "Saturday and Sunday carry few records". The
     # headline named 2025 until 2026-10-03; the chart moves to 2026 in
-    # January. "About a quarter" is 22-28%; "few" is at most 12% for the
-    # two days together. 2026-10-03: 2025 Tuesday 24.5%, weekend 7.5%;
-    # 2026 so far 25.5% and 9.2%.
+    # January. "Few" is at most 12% for the two days together. 2026-12-25:
+    # 2025 Tuesday 24.5%, weekend 7.5%; 2026 so far 28.1% and 9.7%. The
+    # headline said "about a quarter" (22-28%) until 2026-12-25; 2026 had
+    # outgrown it.
     comp = d["weekday"]["comparison"]
     assert comp is not None, "no charted years — nothing carries the claim"
     rows = {y["year"]: y for y in d["weekday"]["years"]}
     for year in latest_complete_years(comp["latest_year"]):
         row = rows[year]
         tue = row["pct"][1]
-        claims_support.record(tue, lo=22, hi=28, unit="%",
+        claims_support.record(tue, lo=20, hi=100 / 3, unit="%",
                               note=f"Tuesday, {year}")
         claims_support.record(row["pct"][5] + row["pct"][6], hi=12,
                               unit="%", note=f"weekend, {year}")
         assert tue == max(row["pct"]), (
-            f"'Tuesday carried about a quarter' — {year}'s top weekday share "
+            f"'Tuesday carried between a fifth and a third' — {year}'s top share "
             f"is {max(row['pct'])}%, Tuesday only {tue}%"
         )
-        assert 22 <= tue <= 28, (
-            f"'about a quarter' claims ~25% for {year}; data says {tue}%"
+        assert 20 < tue < 100 / 3, (
+            f"'between a fifth and a third' in {year}; data says {tue}%"
         )
         weekend = row["pct"][5] + row["pct"][6]
         assert weekend <= 12, (
@@ -198,12 +199,12 @@ def check_wednesday_baseline_and_clamps(d: dict) -> None:
 
 def check_patch_tuesday_multiple(d: dict) -> None:
     # editorial.js (calendar.html patch tuesday headline): "In the latest
-    # complete year, Patch Tuesdays carried two to three times their
+    # complete year, Patch Tuesdays carried about three times their
     # calendar share of CVEs." The ratio is the chart's own: the year's bar
-    # over the dashed 3.3% line, read at one decimal as the copy reads it.
-    # 2026-10-03: 2025 at 9.8% = 2.97x (2.99x on the raw counts), 2026 so
-    # far 8.5% = 2.58x. The headline said "In 2025 ... nearly three times"
-    # until 2026-10-03, unguarded, and the guard allowed 1.8-3.8x.
+    # over the dashed 3.3% line. "About three" is 2.5-3.5x, what rounds to
+    # three. 2026-12-25: 2025 at 9.8% = 2.97x (2.99x on the raw counts),
+    # 2026 so far 10.7% = 3.24x. The headline said "two to three times"
+    # from 2026-10-03 to 2026-12-25; 2026 had outgrown it.
     pt = d["patch_tuesday"]
     h = pt["headline"]
     assert h is not None, "no charted years — nothing carries the claim"
@@ -211,12 +212,10 @@ def check_patch_tuesday_multiple(d: dict) -> None:
     rows = {r["year"]: r for r in pt["years"]}
     for year in latest_complete_years(h["latest_year"]):
         ratio = rows[year]["pct"] / calendar_pct
-        # The assert reads the ratio at one decimal, so 1.95 and 3.05 are
-        # the raw ratio's real edges.
-        claims_support.record(ratio, lo=1.95, hi=3.05,
+        claims_support.record(ratio, lo=2.5, hi=3.5,
                               unit="× calendar share", note=str(year))
-        assert 2.0 <= round(ratio, 1) <= 3.0, (
-            f"'two to three times their calendar share' — {year}: "
+        assert 2.5 <= ratio < 3.5, (
+            f"'about three times their calendar share' — {year}: "
             f"{rows[year]['pct']}% against {calendar_pct}% = {ratio:.2f}x"
         )
 
@@ -277,8 +276,8 @@ CLAIMS = [
         check_2026_lowest_since_2008,
     ),
     (
-        "In the latest complete year, Tuesday carried about a quarter of all "
-        "CVE publications.",
+        "In the latest complete year, Tuesday carried between a fifth and a "
+        "third of all CVE publications.",
         "cve_calendar.json",
         check_tuesday_peak,
     ),
@@ -304,7 +303,7 @@ CLAIMS = [
         check_patch_tuesday_clears_an_ordinary_tuesday,
     ),
     (
-        "In the latest complete year, Patch Tuesdays carried two to three "
+        "In the latest complete year, Patch Tuesdays carried about three "
         "times their calendar share of CVEs.",
         "cve_calendar.json",
         check_patch_tuesday_multiple,

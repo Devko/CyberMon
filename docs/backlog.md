@@ -150,6 +150,17 @@ Two guards tripped as designed; nothing in the pipeline was broken. (The
 - **AI Credits claims**, from 12-20: the two live vendor counters passed
   their 45-day limit. Re-read 2026-12-24: AISLE 978 (was 528), ZeroPath 13.
 
+**Reworded ahead of the rollover (2026-12-25).** Two calendar headlines follow
+"the latest complete year", and 2026 had outgrown both: Tuesday at 28.1%
+("about a quarter", 22–28%) and Patch Tuesday at 3.24x ("two to three
+times"). They now say "between a fifth and a third" and "about three times"
+(2.5–3.5x), which hold for 2025 (24.5%, 2.97x) and 2026.
+
+**Carousel overflow (2026-12-25).** CISA removed two Ping Identity entries
+from KEV, the 10th and 11th removals, and the changelog deck's receipts slide
+overflowed by 57px. The slide now drops the oldest removals until it fits and
+states how many it shows; the page keeps the full list.
+
 Open: AISLE was acquired by Cohere on 2026-11-10 and says it now serves
 customers as Cohere Cyber. The finder registry matches only "aisle", so
 credits that name Cohere Cyber would go uncounted. Decide whether to add
