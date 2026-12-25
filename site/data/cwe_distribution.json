@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:19:58Z",
+ "generated_at": "2026-12-25T07:07:45Z",
  "min_n": 500,
  "window": {
   "start_year": 2016,
@@ -161,8 +161,8 @@
   },
   {
    "year": 2024,
-   "n_tagged": 34562,
-   "n_published": 39924,
+   "n_tagged": 34560,
+   "n_published": 39923,
    "pct_tagged": 86.6,
    "shares": {
     "CWE-79": 19.8,
@@ -179,7 +179,7 @@
   {
    "year": 2025,
    "n_tagged": 42526,
-   "n_published": 48150,
+   "n_published": 48149,
    "pct_tagged": 88.3,
    "shares": {
     "CWE-79": 18.4,

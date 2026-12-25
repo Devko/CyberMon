@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:19:58Z",
+ "generated_at": "2026-12-25T07:07:45Z",
  "versions": [
   {
    "version": "1.0",
@@ -555,11 +555,24 @@
     "deprecated": 0,
     "revoked": 0
    }
+  },
+  {
+   "version": "20.2",
+   "released": "2026-12-23",
+   "techniques": 227,
+   "subtechniques": 479,
+   "groups": 180,
+   "software": 843,
+   "churn": {
+    "added": 0,
+    "deprecated": 0,
+    "revoked": 0
+   }
   }
  ],
  "headline": {
-  "latest_version": "20.1",
-  "released_latest": "2026-11-05",
+  "latest_version": "20.2",
+  "released_latest": "2026-12-23",
   "techniques_latest": 227,
   "subtechniques_latest": 479,
   "first_version": "1.0",

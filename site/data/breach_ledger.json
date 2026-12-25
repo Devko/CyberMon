@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T15:19:58Z",
+ "generated_at": "2026-12-25T07:07:45Z",
  "min_n": 10,
  "catalog": {
-  "total": 1062,
-  "cohort": 1028,
+  "total": 1065,
+  "cohort": 1031,
   "excluded": {
    "fabricated": 3,
    "spam_list": 16,
@@ -127,12 +127,12 @@
   },
   {
    "year": 2026,
-   "n": 124,
+   "n": 127,
    "median_days": 23.0,
    "p25_days": 7.0,
-   "p75_days": 63.2,
+   "p75_days": 62.5,
    "pct_negative": 0.0,
-   "pct_over_365d": 8.9
+   "pct_over_365d": 8.7
   }
  ],
  "volume_by_year": [
@@ -203,8 +203,8 @@
   },
   {
    "year": 2026,
-   "breaches": 124,
-   "records": 774186929
+   "breaches": 127,
+   "records": 779891363
   }
  ],
  "class_shares": {
@@ -213,8 +213,8 @@
    "Passwords",
    "Names",
    "Usernames",
-   "IP addresses",
-   "Phone numbers"
+   "Phone numbers",
+   "IP addresses"
   ],
   "years": [
    {
@@ -225,8 +225,8 @@
      "Passwords": 92.6,
      "Names": 29.6,
      "Usernames": 66.7,
-     "IP addresses": 33.3,
-     "Phone numbers": 14.8
+     "Phone numbers": 14.8,
+     "IP addresses": 33.3
     }
    },
    {
@@ -237,8 +237,8 @@
      "Passwords": 75.8,
      "Names": 33.3,
      "Usernames": 57.6,
-     "IP addresses": 54.5,
-     "Phone numbers": 24.2
+     "Phone numbers": 24.2,
+     "IP addresses": 54.5
     }
    },
    {
@@ -249,8 +249,8 @@
      "Passwords": 89.0,
      "Names": 22.0,
      "Usernames": 78.0,
-     "IP addresses": 56.9,
-     "Phone numbers": 8.3
+     "Phone numbers": 8.3,
+     "IP addresses": 56.9
     }
    },
    {
@@ -261,8 +261,8 @@
      "Passwords": 86.5,
      "Names": 24.3,
      "Usernames": 64.9,
-     "IP addresses": 40.5,
-     "Phone numbers": 18.9
+     "Phone numbers": 18.9,
+     "IP addresses": 40.5
     }
    },
    {
@@ -273,8 +273,8 @@
      "Passwords": 80.6,
      "Names": 47.2,
      "Usernames": 48.6,
-     "IP addresses": 36.1,
-     "Phone numbers": 30.6
+     "Phone numbers": 30.6,
+     "IP addresses": 36.1
     }
    },
    {
@@ -285,8 +285,8 @@
      "Passwords": 85.5,
      "Names": 47.0,
      "Usernames": 59.0,
-     "IP addresses": 47.0,
-     "Phone numbers": 20.5
+     "Phone numbers": 20.5,
+     "IP addresses": 47.0
     }
    },
    {
@@ -297,8 +297,8 @@
      "Passwords": 76.6,
      "Names": 75.3,
      "Usernames": 37.7,
-     "IP addresses": 41.6,
-     "Phone numbers": 48.1
+     "Phone numbers": 48.1,
+     "IP addresses": 41.6
     }
    },
    {
@@ -309,8 +309,8 @@
      "Passwords": 69.4,
      "Names": 77.8,
      "Usernames": 31.9,
-     "IP addresses": 34.7,
-     "Phone numbers": 52.8
+     "Phone numbers": 52.8,
+     "IP addresses": 34.7
     }
    },
    {
@@ -321,8 +321,8 @@
      "Passwords": 66.7,
      "Names": 50.7,
      "Usernames": 44.9,
-     "IP addresses": 40.6,
-     "Phone numbers": 42.0
+     "Phone numbers": 42.0,
+     "IP addresses": 40.6
     }
    },
    {
@@ -333,8 +333,8 @@
      "Passwords": 62.0,
      "Names": 58.7,
      "Usernames": 51.1,
-     "IP addresses": 44.6,
-     "Phone numbers": 41.3
+     "Phone numbers": 41.3,
+     "IP addresses": 44.6
     }
    },
    {
@@ -345,8 +345,8 @@
      "Passwords": 44.2,
      "Names": 64.4,
      "Usernames": 37.5,
-     "IP addresses": 32.7,
-     "Phone numbers": 43.3
+     "Phone numbers": 43.3,
+     "IP addresses": 32.7
     }
    },
    {
@@ -357,34 +357,34 @@
      "Passwords": 41.2,
      "Names": 67.1,
      "Usernames": 37.6,
-     "IP addresses": 22.4,
-     "Phone numbers": 48.2
+     "Phone numbers": 48.2,
+     "IP addresses": 22.4
     }
    },
    {
     "year": 2026,
-    "n": 124,
+    "n": 127,
     "shares": {
      "Email addresses": 100.0,
-     "Passwords": 17.7,
-     "Names": 76.6,
-     "Usernames": 23.4,
-     "IP addresses": 15.3,
-     "Phone numbers": 62.9
+     "Passwords": 17.3,
+     "Names": 77.2,
+     "Usernames": 22.8,
+     "Phone numbers": 63.8,
+     "IP addresses": 15.0
     }
    }
   ]
  },
  "headline": {
-  "trend_n": 1021,
-  "median_days": 132.0,
-  "pct_over_365d": 34.6,
+  "trend_n": 1024,
+  "median_days": 130.0,
+  "pct_over_365d": 34.5,
   "latest_year": 2025,
   "median_days_latest": 194.0
  },
  "projection": {
   "year": 2026,
   "breaches": 129,
-  "elapsed": 0.964
+  "elapsed": 0.984
  }
 }

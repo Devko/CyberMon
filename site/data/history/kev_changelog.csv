@@ -4505,3 +4505,51 @@ observed_date,cve,change_type,field,old,new,granularity
 2026-12-18,CVE-2026-133146,added,,,,daily
 2026-12-18,CVE-2026-151754,added,,,,daily
 2026-12-18,CVE-2026-154269,added,,,,daily
+2026-12-25,CVE-2026-125615,added,,,,daily
+2026-12-25,CVE-2026-138442,added,,,,daily
+2026-12-25,CVE-2026-144980,added,,,,daily
+2026-12-25,CVE-2026-145459,added,,,,daily
+2026-12-25,CVE-2026-146857,added,,,,daily
+2026-12-25,CVE-2026-146859,added,,,,daily
+2026-12-25,CVE-2026-146868,added,,,,daily
+2026-12-25,CVE-2026-146879,added,,,,daily
+2026-12-25,CVE-2026-146888,added,,,,daily
+2026-12-25,CVE-2026-152070,added,,,,daily
+2026-12-25,CVE-2026-152079,added,,,,daily
+2026-12-25,CVE-2026-155111,added,,,,daily
+2026-12-25,CVE-2026-155112,added,,,,daily
+2026-12-25,CVE-2026-155117,added,,,,daily
+2026-12-25,CVE-2026-156441,added,,,,daily
+2026-12-25,CVE-2026-156442,added,,,,daily
+2026-12-25,CVE-2026-80325,removed,,,,daily
+2026-12-25,CVE-2026-80326,removed,,,,daily
+2026-12-25,CVE-2010-2572,text_changed,shortDescription,,,daily
+2026-12-25,CVE-2013-2094,text_changed,shortDescription,,,daily
+2026-12-25,CVE-2014-0497,field_changed,vulnerabilityName,Adobe Flash Player Integer Underflow Vulnerablity,Adobe Flash Player Integer Underflow Vulnerability,daily
+2026-12-25,CVE-2014-0502,field_changed,vulnerabilityName,Adobe Flash Player Double Free Vulnerablity,Adobe Flash Player Double Free Vulnerability,daily
+2026-12-25,CVE-2014-2817,text_changed,shortDescription,,,daily
+2026-12-25,CVE-2016-0189,text_changed,shortDescription,,,daily
+2026-12-25,CVE-2017-12231,field_changed,product,IOS software,IOS Software,daily
+2026-12-25,CVE-2017-6744,field_changed,product,IOS software,IOS Software,daily
+2026-12-25,CVE-2018-7600,field_changed,product,Drupal Core,Drupal core,daily
+2026-12-25,CVE-2018-7600,field_changed,vulnerabilityName,Drupal Core Remote Code Execution Vulnerability,Drupal core Remote Code Execution Vulnerability,daily
+2026-12-25,CVE-2018-7600,text_changed,shortDescription,,,daily
+2026-12-25,CVE-2020-16013,field_changed,vulnerabilityName,Google Chromium V8 Incorrect Implementation Vulnerabililty,Google Chromium V8 Incorrect Implementation Vulnerability,daily
+2026-12-25,CVE-2021-20038,field_changed,product,SMA 100 Appliances,SMA100 Appliances,daily
+2026-12-25,CVE-2021-20038,field_changed,vulnerabilityName,SonicWall SMA 100 Appliances Stack-Based Buffer Overflow Vulnerability,SonicWall SMA100 Appliances Stack-Based Buffer Overflow Vulnerability,daily
+2026-12-25,CVE-2021-20038,text_changed,shortDescription,,,daily
+2026-12-25,CVE-2021-36380,field_changed,vulnerabilityName,Sunhillo SureLine OS Command Injection Vulnerablity,Sunhillo SureLine OS Command Injection Vulnerability,daily
+2026-12-25,CVE-2021-40438,text_changed,shortDescription,,,daily
+2026-12-25,CVE-2025-29927,text_changed,requiredAction,,,daily
+2026-12-25,CVE-2025-54236,field_changed,vulnerabilityName,Adobe Commerce and Magento Improper Input Validation Vulnerability,Adobe Commerce and Magento Improper Input Validation Vulnerability,daily
+2026-12-25,CVE-2025-8875,field_changed,product,N-Central,N-central,daily
+2026-12-25,CVE-2025-8875,field_changed,vulnerabilityName,N-able N-Central Insecure Deserialization Vulnerability,N-able N-central Insecure Deserialization Vulnerability,daily
+2026-12-25,CVE-2025-8875,text_changed,shortDescription,,,daily
+2026-12-25,CVE-2025-8876,field_changed,product,N-Central,N-central,daily
+2026-12-25,CVE-2025-8876,field_changed,vulnerabilityName,N-able N-Central Command Injection Vulnerability,N-able N-central Command Injection Vulnerability,daily
+2026-12-25,CVE-2025-8876,text_changed,shortDescription,,,daily
+2026-12-25,CVE-2026-104935,text_changed,notes,,,daily
+2026-12-25,CVE-2026-124194,text_changed,notes,,,daily
+2026-12-25,CVE-2026-20122,field_changed,product,Catalyst SD-WAN Manger,Catalyst SD-WAN Manager,daily
+2026-12-25,CVE-2026-48710,text_changed,shortDescription,,,daily
+2026-12-25,CVE-2026-96951,text_changed,notes,,,daily

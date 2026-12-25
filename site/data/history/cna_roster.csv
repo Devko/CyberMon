@@ -79,3 +79,9 @@ observed_date,short_name,change_type,org,country,type,from_short_name
 2026-12-15,NetFoundry,onboarded,NetFoundry,USA,Open Source + Vendor,
 2026-12-15,OpenCloudOS,onboarded,OpenCloudOS Community,China,Open Source + Researcher,
 2026-12-15,TrueNAS,onboarded,iXsystems dba TrueNAS,USA,Open Source,
+2026-12-25,Collabora_Productivity,onboarded,Collabora Productivity Ltd.,UK,Open Source + Vendor,
+2026-12-25,ChoreoLabs,renamed,Choreo Labs LLC,USA,Hosted Service + Open Source + Vendor,WSO2
+2026-12-25,ChoreoLabs,scope_changed,Choreo Labs LLC,USA,Hosted Service + Open Source + Vendor,
+2026-12-25,CERTVDE,scope_changed,CERT@VDE,Germany,CERT,
+2026-12-25,php,scope_changed,PHP Group,USA,Open Source + Vendor,
+2026-12-25,postiz,scope_changed,Postiz,USA,Hosted Service + Open Source + Vendor,

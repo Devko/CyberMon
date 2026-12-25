@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:19:58Z",
+ "generated_at": "2026-12-25T07:07:45Z",
  "weeks": [
   {
    "week": "2026-W29",
@@ -184,13 +184,21 @@
    "first_score": 76,
    "version_shift": 0,
    "score_removed": 1
+  },
+  {
+   "week": "2026-W52",
+   "rescore_up": 8,
+   "rescore_down": 2,
+   "first_score": 3,
+   "version_shift": 0,
+   "score_removed": 0
   }
  ],
  "magnitude": {
   "min_n": 30,
-  "n": 246,
-  "up": 128,
-  "down": 118,
+  "n": 256,
+  "up": 136,
+  "down": 120,
   "buckets": [
    {
     "bucket": "<=-4.0",
@@ -198,41 +206,41 @@
    },
    {
     "bucket": "-3.9..-2.0",
-    "n": 22
+    "n": 23
    },
    {
     "bucket": "-1.9..-0.1",
-    "n": 90
+    "n": 91
    },
    {
     "bucket": "+0.1..+1.9",
-    "n": 83
+    "n": 88
    },
    {
     "bucket": "+2.0..+3.9",
-    "n": 34
+    "n": 36
    },
    {
     "bucket": ">=+4.0",
-    "n": 11
+    "n": 12
    }
   ],
-  "median_delta": 0.1
+  "median_delta": 0.2
  },
  "cna_board": {
   "min_events": 3,
   "cnas": [
    {
     "cna": "VulnCheck",
-    "rescores": 76,
-    "up": 25,
+    "rescores": 78,
+    "up": 27,
     "down": 51
    },
    {
     "cna": "redhat",
-    "rescores": 31,
-    "up": 18,
-    "down": 13
+    "rescores": 35,
+    "up": 21,
+    "down": 14
    },
    {
     "cna": "Joomla",
@@ -265,16 +273,16 @@
     "down": 9
    },
    {
+    "cna": "GitHub_M",
+    "rescores": 4,
+    "up": 2,
+    "down": 2
+   },
+   {
     "cna": "ENISA",
     "rescores": 3,
     "up": 0,
     "down": 3
-   },
-   {
-    "cna": "GitHub_M",
-    "rescores": 3,
-    "up": 1,
-    "down": 2
    },
    {
     "cna": "INCIBE",
@@ -285,15 +293,15 @@
   ]
  },
  "catalog": {
-  "state_size": 430070,
-  "corpus_release": "cve_2026-12-18_1400Z",
+  "state_size": 434211,
+  "corpus_release": "cve_2026-12-25_0600Z",
   "totals": {
-   "rescore": 246,
+   "rescore": 256,
    "version_shift": 37,
-   "first_score": 6113,
+   "first_score": 6116,
    "score_removed": 8
   },
-  "events_total": 6404,
+  "events_total": 6417,
   "first_observed": "2026-07-15"
  }
 }

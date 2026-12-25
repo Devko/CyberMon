@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T15:19:58Z",
- "version": "20.1",
- "released": "2026-11-05",
+ "generated_at": "2026-12-25T07:07:45Z",
+ "version": "20.2",
+ "released": "2026-12-23",
  "groups": [
   {
    "name": "APT28",
@@ -410,6 +410,17 @@
     "Rocket Kitten",
     "Flying Kitten",
     "Operation Saffron Rose"
+   ],
+   "alt_count": 5
+  },
+  {
+   "name": "CyberAv3ngers",
+   "aliases": [
+    "Soldiers of Solomon",
+    "HYDRO KITTEN",
+    "UNC5691",
+    "Storm-0784",
+    "TGR-STA-1128"
    ],
    "alt_count": 5
   },
@@ -1091,7 +1102,7 @@
  "distribution": [
   {
    "alt_count": 0,
-   "n": 69
+   "n": 70
   },
   {
    "alt_count": 1,
@@ -1111,7 +1122,7 @@
   },
   {
    "alt_count": 5,
-   "n": 9
+   "n": 10
   },
   {
    "alt_count": 6,
@@ -1155,10 +1166,10 @@
   }
  ],
  "headline": {
-  "total_groups": 178,
-  "groups_with_aliases": 109,
-  "total_alias_strings": 430,
-  "distinct_alias_strings": 429,
+  "total_groups": 180,
+  "groups_with_aliases": 110,
+  "total_alias_strings": 435,
+  "distinct_alias_strings": 434,
   "most_renamed": "APT28",
   "most_renamed_alt_count": 15
  }

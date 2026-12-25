@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T15:19:58Z",
+ "generated_at": "2026-12-25T07:07:45Z",
  "roster_size": {
   "min_n": 2,
-  "current": 585,
-  "net_change": 55,
+  "current": 586,
+  "net_change": 56,
   "first_observed": "2026-07-18",
   "series": [
    {
@@ -553,6 +553,10 @@
    {
     "date": "2026-12-18",
     "size": 585
+   },
+   {
+    "date": "2026-12-25",
+    "size": 586
    }
   ]
  },
@@ -595,31 +599,31 @@
    },
    {
     "month": "2026-12",
-    "onboarded": 15,
+    "onboarded": 16,
     "departed": 1,
-    "renamed": 0,
-    "scope_changed": 1
+    "renamed": 1,
+    "scope_changed": 5
    }
   ],
   "totals": {
-   "onboarded": 57,
+   "onboarded": 58,
    "departed": 2,
-   "renamed": 2,
-   "scope_changed": 19
+   "renamed": 3,
+   "scope_changed": 23
   },
-  "events_total": 80,
+  "events_total": 86,
   "first_observed": "2026-07-21"
  },
  "roster_mix": {
-  "total": 585,
+  "total": 586,
   "by_type": [
    {
     "label": "Vendor",
-    "n": 472
+    "n": 473
    },
    {
     "label": "Open Source",
-    "n": 161
+    "n": 162
    },
    {
     "label": "Researcher",
@@ -653,7 +657,7 @@
   "by_role": [
    {
     "label": "CNA",
-    "n": 581
+    "n": 582
    },
    {
     "label": "Root",
@@ -679,7 +683,7 @@
   "by_tlr": [
    {
     "label": "mitre",
-    "n": 452
+    "n": 453
    },
    {
     "label": "CISA",
@@ -705,7 +709,7 @@
    },
    {
     "label": "redhat",
-    "n": 20
+    "n": 21
    },
    {
     "label": "INCIBE",
@@ -754,15 +758,15 @@
     "n": 15
    },
    {
+    "label": "UK",
+    "n": 14
+   },
+   {
     "label": "Australia",
     "n": 13
    },
    {
     "label": "Switzerland",
-    "n": 13
-   },
-   {
-    "label": "UK",
     "n": 13
    },
    {
@@ -912,13 +916,13 @@
   ]
  },
  "headline": {
-  "roster_total": 585,
+  "roster_total": 586,
   "top_type": "Vendor",
-  "top_type_n": 472,
+  "top_type_n": 473,
   "country_count": 45,
   "root_count": 6,
-  "mitre_n": 452,
+  "mitre_n": 453,
   "cisa_n": 93,
-  "assigning_n": 584
+  "assigning_n": 585
  }
 }

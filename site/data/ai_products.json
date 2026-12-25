@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:19:58Z",
+ "generated_at": "2026-12-25T07:07:45Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -127,7 +127,7 @@
   },
   {
    "year": 2024,
-   "published": 39924,
+   "published": 39923,
    "named": 33942,
    "ai": 445,
    "by_category": {
@@ -143,8 +143,8 @@
   },
   {
    "year": 2025,
-   "published": 48150,
-   "named": 43604,
+   "published": 48149,
+   "named": 43603,
    "ai": 692,
    "by_category": {
     "frameworks": 109,
@@ -159,18 +159,18 @@
   },
   {
    "year": 2026,
-   "published": 121193,
-   "named": 117693,
-   "ai": 3693,
+   "published": 125336,
+   "named": 121761,
+   "ai": 3883,
    "by_category": {
-    "frameworks": 262,
-    "serving": 449,
-    "platforms": 218,
-    "apps": 2764
+    "frameworks": 335,
+    "serving": 460,
+    "platforms": 226,
+    "apps": 2862
    },
    "top_product": {
     "label": "OpenClaw",
-    "n": 679
+    "n": 680
    }
   }
  ],
@@ -181,24 +181,24 @@
   "weights": [
    {
     "year": 2023,
-    "pct": 1.8
+    "pct": 1.7
    },
    {
     "year": 2024,
-    "pct": 9.0
+    "pct": 8.7
    },
    {
     "year": 2025,
-    "pct": 14.1
+    "pct": 13.5
    },
    {
     "year": 2026,
-    "pct": 75.1
+    "pct": 76.0
    }
   ]
  },
  "cwe": {
-  "n": 4918,
+  "n": 5108,
   "no_cwe": 8,
   "no_cwe_pct": 0.2,
   "baseline_no_cwe_pct": 10.3,
@@ -206,75 +206,75 @@
    {
     "cwe": "CWE-918",
     "name": "Server-side request forgery (SSRF)",
-    "n": 395,
-    "pct": 8.0,
+    "n": 399,
+    "pct": 7.8,
     "baseline_pct": 1.6
    },
    {
     "cwe": "CWE-22",
     "name": "Path traversal",
-    "n": 382,
-    "pct": 7.8,
+    "n": 388,
+    "pct": 7.6,
     "baseline_pct": 2.7
    },
    {
     "cwe": "CWE-94",
     "name": "Code injection",
-    "n": 252,
-    "pct": 5.1,
+    "n": 256,
+    "pct": 5.0,
     "baseline_pct": 1.2
    },
    {
     "cwe": "CWE-502",
     "name": "Deserialization of untrusted data",
-    "n": 246,
-    "pct": 5.0,
+    "n": 250,
+    "pct": 4.9,
     "baseline_pct": 1.2
    },
    {
     "cwe": "CWE-863",
     "name": "Incorrect authorization",
-    "n": 222,
-    "pct": 4.5,
+    "n": 238,
+    "pct": 4.7,
     "baseline_pct": 2.1
    },
    {
     "cwe": "CWE-862",
     "name": "Missing authorization",
-    "n": 217,
-    "pct": 4.4,
-    "baseline_pct": 5.0
+    "n": 229,
+    "pct": 4.5,
+    "baseline_pct": 5.1
    },
    {
     "cwe": "CWE-639",
     "name": "Authz bypass via user-controlled key",
-    "n": 166,
+    "n": 175,
     "pct": 3.4,
     "baseline_pct": 1.8
    },
    {
     "cwe": "CWE-79",
     "name": "Cross-site scripting",
-    "n": 157,
+    "n": 164,
     "pct": 3.2,
     "baseline_pct": 10.9
    },
    {
     "cwe": "CWE-78",
     "name": "OS command injection",
-    "n": 152,
-    "pct": 3.1,
-    "baseline_pct": 2.0
+    "n": 153,
+    "pct": 3.0,
+    "baseline_pct": 2.1
    },
    {
     "cwe": "CWE-306",
     "name": "Missing authentication",
-    "n": 136,
-    "pct": 2.8,
-    "baseline_pct": 1.5
+    "n": 147,
+    "pct": 2.9,
+    "baseline_pct": 1.6
    }
   ],
-  "top_share_pct": 47.3,
+  "top_share_pct": 47.0,
   "ai_specific": {
    "ids": [
     "CWE-1039",
@@ -285,20 +285,20 @@
   }
  },
  "exploited": {
-  "n": 4918,
-  "baseline_n": 233196,
+  "n": 5108,
+  "baseline_n": 237147,
   "kev": 12,
   "kev_pct": 0.2,
   "kev_baseline_pct": 0.3,
-  "kev_expected": 13.6,
+  "kev_expected": 14.2,
   "poc": 32,
-  "poc_pct": 0.7,
+  "poc_pct": 0.6,
   "poc_baseline_pct": 1.5,
-  "poc_expected": 73.9,
+  "poc_expected": 75.0,
   "nuclei": 138,
-  "nuclei_pct": 2.8,
+  "nuclei_pct": 2.7,
   "nuclei_baseline_pct": 0.9,
-  "nuclei_expected": 42.0,
+  "nuclei_expected": 43.4,
   "kev_cves": [
    {
     "cve": "CVE-2025-3248",
@@ -355,8 +355,8 @@
    "key": "openclaw",
    "label": "OpenClaw",
    "category": "apps",
-   "n": 679,
-   "all_years": 679,
+   "n": 680,
+   "all_years": 680,
    "first_year": 2026,
    "kev": 0,
    "poc": 0,
@@ -379,37 +379,49 @@
    "key": "mcp_servers",
    "label": "Named MCP servers",
    "category": "apps",
-   "n": 222,
-   "all_years": 222,
+   "n": 243,
+   "all_years": 243,
    "first_year": 2025,
    "kev": 0,
    "poc": 1,
    "top_cna": "GitHub_M",
-   "top_cna_pct": 44.6
-  },
-  {
-   "key": "praison",
-   "label": "PraisonAI",
-   "category": "apps",
-   "n": 180,
-   "all_years": 180,
-   "first_year": 2026,
-   "kev": 0,
-   "poc": 1,
-   "top_cna": "GitHub_M",
-   "top_cna_pct": 82.2
+   "top_cna_pct": 40.7
   },
   {
    "key": "open_webui",
    "label": "Open WebUI",
    "category": "apps",
-   "n": 176,
-   "all_years": 176,
+   "n": 212,
+   "all_years": 212,
    "first_year": 2024,
    "kev": 0,
    "poc": 0,
    "top_cna": "GitHub_M",
-   "top_cna_pct": 81.8
+   "top_cna_pct": 84.9
+  },
+  {
+   "key": "praison",
+   "label": "PraisonAI",
+   "category": "apps",
+   "n": 182,
+   "all_years": 182,
+   "first_year": 2026,
+   "kev": 0,
+   "poc": 1,
+   "top_cna": "GitHub_M",
+   "top_cna_pct": 81.3
+  },
+  {
+   "key": "flowise",
+   "label": "Flowise",
+   "category": "apps",
+   "n": 153,
+   "all_years": 153,
+   "first_year": 2024,
+   "kev": 0,
+   "poc": 5,
+   "top_cna": "GitHub_M",
+   "top_cna_pct": 48.4
   },
   {
    "key": "vllm",
@@ -424,23 +436,23 @@
    "top_cna_pct": 47.0
   },
   {
-   "key": "flowise",
-   "label": "Flowise",
-   "category": "apps",
-   "n": 149,
-   "all_years": 149,
-   "first_year": 2024,
+   "key": "nltk",
+   "label": "NLTK",
+   "category": "frameworks",
+   "n": 130,
+   "all_years": 133,
+   "first_year": 2021,
    "kev": 0,
-   "poc": 5,
-   "top_cna": "GitHub_M",
-   "top_cna_pct": 49.7
+   "poc": 0,
+   "top_cna": "@huntr_ai",
+   "top_cna_pct": 50.8
   },
   {
    "key": "nvidia_nemo",
    "label": "NVIDIA NeMo, Megatron and Merlin",
    "category": "frameworks",
-   "n": 123,
-   "all_years": 124,
+   "n": 125,
+   "all_years": 126,
    "first_year": 2021,
    "kev": 0,
    "poc": 0,
@@ -451,13 +463,25 @@
    "key": "mcp_sdk",
    "label": "Model Context Protocol SDKs and tools",
    "category": "apps",
-   "n": 105,
-   "all_years": 105,
+   "n": 118,
+   "all_years": 118,
    "first_year": 2025,
    "kev": 0,
    "poc": 0,
    "top_cna": "GitHub_M",
-   "top_cna_pct": 79.0
+   "top_cna_pct": 70.3
+  },
+  {
+   "key": "claw_family",
+   "label": "Other OpenClaw-style agents (NemoClaw, PicoClaw, GoClaw, NanoClaw)",
+   "category": "apps",
+   "n": 105,
+   "all_years": 105,
+   "first_year": 2026,
+   "kev": 0,
+   "poc": 0,
+   "top_cna": "VulDB",
+   "top_cna_pct": 61.0
   },
   {
    "key": "mlflow",
@@ -470,18 +494,6 @@
    "poc": 0,
    "top_cna": "@huntr_ai",
    "top_cna_pct": 46.6
-  },
-  {
-   "key": "claw_family",
-   "label": "Other OpenClaw-style agents (NemoClaw, PicoClaw, GoClaw, NanoClaw)",
-   "category": "apps",
-   "n": 103,
-   "all_years": 103,
-   "first_year": 2026,
-   "kev": 0,
-   "poc": 0,
-   "top_cna": "VulDB",
-   "top_cna_pct": 62.1
   },
   {
    "key": "lollms",
@@ -518,62 +530,50 @@
    "poc": 0,
    "top_cna": "GitHub_M",
    "top_cna_pct": 89.3
-  },
-  {
-   "key": "nltk",
-   "label": "NLTK",
-   "category": "frameworks",
-   "n": 73,
-   "all_years": 76,
-   "first_year": 2021,
-   "kev": 0,
-   "poc": 0,
-   "top_cna": "VulnCheck",
-   "top_cna_pct": 53.4
   }
  ],
  "product_count": 152,
  "cnas": {
-  "n": 4918,
-  "cna_count": 42,
+  "n": 5108,
+  "cna_count": 43,
   "top": [
    {
     "cna": "GitHub_M",
-    "n": 1334,
-    "pct": 27.1
+    "n": 1370,
+    "pct": 26.8
    },
    {
     "cna": "VulnCheck",
-    "n": 1228,
-    "pct": 25.0
+    "n": 1274,
+    "pct": 24.9
    },
    {
     "cna": "@huntr_ai",
-    "n": 703,
-    "pct": 14.3
+    "n": 772,
+    "pct": 15.1
    },
    {
     "cna": "VulDB",
-    "n": 509,
-    "pct": 10.3
+    "n": 523,
+    "pct": 10.2
    },
    {
     "cna": "ibm",
-    "n": 296,
+    "n": 307,
     "pct": 6.0
    }
   ],
-  "top3_pct": 66.4
+  "top3_pct": 66.9
  },
  "headline": {
   "latest_year": 2025,
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3693,
-  "current_share_pct": 3.0,
+  "current_ai": 3883,
+  "current_share_pct": 3.1,
   "lead_label": "OpenClaw",
-  "lead_n": 679,
-  "lead_pct": 13.8
+  "lead_n": 680,
+  "lead_pct": 13.3
  }
 }

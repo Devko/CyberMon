@@ -1,6 +1,6 @@
 {
  "baseline_date": "2026-07-18",
- "last_observed": "2026-12-18",
+ "last_observed": "2026-12-25",
  "orgs": {
   "2N": {
    "cna_id": "CNA-2025-0060",
@@ -440,7 +440,7 @@
    "cna_id": "CNA-2020-0010",
    "country": "Germany",
    "org": "CERT@VDE",
-   "scope": "016516f78e32",
+   "scope": "84c500783a00",
    "type": "CERT"
   },
   "CIRCL": {
@@ -576,6 +576,13 @@
    "scope": "472e6f908a4e",
    "type": "Open Source + Vendor"
   },
+  "ChoreoLabs": {
+   "cna_id": "CNA-2023-0076",
+   "country": "USA",
+   "org": "Choreo Labs LLC",
+   "scope": "951467c23c7a",
+   "type": "Hosted Service + Open Source + Vendor"
+  },
   "Chrome": {
    "cna_id": "CNA-2011-0003",
    "country": "USA",
@@ -616,6 +623,13 @@
    "country": "USA",
    "org": "ClickHouse, Inc.",
    "scope": "640b6ea6916c",
+   "type": "Open Source + Vendor"
+  },
+  "Collabora_Productivity": {
+   "cna_id": "CNA-2026-0106",
+   "country": "UK",
+   "org": "Collabora Productivity Ltd.",
+   "scope": "6fce792fbb2c",
    "type": "Open Source + Vendor"
   },
   "Commvault": {
@@ -1321,7 +1335,7 @@
   "IDEMIA": {
    "cna_id": "CNA-2023-0014",
    "country": "France",
-   "org": "IDEMIA",
+   "org": "IDEMIA Public Security",
    "scope": "499488990079",
    "type": "Researcher + Vendor"
   },
@@ -2921,13 +2935,6 @@
    "scope": "55150b126a9b",
    "type": "Open Source + Vendor"
   },
-  "WSO2": {
-   "cna_id": "CNA-2023-0076",
-   "country": "USA",
-   "org": "WSO2 LLC",
-   "scope": "25c583c9433d",
-   "type": "Hosted Service + Open Source + Vendor"
-  },
   "WatchGuard": {
    "cna_id": "CNA-2023-0013",
    "country": "USA",
@@ -3779,14 +3786,14 @@
    "cna_id": "CNA-2018-0014",
    "country": "USA",
    "org": "PHP Group",
-   "scope": "c3a79533bf03",
+   "scope": "d782c7ae2f0d",
    "type": "Open Source + Vendor"
   },
   "postiz": {
    "cna_id": "CNA-2026-0055",
    "country": "USA",
    "org": "Postiz",
-   "scope": "0dfa36939001",
+   "scope": "660b7d469486",
    "type": "Hosted Service + Open Source + Vendor"
   },
   "pretix": {
@@ -4646,6 +4653,10 @@
   [
    "2026-12-18",
    585
+  ],
+  [
+   "2026-12-25",
+   586
   ]
  ],
  "version": 1

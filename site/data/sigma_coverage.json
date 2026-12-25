@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-18T15:19:58Z",
- "as_of": "2026-12-18",
+ "generated_at": "2026-12-25T07:07:45Z",
+ "as_of": "2026-12-25",
  "source": {
-  "commit": "9860d0e7c7dff5cb1bc465b3fb4f0c9a781a1072",
-  "commit_date": "2026-12-17"
+  "commit": "7e5653f48a85fd2e12f79f2ead7451776e49dce0",
+  "commit_date": "2026-12-22"
  },
  "catalog": {
-  "rules": 3980,
-  "active": 3806,
+  "rules": 3981,
+  "active": 3807,
   "deprecated": 174,
-  "technique_tagged": 3499,
-  "mapped": 3499,
-  "active_mapped": 3336,
-  "files": 3980,
+  "technique_tagged": 3500,
+  "mapped": 3500,
+  "active_mapped": 3337,
+  "files": 3981,
   "skipped": 0,
   "future_dated": 0,
   "first_rule_date": "2017-01-01",
@@ -181,8 +181,8 @@
    "added": 50,
    "deprecated": 0,
    "techniques": 155,
-   "covered": 113,
-   "pct": 72.9
+   "covered": 114,
+   "pct": 73.5
   },
   {
    "quarter": "2020Q4",
@@ -453,7 +453,7 @@
    "start": "2026-10-01",
    "end": "2026-12-31",
    "partial": true,
-   "added": 17,
+   "added": 18,
    "deprecated": 2,
    "techniques": 227,
    "covered": 171,
@@ -518,7 +518,7 @@
   {
    "year": 2026,
    "partial": true,
-   "added": 124,
+   "added": 125,
    "deprecated": 8
   }
  ],
@@ -536,13 +536,13 @@
  "lag": {
   "follow_up_days": 730,
   "debut_after": "1.0",
-  "debut_through": "2024-12-18",
+  "debut_through": "2024-12-25",
   "n": 124,
   "before_debut": 50,
   "within_year": 16,
   "later": 32,
   "none": 26,
-  "median_days": 275,
+  "median_days": 273,
   "median_at_least_days": null,
   "median_exact": true
  },
@@ -554,7 +554,7 @@
    "within_year": 5,
    "later": 7,
    "none": 1,
-   "min_follow_up_days": 2978,
+   "min_follow_up_days": 2985,
    "full_year": true
   },
   {
@@ -564,7 +564,7 @@
    "within_year": 4,
    "later": 9,
    "none": 5,
-   "min_follow_up_days": 2613,
+   "min_follow_up_days": 2620,
    "full_year": true
   },
   {
@@ -574,7 +574,7 @@
    "within_year": 4,
    "later": 10,
    "none": 8,
-   "min_follow_up_days": 2243,
+   "min_follow_up_days": 2250,
    "full_year": true
   },
   {
@@ -584,7 +584,7 @@
    "within_year": 2,
    "later": 5,
    "none": 2,
-   "min_follow_up_days": 1884,
+   "min_follow_up_days": 1891,
    "full_year": true
   },
   {
@@ -594,7 +594,7 @@
    "within_year": 1,
    "later": 0,
    "none": 2,
-   "min_follow_up_days": 1515,
+   "min_follow_up_days": 1522,
    "full_year": true
   },
   {
@@ -604,7 +604,7 @@
    "within_year": 0,
    "later": 1,
    "none": 6,
-   "min_follow_up_days": 1144,
+   "min_follow_up_days": 1151,
    "full_year": true
   },
   {
@@ -614,7 +614,7 @@
    "within_year": 0,
    "later": 0,
    "none": 2,
-   "min_follow_up_days": 778,
+   "min_follow_up_days": 785,
    "full_year": true
   },
   {
@@ -624,7 +624,7 @@
    "within_year": 0,
    "later": 0,
    "none": 12,
-   "min_follow_up_days": 416,
+   "min_follow_up_days": 423,
    "full_year": true
   },
   {
@@ -634,7 +634,7 @@
    "within_year": 0,
    "later": 0,
    "none": 10,
-   "min_follow_up_days": 66,
+   "min_follow_up_days": 73,
    "full_year": false
   }
  ],
@@ -746,8 +746,8 @@
   }
  ],
  "attack": {
-  "version": "20.1",
-  "released": "2026-11-05",
+  "version": "20.2",
+  "released": "2026-12-23",
   "first_version": "1.0",
   "first_released": "2018-01-17",
   "synced": [
@@ -793,7 +793,8 @@
    "19.1",
    "19.2",
    "20.0",
-   "20.1"
+   "20.1",
+   "20.2"
   ],
   "tactics": [
    {
@@ -1892,8 +1893,8 @@
    ],
    "debut": "2.0",
    "debut_date": "2018-04-18",
-   "first_rule": "2017-06-30",
-   "rules": 149
+   "first_rule": "2017-01-01",
+   "rules": 155
   },
   {
    "id": "T1195",
@@ -2294,8 +2295,8 @@
    ],
    "debut": "6.0",
    "debut_date": "2019-10-23",
-   "first_rule": "2020-10-16",
-   "rules": 13
+   "first_rule": "2020-07-22",
+   "rules": 14
   },
   {
    "id": "T1525",

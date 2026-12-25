@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:19:58Z",
+ "generated_at": "2026-12-25T07:07:45Z",
  "min_n": 500,
  "years": [
   {
@@ -244,18 +244,18 @@
   },
   {
    "year": 2024,
-   "n": 39924,
-   "missing_cwe": 5362,
+   "n": 39923,
+   "missing_cwe": 5363,
    "pct_missing_cwe": 13.4,
    "missing_cvss": 2213,
    "pct_missing_cvss": 5.5,
-   "missing_affected": 2127,
+   "missing_affected": 2128,
    "pct_missing_affected": 5.3
   },
   {
    "year": 2025,
-   "n": 48150,
-   "missing_cwe": 5624,
+   "n": 48149,
+   "missing_cwe": 5623,
    "pct_missing_cwe": 11.7,
    "missing_cvss": 2955,
    "pct_missing_cvss": 6.1,
@@ -264,13 +264,13 @@
   },
   {
    "year": 2026,
-   "n": 121193,
-   "missing_cwe": 10881,
-   "pct_missing_cwe": 9.0,
-   "missing_cvss": 7702,
-   "pct_missing_cvss": 6.4,
-   "missing_affected": 3364,
-   "pct_missing_affected": 2.8
+   "n": 125336,
+   "missing_cwe": 11380,
+   "pct_missing_cwe": 9.1,
+   "missing_cvss": 8160,
+   "pct_missing_cvss": 6.5,
+   "missing_affected": 3446,
+   "pct_missing_affected": 2.7
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T15:19:58Z",
- "version": "20.1",
- "released": "2026-11-05",
+ "generated_at": "2026-12-25T07:07:45Z",
+ "version": "20.2",
+ "released": "2026-12-23",
  "rules_version": 1,
  "schemes": [
   {
@@ -9,24 +9,24 @@
    "label": "Microsoft",
    "doc": "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming",
    "forms": "adjective + weather family (Forest Blizzard, Volt Typhoon, Octo Tempest); Storm-NNNN; retired: DEV-NNNN and chemical elements (STRONTIUM)",
-   "actors": 52,
-   "names": 98
+   "actors": 53,
+   "names": 99
   },
   {
    "id": "crowdstrike",
    "label": "CrowdStrike",
    "doc": "https://www.crowdstrike.com/en-us/adversaries/",
    "forms": "adjective + animal (Fancy Bear, Wicked Panda, Scattered Spider)",
-   "actors": 49,
-   "names": 52
+   "actors": 50,
+   "names": 53
   },
   {
    "id": "mandiant",
    "label": "Mandiant",
    "doc": "https://cloud.google.com/blog/topics/threat-intelligence/how-mandiant-tracks-uncategorized-threat-actors",
    "forms": "APTnn, FINnn, UNCnnnn, TEMP.name",
-   "actors": 45,
-   "names": 55
+   "actors": 46,
+   "names": 56
   },
   {
    "id": "secureworks",
@@ -41,8 +41,8 @@
    "label": "Unit 42",
    "doc": "https://unit42.paloaltonetworks.com/threat-actor-groups-tracked-by-palo-alto-networks-unit-42/",
    "forms": "adjective + constellation (Stately Taurus, Fighting Ursa, Muddled Libra); CL-STA-NNNN; TGR-STA-NNNN",
-   "actors": 7,
-   "names": 7
+   "actors": 8,
+   "names": 8
   },
   {
    "id": "proofpoint",
@@ -103,9 +103,9 @@
   }
  ],
  "coverage": {
-  "names": 539,
-  "classified": 297,
-  "no_rule": 238,
+  "names": 545,
+  "classified": 301,
+  "no_rule": 240,
   "ambiguous": 1,
   "exception": 3
  },
@@ -1753,6 +1753,47 @@
      "name": "Operation Saffron Rose",
      "status": "no_rule",
      "scheme": null
+    }
+   ]
+  },
+  {
+   "name": "CyberAv3ngers",
+   "schemes": [
+    "microsoft",
+    "crowdstrike",
+    "mandiant",
+    "unit42"
+   ],
+   "names": [
+    {
+     "name": "CyberAv3ngers",
+     "status": "no_rule",
+     "scheme": null
+    },
+    {
+     "name": "Soldiers of Solomon",
+     "status": "no_rule",
+     "scheme": null
+    },
+    {
+     "name": "HYDRO KITTEN",
+     "status": "classified",
+     "scheme": "crowdstrike"
+    },
+    {
+     "name": "UNC5691",
+     "status": "classified",
+     "scheme": "mandiant"
+    },
+    {
+     "name": "Storm-0784",
+     "status": "classified",
+     "scheme": "microsoft"
+    },
+    {
+     "name": "TGR-STA-1128",
+     "status": "classified",
+     "scheme": "unit42"
     }
    ]
   },
@@ -3792,10 +3833,10 @@
   }
  ],
  "headline": {
-  "actors": 109,
-  "placed": 90,
-  "two_plus": 62,
-  "three_plus": 40,
+  "actors": 110,
+  "placed": 91,
+  "two_plus": 63,
+  "three_plus": 41,
   "max_schemes": 8
  }
 }

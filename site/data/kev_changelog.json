@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:19:58Z",
+ "generated_at": "2026-12-25T07:07:45Z",
  "min_n": 10,
  "months": [
   {
@@ -454,9 +454,9 @@
    "month": "2026-12",
    "due_date": 0,
    "ransomware_flag": 5,
-   "text": 1,
-   "removed": 0,
-   "total": 6
+   "text": 31,
+   "removed": 2,
+   "total": 38
   }
  ],
  "flips": {
@@ -689,6 +689,13 @@
     "last_change": "2025-12-22"
    },
    {
+    "cve": "CVE-2020-16013",
+    "vendor": "Google",
+    "product": "Chromium V8",
+    "edits": 9,
+    "last_change": "2026-12-25"
+   },
+   {
     "cve": "CVE-2020-8260",
     "vendor": "Ivanti",
     "product": "Pulse Connect Secure",
@@ -738,18 +745,11 @@
     "last_change": "2024-09-27"
    },
    {
-    "cve": "CVE-2019-11539",
-    "vendor": "Ivanti",
-    "product": "Pulse Connect Secure and Pulse Policy Secure",
+    "cve": "CVE-2018-7600",
+    "vendor": "Drupal",
+    "product": "Drupal core",
     "edits": 8,
-    "last_change": "2024-09-27"
-   },
-   {
-    "cve": "CVE-2019-1215",
-    "vendor": "Microsoft",
-    "product": "Windows",
-    "edits": 8,
-    "last_change": "2024-09-27"
+    "last_change": "2026-12-25"
    }
   ],
   "removals": [
@@ -815,22 +815,36 @@
     "product": "Velociraptor",
     "listed": "2025-10-14",
     "removed": "2025-11-13"
+   },
+   {
+    "cve": "CVE-2026-80325",
+    "vendor": "Ping Identity",
+    "product": "PingIDM",
+    "listed": "2026-12-04",
+    "removed": "2026-12-25"
+   },
+   {
+    "cve": "CVE-2026-80326",
+    "vendor": "Ping Identity",
+    "product": "PingIDM",
+    "listed": "2026-12-04",
+    "removed": "2026-12-25"
    }
   ]
  },
  "catalog": {
-  "entries": 1853,
-  "removed_total": 9,
-  "events_total": 4506,
-  "edits_total": 2955,
-  "additions_excluded": 1551,
+  "entries": 1867,
+  "removed_total": 11,
+  "events_total": 4554,
+  "edits_total": 2987,
+  "additions_excluded": 1567,
   "first_observed": "2021-12-23",
-  "last_observed": "2026-12-18",
+  "last_observed": "2026-12-25",
   "backfill_captures": 53
  },
  "headline": {
-  "edits_total": 2955,
-  "edits_per_100_entries": 159.5,
+  "edits_total": 2987,
+  "edits_per_100_entries": 160.0,
   "pct_flag_flips": 4.2
  },
  "flag_lag": {

@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T15:19:58Z",
+ "generated_at": "2026-12-25T07:07:45Z",
  "matched": {
-  "total_kev": 1853,
-  "matched_cve": 1853,
+  "total_kev": 1867,
+  "matched_cve": 1867,
   "unmatched_cve": 0
  },
  "launch_backfill": {
@@ -40,12 +40,12 @@
   },
   {
    "year": 2026,
-   "n": 369,
-   "median_days": 11.0,
+   "n": 383,
+   "median_days": 9.0,
    "p25_days": 1.0,
-   "p75_days": 167.0,
-   "pct_negative": 1.9,
-   "pct_over_365d": 19.0
+   "p75_days": 146.5,
+   "pct_negative": 1.8,
+   "pct_over_365d": 18.3
   }
  ],
  "latency_buckets": [
@@ -56,38 +56,38 @@
   },
   {
    "bucket": "0-7d",
-   "n": 394,
-   "pct": 39.9
+   "n": 407,
+   "pct": 40.7
   },
   {
    "bucket": "8-30d",
-   "n": 124,
-   "pct": 12.6
+   "n": 125,
+   "pct": 12.5
   },
   {
    "bucket": "31-90d",
    "n": 98,
-   "pct": 9.9
+   "pct": 9.8
   },
   {
    "bucket": "91-365d",
    "n": 125,
-   "pct": 12.7
+   "pct": 12.5
   },
   {
    "bucket": "1-3y",
    "n": 88,
-   "pct": 8.9
+   "pct": 8.8
   },
   {
    "bucket": "3-5y",
    "n": 50,
-   "pct": 5.1
+   "pct": 5.0
   },
   {
    "bucket": "5-10y",
    "n": 49,
-   "pct": 5.0
+   "pct": 4.9
   },
   {
    "bucket": "10y+",
@@ -182,38 +182,38 @@
   },
   {
    "year": 2026,
-   "n": 369,
+   "n": 383,
    "over_1y": 70,
-   "pct_over_1y": 19.0,
+   "pct_over_1y": 18.3,
    "buckets": [
     {
      "bucket": "1-3y",
      "n": 30,
-     "pct": 8.1
+     "pct": 7.8
     },
     {
      "bucket": "3-5y",
      "n": 17,
-     "pct": 4.6
+     "pct": 4.4
     },
     {
      "bucket": "5-10y",
      "n": 8,
-     "pct": 2.2
+     "pct": 2.1
     },
     {
      "bucket": "10y+",
      "n": 15,
-     "pct": 4.1
+     "pct": 3.9
     }
    ]
   }
  ],
  "oldest_recent": {
   "window_days": 365,
-  "since": "2025-12-19",
-  "until": "2026-12-18",
-  "n_listed": 372,
+  "since": "2025-12-26",
+  "until": "2026-12-25",
+  "n_listed": 384,
   "n_over_10y": 15,
   "entries": [
    {
@@ -316,7 +316,7 @@
   },
   {
    "year": 2026,
-   "n": 369,
+   "n": 383,
    "median_days": 3.0,
    "p25_days": 3.0,
    "p75_days": 14.0

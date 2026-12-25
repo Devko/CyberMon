@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:19:58Z",
+ "generated_at": "2026-12-25T07:07:45Z",
  "min_n": 10,
  "years": [
   {
@@ -34,14 +34,14 @@
   },
   {
    "year": 2026,
-   "total": 369,
+   "total": 383,
    "known": 30,
-   "pct_known": 8.1
+   "pct_known": 7.8
   }
  ],
  "catalog": {
-  "total": 1853,
+  "total": 1867,
   "known": 366,
-  "pct_known": 19.8
+  "pct_known": 19.6
  }
 }

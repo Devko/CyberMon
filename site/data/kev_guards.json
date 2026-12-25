@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:19:58Z",
+ "generated_at": "2026-12-25T07:07:45Z",
  "min_n": 10,
  "min_vendor_entries": 5,
  "years": [
@@ -35,9 +35,9 @@
   },
   {
    "year": 2026,
-   "total": 369,
+   "total": 383,
    "security": 64,
-   "pct_security": 17.3
+   "pct_security": 16.7
   }
  ],
  "vendors": [
@@ -63,12 +63,12 @@
   },
   {
    "vendor": "Apple",
-   "entries": 98,
-   "dated_entries": 98,
+   "entries": 99,
+   "dated_entries": 99,
    "security_entries": 0,
    "pct_security": 0.0,
    "first_added": "2021-11-03",
-   "last_added": "2026-12-16",
+   "last_added": "2026-12-22",
    "median_gap_days": 0.0
   },
   {
@@ -172,6 +172,16 @@
    "median_gap_days": 8.0
   },
   {
+   "vendor": "Mitel",
+   "entries": 20,
+   "dated_entries": 20,
+   "security_entries": 0,
+   "pct_security": 0.0,
+   "first_added": "2022-03-25",
+   "last_added": "2026-12-18",
+   "median_gap_days": 0.0
+  },
+  {
    "vendor": "SonicWall",
    "entries": 20,
    "dated_entries": 20,
@@ -260,16 +270,6 @@
    "first_added": "2021-11-03",
    "last_added": "2025-10-06",
    "median_gap_days": 12.5
-  },
-  {
-   "vendor": "Mitel",
-   "entries": 12,
-   "dated_entries": 12,
-   "security_entries": 0,
-   "pct_security": 0.0,
-   "first_added": "2022-03-25",
-   "last_added": "2026-11-25",
-   "median_gap_days": 0.0
   },
   {
    "vendor": "Qualcomm",
@@ -502,6 +502,16 @@
    "median_gap_days": 252.0
   },
   {
+   "vendor": "Acronis",
+   "entries": 5,
+   "dated_entries": 5,
+   "security_entries": 0,
+   "pct_security": 0.0,
+   "first_added": "2024-07-29",
+   "last_added": "2026-12-18",
+   "median_gap_days": 46.5
+  },
+  {
    "vendor": "DrayTek",
    "entries": 5,
    "dated_entries": 5,
@@ -609,15 +619,15 @@
    "pct_known": 33.8
   },
   "other": {
-   "total": 1619,
+   "total": 1633,
    "known": 287,
-   "pct_known": 17.7
+   "pct_known": 17.6
   }
  },
  "catalog": {
-  "total": 1853,
+  "total": 1867,
   "security": 234,
-  "pct_security": 12.6,
+  "pct_security": 12.5,
   "classifier_version": 2,
   "classifier_rules": 35
  }

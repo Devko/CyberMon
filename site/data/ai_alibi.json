@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:19:58Z",
+ "generated_at": "2026-12-25T07:07:45Z",
  "eras": [
   {
    "id": "chatgpt",
@@ -189,13 +189,13 @@
      {
       "year": 2002,
       "value": -95.0,
-      "n": 403,
+      "n": 402,
       "provisional": false
      },
      {
       "year": 2003,
-      "value": -14.0,
-      "n": 381,
+      "value": -13.0,
+      "n": 383,
       "provisional": false
      },
      {
@@ -249,13 +249,13 @@
      {
       "year": 2012,
       "value": -22.0,
-      "n": 830,
+      "n": 828,
       "provisional": false
      },
      {
       "year": 2013,
       "value": -7.0,
-      "n": 556,
+      "n": 555,
       "provisional": false
      },
      {
@@ -314,7 +314,7 @@
      },
      {
       "year": 2023,
-      "value": 19.5,
+      "value": 20.0,
       "n": 362,
       "provisional": false
      },
@@ -358,14 +358,14 @@
      },
      {
       "year": 2002,
-      "value": 95.5,
-      "n": 403,
+      "value": 95.8,
+      "n": 402,
       "provisional": false
      },
      {
       "year": 2003,
-      "value": 94.8,
-      "n": 381,
+      "value": 94.3,
+      "n": 383,
       "provisional": false
      },
      {
@@ -418,14 +418,14 @@
      },
      {
       "year": 2012,
-      "value": 88.4,
-      "n": 830,
+      "value": 88.5,
+      "n": 828,
       "provisional": false
      },
      {
       "year": 2013,
       "value": 75.5,
-      "n": 556,
+      "n": 555,
       "provisional": false
      },
      {
@@ -484,7 +484,7 @@
      },
      {
       "year": 2023,
-      "value": 40.9,
+      "value": 40.6,
       "n": 362,
       "provisional": false
      },
@@ -528,14 +528,14 @@
      },
      {
       "year": 2002,
-      "value": 95.3,
-      "n": 403,
+      "value": 95.5,
+      "n": 402,
       "provisional": false
      },
      {
       "year": 2003,
-      "value": 90.6,
-      "n": 381,
+      "value": 90.1,
+      "n": 383,
       "provisional": false
      },
      {
@@ -589,13 +589,13 @@
      {
       "year": 2012,
       "value": 82.2,
-      "n": 830,
+      "n": 828,
       "provisional": false
      },
      {
       "year": 2013,
-      "value": 67.8,
-      "n": 556,
+      "value": 67.9,
+      "n": 555,
       "provisional": false
      },
      {
@@ -654,7 +654,7 @@
      },
      {
       "year": 2023,
-      "value": 26.5,
+      "value": 26.2,
       "n": 362,
       "provisional": false
      },
@@ -680,7 +680,7 @@
   "unit": "days",
   "faster": "down",
   "horizon_days": 90,
-  "observed_through": "2026-09-19",
+  "observed_through": "2026-09-26",
   "first_year": 2000,
   "last_year": 2026,
   "years": [
@@ -705,13 +705,13 @@
    {
     "year": 2003,
     "value": -3.0,
-    "n": 220,
+    "n": 222,
     "provisional": false
    },
    {
     "year": 2004,
     "value": -8.0,
-    "n": 273,
+    "n": 274,
     "provisional": false
    },
    {
@@ -765,7 +765,7 @@
    {
     "year": 2013,
     "value": -5.0,
-    "n": 402,
+    "n": 401,
     "provisional": false
    },
    {
@@ -824,8 +824,8 @@
    },
    {
     "year": 2023,
-    "value": 6.5,
-    "n": 248,
+    "value": 7.0,
+    "n": 249,
     "provisional": false
    },
    {
@@ -842,8 +842,8 @@
    },
    {
     "year": 2026,
-    "value": 29.0,
-    "n": 101,
+    "value": 28.5,
+    "n": 102,
     "provisional": true
    }
   ]
@@ -866,7 +866,7 @@
       "early": {
        "value": -33.0,
        "years": 5,
-       "n": 1092
+       "n": 1095
       },
       "pre": {
        "value": 0.4,
@@ -874,13 +874,13 @@
        "n": 3318
       },
       "post": {
-       "value": 11.8,
+       "value": 12.0,
        "years": 2,
-       "n": 327
+       "n": 328
       },
-      "era_shift": 11.4,
-      "pct_banked": 74.6,
-      "shift_share_pct": -25.4,
+      "era_shift": 11.6,
+      "pct_banked": 74.2,
+      "shift_share_pct": -25.8,
       "verdict": "decelerated"
      },
      {
@@ -890,7 +890,7 @@
       "early": {
        "value": -33.0,
        "years": 5,
-       "n": 1092
+       "n": 1095
       },
       "pre": {
        "value": 1.4,
@@ -914,12 +914,12 @@
       "early": {
        "value": -33.0,
        "years": 5,
-       "n": 1092
+       "n": 1095
       },
       "pre": {
-       "value": 6.1,
+       "value": 6.2,
        "years": 5,
-       "n": 1181
+       "n": 1182
       },
       "post": {
        "value": null,
@@ -945,9 +945,9 @@
       "cut_year": 2021,
       "post_start_year": 2023,
       "early": {
-       "value": -212.7,
+       "value": -212.5,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
        "value": -0.2,
@@ -955,13 +955,13 @@
        "n": 4470
       },
       "post": {
-       "value": 75.2,
+       "value": 75.5,
        "years": 2,
        "n": 563
       },
-      "era_shift": 75.4,
-      "pct_banked": 73.8,
-      "shift_share_pct": -26.2,
+      "era_shift": 75.7,
+      "pct_banked": 73.7,
+      "shift_share_pct": -26.3,
       "verdict": "decelerated"
      },
      {
@@ -969,9 +969,9 @@
       "cut_year": 2022,
       "post_start_year": 2024,
       "early": {
-       "value": -212.7,
+       "value": -212.5,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
        "value": 1.4,
@@ -993,12 +993,12 @@
       "cut_year": 2024,
       "post_start_year": 2026,
       "early": {
-       "value": -212.7,
+       "value": -212.5,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
-       "value": 31.7,
+       "value": 31.8,
        "years": 5,
        "n": 1956
       },
@@ -1026,9 +1026,9 @@
       "cut_year": 2021,
       "post_start_year": 2023,
       "early": {
-       "value": 96.6,
+       "value": 96.5,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
        "value": 74.1,
@@ -1036,13 +1036,13 @@
        "n": 4470
       },
       "post": {
-       "value": 29.9,
+       "value": 29.8,
        "years": 2,
        "n": 563
       },
-      "era_shift": -44.2,
-      "pct_banked": 33.7,
-      "shift_share_pct": -66.3,
+      "era_shift": -44.3,
+      "pct_banked": 33.6,
+      "shift_share_pct": -66.4,
       "verdict": "decelerated"
      },
      {
@@ -1050,9 +1050,9 @@
       "cut_year": 2022,
       "post_start_year": 2024,
       "early": {
-       "value": 96.6,
+       "value": 96.5,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
        "value": 68.5,
@@ -1074,9 +1074,9 @@
       "cut_year": 2024,
       "post_start_year": 2026,
       "early": {
-       "value": 96.6,
+       "value": 96.5,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
        "value": 50.0,
@@ -1107,9 +1107,9 @@
       "cut_year": 2021,
       "post_start_year": 2023,
       "early": {
-       "value": 95.7,
+       "value": 95.6,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
        "value": 47.1,
@@ -1117,13 +1117,13 @@
        "n": 4470
       },
       "post": {
-       "value": 18.9,
+       "value": 18.8,
        "years": 2,
        "n": 563
       },
-      "era_shift": -28.2,
-      "pct_banked": 63.3,
-      "shift_share_pct": -36.7,
+      "era_shift": -28.3,
+      "pct_banked": 63.2,
+      "shift_share_pct": -36.8,
       "verdict": "decelerated"
      },
      {
@@ -1131,9 +1131,9 @@
       "cut_year": 2022,
       "post_start_year": 2024,
       "early": {
-       "value": 95.7,
+       "value": 95.6,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
        "value": 44.4,
@@ -1155,12 +1155,12 @@
       "cut_year": 2024,
       "post_start_year": 2026,
       "early": {
-       "value": 95.7,
+       "value": 95.6,
        "years": 5,
-       "n": 1781
+       "n": 1782
       },
       "pre": {
-       "value": 33.1,
+       "value": 33.0,
        "years": 5,
        "n": 1956
       },
@@ -1769,7 +1769,7 @@
      },
      {
       "month": "2026-09",
-      "index": 66.3,
+      "index": 66.5,
       "sources": 5
      },
      {
@@ -1779,7 +1779,7 @@
      },
      {
       "month": "2026-11",
-      "index": 53.3,
+      "index": 53.5,
       "sources": 5
      }
     ]
@@ -1792,7 +1792,7 @@
    },
    {
     "year": 2023,
-    "value": 6.5
+    "value": 7.0
    },
    {
     "year": 2024,
@@ -1805,12 +1805,12 @@
    "term_id": "agentic_ai",
    "label": "Agentic AI",
    "index_first": 0.0,
-   "index_last": 53.3,
+   "index_last": 53.5,
    "month_first": "2022-01",
    "month_last": "2026-11",
    "clock_min": 5.0,
    "clock_max": 17.0,
-   "clock_mean": 9.5,
+   "clock_mean": 9.7,
    "clock_year_first": 2022,
    "clock_year_last": 2024
   }
@@ -1820,9 +1820,9 @@
   "era_label": "ChatGPT",
   "cut_year": 2021,
   "verdict": "decelerated",
-  "pct_banked": 74.6,
+  "pct_banked": 74.2,
   "pre": 0.4,
-  "post": 11.8,
+  "post": 12.0,
   "milestones": 14,
   "no_uplift_reports": 2,
   "cells": 12,
