@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T07:07:45Z",
+ "generated_at": "2026-12-25T09:29:37Z",
  "current_year": 2026,
  "lister": {
   "name": "CSAF Lister des Bundesamts f\u00fcr Sicherheit in der Informationstechnik",
   "url": "https://wid.cert-bund.de/.well-known/csaf-aggregator/aggregator.json",
-  "last_updated": "2026-12-25T07:00:48.229+00:00",
+  "last_updated": "2026-12-25T10:00:48.098+00:00",
   "listed": 15,
   "providers": 14,
   "publishers": 1
@@ -787,61 +787,61 @@
    }
   },
   {
+   "name": "Open-Xchange GmbH",
+   "category": "vendor",
+   "role": "csaf_trusted_provider",
+   "kind": "provider",
+   "status": "measured",
+   "detail": "",
+   "measured_on": "2026-12-25",
+   "documents": 24,
+   "undated": 0,
    "by_year": [
     {
-     "n": 2,
-     "year": 2022
+     "year": 2022,
+     "n": 2
     },
     {
-     "n": 7,
-     "year": 2023
+     "year": 2023,
+     "n": 7
     },
     {
-     "n": 8,
-     "year": 2024
+     "year": 2024,
+     "n": 8
     },
     {
-     "n": 4,
-     "year": 2025
+     "year": 2025,
+     "n": 4
     },
     {
-     "n": 3,
-     "year": 2026
+     "year": 2026,
+     "n": 3
     }
    ],
-   "category": "vendor",
-   "detail": "robots.txt",
-   "documents": 24,
+   "first_year": 2022,
+   "last_year": 2026,
+   "mix": {
+    "vex": 0,
+    "advisory": 24,
+    "other": 0,
+    "unsampled": 0
+   },
+   "sample_n": 24,
    "fields": {
     "cvss": 100.0,
     "cwe": 100.0,
     "product_tree": 100.0,
     "remediation": 100.0
    },
-   "first_year": 2022,
-   "kind": "provider",
-   "last_year": 2026,
-   "measured_on": "2026-12-18",
-   "mix": {
-    "advisory": 24,
-    "other": 0,
-    "unsampled": 0,
-    "vex": 0
-   },
-   "name": "Open-Xchange GmbH",
-   "role": "csaf_trusted_provider",
    "sample_groups": {
     "advisory": {
+     "n": 24,
      "cvss": 24,
      "cwe": 24,
-     "n": 24,
      "product_tree": 24,
      "remediation": 24
     }
-   },
-   "sample_n": 24,
-   "status": "carried",
-   "undated": 0
+   }
   },
   {
    "name": "KUNBUS PSIRT",
@@ -1192,7 +1192,7 @@
  "totals": {
   "listed": 15,
   "measured": 13,
-  "carried": 1,
+  "carried": 0,
   "unmeasured": 2,
   "documents": 204435,
   "undated": 0,
