@@ -72,6 +72,8 @@ def test_registry_is_well_formed():
     ("Stanislav Fort (Aisle Research)", {"aisle": "org"}),
     ("This issue was discovered by AISLE in partnership with Red Hat.",
      {"aisle": "system"}),
+    ("Jane Doe (Cohere Cyber)", {"aisle": "org"}),
+    ("Discovered by Cohere Cyber", {"aisle": "system"}),
     ("@johnatzeropath", {"zeropath": "org"}),
     ("Quang Luong of Calif.IO in collaboration with OpenAI Codex",
      {"openai": "system"}),
@@ -93,6 +95,7 @@ def test_classify_positives(text, expected):
     "Marc Olivier Bergeron (GoSecure.ai)",
     "claudefans (VulDB User)",
     "Jean-Claude Dupont",
+    "Jane Doe (Cohere)",        # the model maker, not the AISLE service
     "Eunsoo Kim (Autonomous Code Security team at Microsoft)",
     "vegagent on hackerone",
 ])

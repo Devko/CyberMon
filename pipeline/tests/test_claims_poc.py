@@ -317,13 +317,13 @@ def check_newest_cohorts_are_a_few_hundred(d: dict) -> None:
 
 def check_channel_thinned(d: dict) -> None:
     # editorial.js (exploits.html methodology and ai.html banked
-    # methodology): "the dated cohort per year is now well under a fifth of
+    # methodology): "the dated cohort per year is now less than a fifth of
     # its late-2000s size" — 2,640 (2009) vs 262 (2024).
     by_year = {r["year"]: r["n"] for r in d["hero"]["years"]}
     peak = max(n for y, n in by_year.items() if 2005 <= y <= 2012)
     latest = max(y for y in by_year if y < GENERATION_YEAR)
     assert by_year[latest] <= 0.2 * peak, (
-        f"'well under a fifth of its late-2000s size' vs {by_year[latest]} "
+        f"'less than a fifth of its late-2000s size' vs {by_year[latest]} "
         f"in {latest} against a 2005-12 peak of {peak}"
     )
 
@@ -346,7 +346,7 @@ CLAIMS = [
         check_only_2024_above_three_months,
     ),
     (
-        "the dated cohort per year is now well under a fifth of its late-2000s size",
+        "the dated cohort per year is now less than a fifth of its late-2000s size",
         "time_to_poc.json",
         check_channel_thinned,
     ),

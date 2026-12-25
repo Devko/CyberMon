@@ -70,9 +70,10 @@ verified and either disclosed in the page copy or left as the owner's call.
   "handful" with wording that survives batches):
   - 2027-02-08: `test_claim_reading_is_fresh` (AI Credits' AISLE and
     ZeroPath counters were last read 2026-12-24; re-read them).
-  - Jan–Feb 2027: ADP "about half" (45–55%; 50.7% and rising ~1.3 pts a
-    month) — the copy will need "more than half".
-  - 2027-01-01: the AI-milestones guard (see the year-rollover section).
+  - ADP "more than half" (reworded from "about half" on 2026-11-04) trips at
+    two thirds; 56.5% on 2026-12-25.
+  - ~2028-03-31: the AI-milestones guard, once 2026 settles (moved from
+    2027-01-01 on 2026-12-25; see the year-rollover section).
   - ~autumn 2027: DNSSEC "more than twenty years" to reach every user
     (23.6 years at the current pace).
 - **Rehearsal noise, not risk:** `check_last_verified_payment_quarter` fails
@@ -161,10 +162,18 @@ from KEV, the 10th and 11th removals, and the changelog deck's receipts slide
 overflowed by 57px. The slide now drops the oldest removals until it fits and
 states how many it shows; the page keeps the full list.
 
-Open: AISLE was acquired by Cohere on 2026-11-10 and says it now serves
-customers as Cohere Cyber. The finder registry matches only "aisle", so
-credits that name Cohere Cyber would go uncounted. Decide whether to add
-the name as an alias, and whether it stays in the vendor group.
+**Decision, Cohere Cyber (2026-12-25).** Cohere acquired AISLE on 2026-11-10
+and trades it as Cohere Cyber. The registry's AISLE row now matches that name
+too and stays a vendor: it is the same finding service. No published number
+moves, because none of the 2025-2027 records in the 2026-12-11 release credits
+Cohere (636 credit lines name AISLE).
+
+Declined:
+- **Move the row to the LLM labs.** Labs count only when a credit names the
+  model, so AISLE's person credits would drop out over a change of owner.
+- **Match bare "Cohere".** It names a model maker's employee at most.
+- **Rename the row.** Every credit so far, and the vendor's own CVE page, says
+  AISLE. Revisit once credits use the new name.
 
 ## Maintenance — claims drift (red nightlies 2026-12-09..12-11)
 
@@ -313,6 +322,16 @@ re-examined against 2026's completed data when the clock absorbs it — that
 failure is the reminder, and the test says so. `check_kev_getting_slower`,
 `check_more_assignors_than_ever` and `check_volume_belongs_to_a_handful`
 pass on the 2026 values as they stand.
+
+**Changed 2026-12-25.** The re-examination was done early, by building
+ai_alibi.json from the committed inputs with a 2027-01-01 date. 2026 becomes
+complete but stays provisional, no verdict uses it, and the results match
+(4 judged, 0 earlier). The hero now says the 2026 milestones fall after the
+last settled year, and the guard trips when 2026 settles. The same build with
+2025 settled (~2027-03-31) judges 8 tests, 0 earlier; "well under a fifth" of
+the late-2000s cohort became "less than a fifth" because 2025 stands at 13.8%.
+Declined: leaving the guard to trip on January 1, because a red night loses
+history that cannot be rebuilt.
 
 Rehearsal: `CYBERMON_REHEARSE_YEAR=2027 python -m pytest pipeline/tests`
 judges every raw-series guard as if the edition were generated next year.

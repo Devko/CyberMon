@@ -3464,7 +3464,7 @@ export const editorial = {
         "public exploit, so the chart describes the CVEs that attracted one, and " +
         "recent years are also right-censored (a young CVE has had less time to " +
         "attract code). The source has also shrunk: the dated cohort per year is now " +
-        "well under a fifth of its late-2000s size, so a trend here is also a trend " +
+        "less than a fifth of its late-2000s size, so a trend here is also a trend " +
         "in what Exploit-DB indexes.",
       labels: {
         median: "Median gap",
@@ -3699,7 +3699,8 @@ export const editorial = {
         "that received CVE ids years later; on the right, exploit code published " +
         "months after the CVE. Right of the marked edge there is no complete year " +
         "of data. The 2026 milestones, which include models and programmes aimed " +
-        "at finding vulnerabilities, sit beyond what this page can test.",
+        "at finding vulnerabilities, fall after the last settled year, so this page " +
+        "cannot test them yet.",
       selectLabel: "AI era begins",
       evidenceEdge: "last complete year: {year}",
       rawLabel: "As recorded (all gaps)",
@@ -3751,7 +3752,7 @@ export const editorial = {
         "code. Second, recent years are right-censored: a CVE enters the cohort " +
         "only once it has a public exploit, so recent cohorts lack their slowest " +
         "cases and look faster, a bias that works against this page's finding. " +
-        "Third, the dated cohort per year is well under a fifth of its " +
+        "Third, the dated cohort per year is less than a fifth of its " +
         "late-2000s size, so a later verdict is also consistent with Exploit-DB " +
         "indexing less.",
       labels: {

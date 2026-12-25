@@ -268,17 +268,18 @@ def check_cohort_rate_2008_to_2024(d: dict) -> None:
 
 def check_dated_cohort_well_under_a_fifth(d: dict) -> None:
     # editorial.js (ai.html hero methodology): "the dated cohort per year is
-    # well under a fifth of its late-2000s size". "Well under" is held to an
-    # eighth of the 2005–2009 mean. (2026-10-03: the latest settled year,
-    # 2024, has 154 against a 2005–2009 mean of 2,473, 6.2%.) The copy test
+    # less than a fifth of its late-2000s size". (2026-10-03: the latest
+    # settled year, 2024, has 154 against a 2005–2009 mean of 2,473, 6.2%.)
+    # It said "well under", held to an eighth, until 2026-12-25: 2025 stands
+    # at 13.8% and settles about 2027-03-31. The copy test
     # check_exploitdb_thinned holds only peak >= 5x latest.
     rows = next(m for m in d["clock"]["metrics"]
                 if m["id"] == "poc_gap")["years"]
     late_2000s = [r["n"] for r in rows if 2005 <= r["year"] <= 2009]
     latest = [r for r in rows if not r["provisional"]][-1]
     mean = sum(late_2000s) / len(late_2000s)
-    assert latest["n"] < mean / 8, (
-        f"'well under a fifth of its late-2000s size' — {latest['year']} has "
+    assert latest["n"] < mean / 5, (
+        f"'less than a fifth of its late-2000s size' — {latest['year']} has "
         f"{latest['n']} against a 2005–2009 mean of {mean:.0f} "
         f"({100 * latest['n'] / mean:.1f}%)"
     )
@@ -345,24 +346,28 @@ def check_every_milestone_is_sourced(d: dict) -> None:
 
 
 def check_newest_milestones_sit_past_the_testable_edge(d: dict) -> None:
-    # editorial.js (ai.html hero): "the 2026 milestones … sit beyond what
-    # this page can test". The claim is structural — the timeline must
-    # run past the clock's last complete year, or the sentence describes a
-    # gap that isn't there. It is pinned to 2026 ON PURPOSE: on 2027-01-01
-    # the clock absorbs 2026 and this guard fails, which is the intended
-    # trigger to re-examine the argument against 2026's completed data
-    # (not a calendar accident — the copy must change then, not the test).
-    last_year = d["clock"]["last_year"]
-    assert last_year < 2026, (
-        f"'the 2026 milestones sit beyond what this page can test' — the "
-        f"clock now ends {last_year}, so 2026 is inside the tested span; "
-        f"re-examine the AI Alibi argument against 2026 and rewrite the hero"
+    # editorial.js (ai.html hero): "The 2026 milestones ... fall after the
+    # last settled year, so this page cannot test them yet". Settled, not
+    # complete: 2026 completes on 2027-01-01 but stays provisional while the
+    # trackers index it, and no verdict uses a provisional year. Until
+    # 2026-12-25 this watched the complete-year edge; a build dated
+    # 2027-01-01 gave the same verdicts as the edition before it. It is
+    # pinned to 2026 ON PURPOSE: once 2026 settles, re-examine the argument
+    # against it and rewrite the hero (the copy must change then, not this
+    # test).
+    settled = [r["year"] for m in d["clock"]["metrics"] for r in m["years"]
+               if not r["provisional"]]
+    settled += [r["year"] for r in d.get("like_for_like", {}).get("years", [])
+                if not r.get("provisional")]
+    assert settled, "no settled years, so nothing carries the claim"
+    last = max(settled)
+    assert last < 2026, (
+        f"'the 2026 milestones fall after the last settled year' - {last} is "
+        f"settled now; re-examine the page's argument against 2026 and "
+        f"rewrite the hero"
     )
-    beyond = [m for m in d["milestones"] if int(m["date"][:4]) > last_year]
-    assert beyond, (
-        f"'sit beyond what this page can test' needs at least one milestone "
-        f"after the clock's last complete year ({last_year}); "
-        f"the timeline ends at {d['milestones'][-1]['date']}"
+    assert any(m["date"][:4] == "2026" for m in d["milestones"]), (
+        "'the 2026 milestones' - the timeline holds none"
     )
 
 
@@ -440,7 +445,7 @@ CLAIMS = [
         check_cohort_rate_2008_to_2024,
     ),
     (
-        "the dated cohort per year is well under a fifth of its late-2000s size",
+        "the dated cohort per year is less than a fifth of its late-2000s size",
         "ai_alibi.json",
         check_dated_cohort_well_under_a_fifth,
     ),
@@ -460,7 +465,7 @@ CLAIMS = [
         check_every_milestone_is_sourced,
     ),
     (
-        "sit beyond what this page can test",
+        "fall after the last settled year, so this page cannot test them yet",
         "ai_alibi.json",
         check_newest_milestones_sit_past_the_testable_edge,
     ),

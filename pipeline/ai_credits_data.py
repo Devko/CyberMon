@@ -104,9 +104,13 @@ FINDERS: tuple[Finder, ...] = (
                    r"\bgemini[- ]?(\d|pro\b|ultra\b|flash\b)"),
            org=(r"\bdeepmind\b",)),
     # --- AI-native security vendors and tools ---------------------------
+    # Cohere bought AISLE on 2026-11-10 and trades it as "Cohere Cyber":
+    # the same finding service, so the same vendor row. Bare "Cohere" is
+    # not a pattern: it is a model maker, and naming it proves an employer
+    # at most. No credit used the new name as of 2026-12-11.
     Finder("aisle", "AISLE", "vendor",
-           system=(r"found by aisle", r"discovered by aisle"),
-           org=(r"\baisle\b",)),
+           system=(r"(found|discovered) by (aisle|cohere cyber)",),
+           org=(r"\baisle\b", r"\bcohere cyber\b")),
     Finder("xbow", "XBOW", "vendor", system=(r"\bxbow\b",)),
     Finder("zast", "ZAST.AI", "vendor", system=(r"\bzast\.ai\b",)),
     Finder("fluid", "Fluid Attacks AI SAST", "vendor",
