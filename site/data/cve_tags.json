@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:29:37Z",
+ "generated_at": "2026-12-26T09:02:55Z",
  "schema_tags": [
   "unsupported-when-assigned",
   "disputed",
@@ -206,11 +206,11 @@
   },
   {
    "year": 2026,
-   "published": 125336,
+   "published": 125554,
    "counts": {
-    "unsupported-when-assigned": 704,
+    "unsupported-when-assigned": 710,
     "disputed": 94,
-    "exclusively-hosted-service": 347
+    "exclusively-hosted-service": 349
    }
   }
  ],
@@ -221,32 +221,32 @@
  },
  "boards": {
   "unsupported-when-assigned": {
-   "total": 1477,
+   "total": 1483,
    "cna_count": 57,
    "active_cnas": 520,
    "top1_share_pct": 35.3,
-   "top3_share_pct": 70.1,
+   "top3_share_pct": 70.3,
    "min_n": 5,
    "cnas": [
     {
      "cna": "VulDB",
-     "n": 522,
+     "n": 524,
      "share_pct": 35.3,
-     "cna_published": 19581,
+     "cna_published": 19627,
      "rate_pct": 2.7
     },
     {
      "cna": "VulnCheck",
-     "n": 399,
-     "share_pct": 27.0,
-     "cna_published": 16619,
+     "n": 403,
+     "share_pct": 27.2,
+     "cna_published": 16672,
      "rate_pct": 2.4
     },
     {
      "cna": "mitre",
      "n": 115,
      "share_pct": 7.8,
-     "cna_published": 28880,
+     "cna_published": 28905,
      "rate_pct": 0.4
     },
     {
@@ -274,8 +274,8 @@
      "cna": "TR-CERT",
      "n": 32,
      "share_pct": 2.2,
-     "cna_published": 953,
-     "rate_pct": 3.4
+     "cna_published": 957,
+     "rate_pct": 3.3
     },
     {
      "cna": "INCIBE",
@@ -288,20 +288,20 @@
      "cna": "jpcert",
      "n": 25,
      "share_pct": 1.7,
-     "cna_published": 1452,
+     "cna_published": 1455,
      "rate_pct": 1.7
     },
     {
      "cna": "Zyxel",
      "n": 20,
-     "share_pct": 1.4,
+     "share_pct": 1.3,
      "cna_published": 172,
      "rate_pct": 11.6
     },
     {
      "cna": "twcert",
      "n": 17,
-     "share_pct": 1.2,
+     "share_pct": 1.1,
      "cna_published": 736,
      "rate_pct": 2.3
     },
@@ -326,14 +326,14 @@
      "cna": "mitre",
      "n": 472,
      "share_pct": 79.2,
-     "cna_published": 28880,
+     "cna_published": 28905,
      "rate_pct": 1.6
     },
     {
      "cna": "VulDB",
      "n": 94,
      "share_pct": 15.8,
-     "cna_published": 19581,
+     "cna_published": 19627,
      "rate_pct": 0.5
     },
     {
@@ -355,26 +355,26 @@
  },
  "severity": {
   "all": {
-   "critical": 24904,
-   "high": 93016,
-   "medium": 109670,
-   "low": 10427,
-   "unscored": 29237
+   "critical": 24914,
+   "high": 93093,
+   "medium": 109782,
+   "low": 10434,
+   "unscored": 29249
   },
   "unsupported-when-assigned": {
    "tagged": {
     "critical": 266,
-    "high": 557,
-    "medium": 564,
+    "high": 560,
+    "medium": 567,
     "low": 46,
     "unscored": 44
    },
    "same_cnas_untagged": {
-    "critical": 12206,
-    "high": 33315,
-    "medium": 50631,
-    "low": 3658,
-    "unscored": 10099
+    "critical": 12215,
+    "high": 33386,
+    "medium": 50738,
+    "low": 3664,
+    "unscored": 10098
    }
   },
   "disputed": {
@@ -386,11 +386,11 @@
     "unscored": 161
    },
    "same_cnas_untagged": {
-    "critical": 7575,
-    "high": 18200,
-    "medium": 31038,
-    "low": 2749,
-    "unscored": 9125
+    "critical": 7583,
+    "high": 18251,
+    "medium": 31108,
+    "low": 2754,
+    "unscored": 9124
    }
   }
  },
@@ -398,11 +398,11 @@
   "private_tags": [
    {
     "tag": "x_open-source",
-    "n": 6356
+    "n": 6425
    },
    {
     "tag": "x_freeware",
-    "n": 2161
+    "n": 2164
    },
    {
     "tag": "x_known-exploited-vulnerability",
@@ -429,9 +429,9 @@
    }
   ],
   "schema_totals": {
-   "unsupported-when-assigned": 1568,
+   "unsupported-when-assigned": 1574,
    "disputed": 1535,
-   "exclusively-hosted-service": 526
+   "exclusively-hosted-service": 528
   }
  },
  "headline": {
@@ -441,7 +441,7 @@
   "unsupported_latest": 423,
   "unsupported_latest_share_pct": 0.9,
   "current_year": 2026,
-  "unsupported_current": 704,
+  "unsupported_current": 710,
   "disputed_from": 2020,
   "disputed_to": 2025,
   "disputed_min": 85,

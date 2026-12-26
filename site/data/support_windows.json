@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T09:29:37Z",
- "as_of": "2026-12-25",
+ "generated_at": "2026-12-26T09:02:55Z",
+ "as_of": "2026-12-26",
  "upstream": {
-  "generated_at": "2026-12-25T00:07:40+00:00",
+  "generated_at": "2026-12-26T03:54:24+00:00",
   "schema_version": "1.2.1"
  },
  "provisional_open_pct": 20.0,
@@ -11,10 +11,10 @@
  "catalog": {
   "products": 490,
   "categories": 9,
-  "lines": 9629,
-  "ended": 7102,
+  "lines": 9632,
+  "ended": 7103,
   "scheduled": 1245,
-  "open": 730,
+  "open": 732,
   "ended_undated": 552,
   "unreleased": 0,
   "malformed": 0,
@@ -383,13 +383,13 @@
   },
   {
    "year": 2026,
-   "lines": 1085,
+   "lines": 1088,
    "products": 335,
    "median_days": 532,
    "median_at_least": null,
-   "ended": 354,
+   "ended": 355,
    "scheduled": 433,
-   "open": 298,
+   "open": 300,
    "ended_undated": 0,
    "open_pct": 39.6,
    "panel_lines": 348,
@@ -402,7 +402,7 @@
  ],
  "phases": {
   "products": 169,
-  "lines": 3324,
+  "lines": 3325,
   "active_median_days": 548,
   "active_median_at_least": null,
   "security_median_days": 1092,
@@ -410,7 +410,7 @@
   "gap_lines": 2466,
   "gap_median_days": 273,
   "zero_gap_lines": 638,
-  "gap_unknown_lines": 858,
+  "gap_unknown_lines": 859,
   "years": [
    {
     "year": 2015,
@@ -535,7 +535,7 @@
    },
    {
     "year": 2026,
-    "lines": 366,
+    "lines": 367,
     "products": 111,
     "active_median_days": 371,
     "active_median_at_least": null,
@@ -564,7 +564,7 @@
   {
    "category": "service",
    "products": 25,
-   "lines": 481,
+   "lines": 482,
    "median_days": 1604,
    "median_at_least": null,
    "open_pct": 18.8,
@@ -572,7 +572,7 @@
    "newest_line_ended": 0,
    "ended": 236,
    "scheduled": 157,
-   "open": 85,
+   "open": 86,
    "ended_undated": 3
   },
   {
@@ -606,15 +606,15 @@
   {
    "category": "database",
    "products": 27,
-   "lines": 469,
+   "lines": 470,
    "median_days": 945,
    "median_at_least": null,
-   "open_pct": 16.8,
+   "open_pct": 16.9,
    "no_supported_line": 0,
    "newest_line_ended": 0,
    "ended": 373,
    "scheduled": 54,
-   "open": 37,
+   "open": 38,
    "ended_undated": 5
   },
   {
@@ -648,13 +648,13 @@
   {
    "category": "server-app",
    "products": 177,
-   "lines": 3577,
+   "lines": 3578,
    "median_days": 541,
    "median_at_least": null,
    "open_pct": 11.6,
    "no_supported_line": 3,
    "newest_line_ended": 3,
-   "ended": 2938,
+   "ended": 2939,
    "scheduled": 295,
    "open": 209,
    "ended_undated": 135

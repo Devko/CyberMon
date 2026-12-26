@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:29:37Z",
+ "generated_at": "2026-12-26T09:02:55Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -159,8 +159,8 @@
   },
   {
    "year": 2026,
-   "published": 125336,
-   "named": 121761,
+   "published": 125554,
+   "named": 121979,
    "ai": 3883,
    "by_category": {
     "frameworks": 335,
@@ -250,7 +250,7 @@
     "name": "Authz bypass via user-controlled key",
     "n": 175,
     "pct": 3.4,
-    "baseline_pct": 1.8
+    "baseline_pct": 1.9
    },
    {
     "cwe": "CWE-79",
@@ -286,7 +286,7 @@
  },
  "exploited": {
   "n": 5108,
-  "baseline_n": 237147,
+  "baseline_n": 237365,
   "kev": 12,
   "kev_pct": 0.2,
   "kev_baseline_pct": 0.3,
@@ -294,10 +294,10 @@
   "poc": 32,
   "poc_pct": 0.6,
   "poc_baseline_pct": 1.5,
-  "poc_expected": 75.0,
+  "poc_expected": 74.9,
   "nuclei": 138,
   "nuclei_pct": 2.7,
-  "nuclei_baseline_pct": 0.9,
+  "nuclei_baseline_pct": 0.8,
   "nuclei_expected": 43.4,
   "kev_cves": [
    {

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:29:37Z",
+ "generated_at": "2026-12-26T09:02:55Z",
  "min_n": 10,
  "model_eras": [
   {
@@ -103,8 +103,8 @@
    "pct_below_1pct": 51.1,
    "pct_1_to_10pct": 25.2,
    "pct_above_10pct": 23.7,
-   "ungradeable": 112,
-   "pending": 1
+   "ungradeable": 113,
+   "pending": 0
   }
  ],
  "distribution": {
@@ -212,10 +212,10 @@
   "graded": 1504,
   "ungradeable": {
    "pre_epss": 0,
-   "listed_before_publication": 255,
+   "listed_before_publication": 256,
    "no_prior_score": 107
   },
-  "pending_backfill": 1
+  "pending_backfill": 0
  },
  "headline": {
   "graded": 1504,
@@ -17000,6 +17000,15 @@
    "percentile": 0.98103,
    "model": "v5",
    "reason": null
+  },
+  {
+   "cve": "CVE-2026-144980",
+   "date_added": "2026-12-23",
+   "score_date": "2026-12-22",
+   "epss": null,
+   "percentile": null,
+   "model": null,
+   "reason": "no_score_for_date"
   },
   {
    "cve": "CVE-2026-156441",

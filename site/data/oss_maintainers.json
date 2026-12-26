@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:29:37Z",
+ "generated_at": "2026-12-26T09:02:55Z",
  "universe": {
   "edition": "2026-11",
   "rule_version": 1,
@@ -9,14 +9,14 @@
  },
  "observed": {
   "first": "2026-12-25",
-  "last": "2026-12-25",
+  "last": "2026-12-26",
   "refresh_days": 7,
   "max_age_days": 14
  },
  "scorecard_dates": {
   "max_age_days": 45,
   "first": "2026-11-16",
-  "last": "2026-12-25"
+  "last": "2026-12-26"
  },
  "ecosystems": [
   {
@@ -272,7 +272,7 @@
    "scorecard": {
     "github_packages": 237,
     "repos": 234,
-    "scored": 195,
+    "scored": 193,
     "old_results": 14,
     "median_score": 5.8,
     "checks": {
@@ -295,7 +295,7 @@
       },
       {
        "label": "8\u201310",
-       "n": 140
+       "n": 138
       }
      ],
      "Code-Review": [
@@ -309,7 +309,7 @@
       },
       {
        "label": "1\u20134",
-       "n": 51
+       "n": 50
       },
       {
        "label": "5\u20137",
@@ -317,7 +317,7 @@
       },
       {
        "label": "8\u201310",
-       "n": 54
+       "n": 53
       }
      ],
      "Branch-Protection": [
@@ -327,11 +327,11 @@
       },
       {
        "label": "0",
-       "n": 54
+       "n": 53
       },
       {
        "label": "1\u20134",
-       "n": 44
+       "n": 43
       },
       {
        "label": "5\u20137",
@@ -345,7 +345,7 @@
      "Signed-Releases": [
       {
        "label": "inconclusive",
-       "n": 128
+       "n": 127
       },
       {
        "label": "0",
@@ -361,7 +361,7 @@
       },
       {
        "label": "8\u201310",
-       "n": 19
+       "n": 18
       }
      ]
     },
@@ -449,7 +449,7 @@
    "scorecard": {
     "github_packages": 246,
     "repos": 216,
-    "scored": 161,
+    "scored": 159,
     "old_results": 20,
     "median_score": 4.4,
     "checks": {
@@ -460,7 +460,7 @@
       },
       {
        "label": "0",
-       "n": 69
+       "n": 68
       },
       {
        "label": "1\u20134",
@@ -468,7 +468,7 @@
       },
       {
        "label": "5\u20137",
-       "n": 12
+       "n": 11
       },
       {
        "label": "8\u201310",
@@ -486,11 +486,11 @@
       },
       {
        "label": "1\u20134",
-       "n": 65
+       "n": 64
       },
       {
        "label": "5\u20137",
-       "n": 41
+       "n": 40
       },
       {
        "label": "8\u201310",
@@ -500,11 +500,11 @@
      "Branch-Protection": [
       {
        "label": "inconclusive",
-       "n": 67
+       "n": 66
       },
       {
        "label": "0",
-       "n": 75
+       "n": 74
       },
       {
        "label": "1\u20134",
@@ -522,7 +522,7 @@
      "Signed-Releases": [
       {
        "label": "inconclusive",
-       "n": 161
+       "n": 159
       },
       {
        "label": "0",

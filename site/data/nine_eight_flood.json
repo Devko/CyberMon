@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:29:37Z",
+ "generated_at": "2026-12-26T09:02:55Z",
  "years": [
   {
    "year": 1999,
@@ -219,11 +219,11 @@
   },
   {
    "year": 2026,
-   "critical": 12976,
-   "high": 49533,
-   "medium": 49576,
-   "low": 5091,
-   "unscored": 8160
+   "critical": 12986,
+   "high": 49610,
+   "medium": 49688,
+   "low": 5098,
+   "unscored": 8172
   }
  ],
  "record_era": {
@@ -232,8 +232,8 @@
  },
  "projection": {
   "year": 2026,
-  "total": 127431,
-  "elapsed": 0.984
+  "total": 127298,
+  "elapsed": 0.986
  },
  "without_linux": {
   "cna": "Linux",
@@ -456,17 +456,17 @@
    },
    {
     "year": 2026,
-    "critical": 12384,
-    "high": 46249,
-    "medium": 49572,
-    "low": 5091,
-    "unscored": 102
+    "critical": 12394,
+    "high": 46326,
+    "medium": 49684,
+    "low": 5098,
+    "unscored": 114
    }
   ],
   "projection": {
    "year": 2026,
-   "total": 115293,
-   "elapsed": 0.984
+   "total": 115194,
+   "elapsed": 0.986
   }
  }
 }
