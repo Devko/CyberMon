@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T09:02:55Z",
+ "generated_at": "2026-12-27T09:26:01Z",
  "window_years": 3,
  "min_cves": 100,
  "cnas": [
@@ -51,11 +51,11 @@
   {
    "cna": "TR-CERT",
    "org": "TR-CERT",
-   "n": 765,
+   "n": 768,
    "avg_cvss": 7.5,
    "median_cvss": 7.5,
-   "pct_geq_9": 25.4,
-   "pct_geq_7": 63.0
+   "pct_geq_9": 25.7,
+   "pct_geq_7": 63.2
   },
   {
    "cna": "hackerone",
@@ -139,15 +139,6 @@
    "pct_geq_7": 70.6
   },
   {
-   "cna": "Joomla",
-   "org": "Joomla",
-   "n": 742,
-   "avg_cvss": 7.3,
-   "median_cvss": 7.1,
-   "pct_geq_9": 17.7,
-   "pct_geq_7": 52.6
-  },
-  {
    "cna": "JFROG",
    "org": "JFROG",
    "n": 126,
@@ -155,6 +146,15 @@
    "median_cvss": 7.5,
    "pct_geq_9": 17.5,
    "pct_geq_7": 60.3
+  },
+  {
+   "cna": "Joomla",
+   "org": "Joomla",
+   "n": 768,
+   "avg_cvss": 7.3,
+   "median_cvss": 7.0,
+   "pct_geq_9": 17.3,
+   "pct_geq_7": 52.3
   },
   {
    "cna": "ivanti",
@@ -357,7 +357,7 @@
   {
    "cna": "GitHub_M",
    "org": "GitHub_M",
-   "n": 19327,
+   "n": 19333,
    "avg_cvss": 6.9,
    "median_cvss": 7.1,
    "pct_geq_9": 11.7,
@@ -402,7 +402,7 @@
   {
    "cna": "VulnCheck",
    "org": "VulnCheck",
-   "n": 16640,
+   "n": 16767,
    "avg_cvss": 7.1,
    "median_cvss": 7.1,
    "pct_geq_9": 11.2,
@@ -456,11 +456,11 @@
   {
    "cna": "mitre",
    "org": "mitre",
-   "n": 2012,
+   "n": 2035,
    "avg_cvss": 6.2,
    "median_cvss": 6.4,
    "pct_geq_9": 10.5,
-   "pct_geq_7": 41.0
+   "pct_geq_7": 41.1
   },
   {
    "cna": "apache",
@@ -582,7 +582,7 @@
   {
    "cna": "Patchstack",
    "org": "Patchstack",
-   "n": 18823,
+   "n": 18853,
    "avg_cvss": 6.7,
    "median_cvss": 6.5,
    "pct_geq_9": 8.2,
@@ -609,11 +609,11 @@
   {
    "cna": "CIRCL",
    "org": "CIRCL",
-   "n": 417,
+   "n": 422,
    "avg_cvss": 6.6,
    "median_cvss": 6.3,
-   "pct_geq_9": 7.4,
-   "pct_geq_7": 37.4
+   "pct_geq_9": 7.3,
+   "pct_geq_7": 37.0
   },
   {
    "cna": "juniper",
@@ -690,11 +690,11 @@
   {
    "cna": "EEF",
    "org": "EEF",
-   "n": 559,
+   "n": 566,
    "avg_cvss": 6.5,
    "median_cvss": 6.9,
-   "pct_geq_9": 6.3,
-   "pct_geq_7": 46.3
+   "pct_geq_9": 6.2,
+   "pct_geq_7": 45.9
   },
   {
    "cna": "GRAFANA",
@@ -807,7 +807,7 @@
   {
    "cna": "VulDB",
    "org": "VulDB",
-   "n": 16843,
+   "n": 16848,
    "avg_cvss": 6.1,
    "median_cvss": 5.3,
    "pct_geq_9": 4.3,

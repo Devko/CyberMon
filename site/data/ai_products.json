@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T09:02:55Z",
+ "generated_at": "2026-12-27T09:26:01Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -159,14 +159,14 @@
   },
   {
    "year": 2026,
-   "published": 125554,
-   "named": 121979,
-   "ai": 3883,
+   "published": 125808,
+   "named": 122213,
+   "ai": 3884,
    "by_category": {
     "frameworks": 335,
     "serving": 460,
     "platforms": 226,
-    "apps": 2862
+    "apps": 2863
    },
    "top_product": {
     "label": "OpenClaw",
@@ -198,7 +198,7 @@
   ]
  },
  "cwe": {
-  "n": 5108,
+  "n": 5109,
   "no_cwe": 8,
   "no_cwe_pct": 0.2,
   "baseline_no_cwe_pct": 10.3,
@@ -213,7 +213,7 @@
    {
     "cwe": "CWE-22",
     "name": "Path traversal",
-    "n": 388,
+    "n": 389,
     "pct": 7.6,
     "baseline_pct": 2.7
    },
@@ -285,8 +285,8 @@
   }
  },
  "exploited": {
-  "n": 5108,
-  "baseline_n": 237365,
+  "n": 5109,
+  "baseline_n": 237618,
   "kev": 12,
   "kev_pct": 0.2,
   "kev_baseline_pct": 0.3,
@@ -294,7 +294,7 @@
   "poc": 32,
   "poc_pct": 0.6,
   "poc_baseline_pct": 1.5,
-  "poc_expected": 74.9,
+  "poc_expected": 74.8,
   "nuclei": 138,
   "nuclei_pct": 2.7,
   "nuclei_baseline_pct": 0.8,
@@ -534,7 +534,7 @@
  ],
  "product_count": 152,
  "cnas": {
-  "n": 5108,
+  "n": 5109,
   "cna_count": 43,
   "top": [
    {
@@ -554,8 +554,8 @@
    },
    {
     "cna": "VulDB",
-    "n": 523,
-    "pct": 10.2
+    "n": 524,
+    "pct": 10.3
    },
    {
     "cna": "ibm",
@@ -570,7 +570,7 @@
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3883,
+  "current_ai": 3884,
   "current_share_pct": 3.1,
   "lead_label": "OpenClaw",
   "lead_n": 680,

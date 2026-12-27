@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T09:02:55Z",
- "as_of": "2026-12-26",
+ "generated_at": "2026-12-27T09:26:01Z",
+ "as_of": "2026-12-27",
  "upstream": {
-  "generated_at": "2026-12-26T03:54:24+00:00",
+  "generated_at": "2026-12-27T00:07:44+00:00",
   "schema_version": "1.2.1"
  },
  "provisional_open_pct": 20.0,
@@ -367,7 +367,7 @@
    "year": 2025,
    "lines": 1096,
    "products": 362,
-   "median_days": 553,
+   "median_days": 554,
    "median_at_least": null,
    "ended": 667,
    "scheduled": 310,
@@ -385,7 +385,7 @@
    "year": 2026,
    "lines": 1088,
    "products": 335,
-   "median_days": 532,
+   "median_days": 544,
    "median_at_least": null,
    "ended": 355,
    "scheduled": 433,
@@ -405,7 +405,7 @@
   "lines": 3325,
   "active_median_days": 548,
   "active_median_at_least": null,
-  "security_median_days": 1092,
+  "security_median_days": 1093,
   "security_median_at_least": null,
   "gap_lines": 2466,
   "gap_median_days": 273,

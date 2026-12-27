@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T09:02:55Z",
+ "generated_at": "2026-12-27T09:26:01Z",
  "years": [
   {
    "year": 1999,
@@ -223,7 +223,7 @@
    "newcomer_count": 96,
    "top5_share": 45.5,
    "top10_share": 65.9,
-   "hhi": 557.2
+   "hhi": 558.0
   }
  ],
  "rejection_leaderboard": {
@@ -310,9 +310,9 @@
    },
    {
     "cna": "Joomla",
-    "total": 921,
+    "total": 947,
     "rejected": 26,
-    "rejected_rate_pct": 2.8
+    "rejected_rate_pct": 2.7
    },
    {
     "cna": "f5",
@@ -406,7 +406,7 @@
    },
    {
     "cna": "mitre",
-    "total": 29186,
+    "total": 29209,
     "rejected": 281,
     "rejected_rate_pct": 1.0
    },
@@ -448,7 +448,7 @@
    },
    {
     "cna": "VulnCheck",
-    "total": 16802,
+    "total": 16929,
     "rejected": 130,
     "rejected_rate_pct": 0.8
    },
@@ -514,7 +514,7 @@
    },
    {
     "cna": "TR-CERT",
-    "total": 961,
+    "total": 964,
     "rejected": 4,
     "rejected_rate_pct": 0.4
    },
@@ -598,13 +598,13 @@
    },
    {
     "cna": "GitHub_M",
-    "total": 22427,
+    "total": 22433,
     "rejected": 36,
     "rejected_rate_pct": 0.2
    },
    {
     "cna": "VulDB",
-    "total": 19672,
+    "total": 19677,
     "rejected": 45,
     "rejected_rate_pct": 0.2
    },
@@ -664,7 +664,7 @@
    },
    {
     "cna": "Patchstack",
-    "total": 21384,
+    "total": 21414,
     "rejected": 32,
     "rejected_rate_pct": 0.1
    },
@@ -783,14 +783,14 @@
     "rejected_rate_pct": 0.0
    },
    {
-    "cna": "drupal",
-    "total": 687,
+    "cna": "CPANSec",
+    "total": 702,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
    {
-    "cna": "CPANSec",
-    "total": 682,
+    "cna": "drupal",
+    "total": 687,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -814,7 +814,7 @@
    },
    {
     "cna": "EEF",
-    "total": 559,
+    "total": 566,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -844,7 +844,7 @@
    },
    {
     "cna": "CIRCL",
-    "total": 417,
+    "total": 422,
     "rejected": 0,
     "rejected_rate_pct": 0.0
    },
@@ -1449,6 +1449,12 @@
     "rejected_rate_pct": 0.0
    },
    {
+    "cna": "Secur0",
+    "total": 57,
+    "rejected": 0,
+    "rejected_rate_pct": 0.0
+   },
+   {
     "cna": "AHA",
     "total": 56,
     "rejected": 0,
@@ -1456,12 +1462,6 @@
    },
    {
     "cna": "Perforce",
-    "total": 56,
-    "rejected": 0,
-    "rejected_rate_pct": 0.0
-   },
-   {
-    "cna": "Secur0",
     "total": 56,
     "rejected": 0,
     "rejected_rate_pct": 0.0
@@ -1738,15 +1738,15 @@
    {
     "year": 2026,
     "cna_count": 445,
-    "top5_share": 45.8,
+    "top5_share": 45.9,
     "top10_share": 64.7,
-    "hhi": 570.0
+    "hhi": 571.2
    }
   ]
  },
  "projection": {
   "year": 2026,
   "newcomers": 97,
-  "elapsed": 0.986
+  "elapsed": 0.989
  }
 }

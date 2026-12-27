@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T09:02:55Z",
+ "generated_at": "2026-12-27T09:26:01Z",
  "window": {
   "from": 2021,
   "to": 2025,
@@ -49,8 +49,8 @@
  },
  "rescore_log": {
   "first_observed": "2026-07-15",
-  "last_observed": "2026-12-25",
-  "rescores": 256
+  "last_observed": "2026-12-27",
+  "rescores": 257
  },
  "summary": {
   "score_median": {
@@ -148,7 +148,7 @@
     "scored_pct": 5.6,
     "affected_pct": 2.5,
     "rejected_pct": 1.0,
-    "rescores": 2,
+    "rescores": 3,
     "kev_pct": 0.5,
     "exploit_pct": 3.2
    },
@@ -158,7 +158,7 @@
     "scored_pct": 95,
     "affected_pct": 106,
     "rejected_pct": 30,
-    "rescores": 10,
+    "rescores": 9,
     "kev_pct": 39,
     "exploit_pct": 11
    }
@@ -202,7 +202,7 @@
     "scored_pct": 1,
     "affected_pct": 1,
     "rejected_pct": 53,
-    "rescores": 10,
+    "rescores": 11,
     "kev_pct": 59,
     "exploit_pct": 66
    }
@@ -642,7 +642,7 @@
     "scored_pct": 36,
     "affected_pct": 45,
     "rejected_pct": 12,
-    "rescores": 10,
+    "rescores": 11,
     "kev_pct": 59,
     "exploit_pct": 53
    }
@@ -862,7 +862,7 @@
     "scored_pct": 60,
     "affected_pct": 81,
     "rejected_pct": 38,
-    "rescores": 10,
+    "rescores": 11,
     "kev_pct": 48,
     "exploit_pct": 42
    }
@@ -1258,7 +1258,7 @@
     "scored_pct": 91,
     "affected_pct": 69,
     "rejected_pct": 31,
-    "rescores": 10,
+    "rescores": 11,
     "kev_pct": 17,
     "exploit_pct": 14
    }
@@ -1478,7 +1478,7 @@
     "scored_pct": 31,
     "affected_pct": 1,
     "rejected_pct": 60,
-    "rescores": 10,
+    "rescores": 11,
     "kev_pct": 39,
     "exploit_pct": 38
    }
@@ -3766,7 +3766,7 @@
     "scored_pct": 72,
     "affected_pct": 54,
     "rejected_pct": 34,
-    "rescores": 10,
+    "rescores": 11,
     "kev_pct": 33,
     "exploit_pct": 3
    }
@@ -4470,7 +4470,7 @@
     "scored_pct": 53,
     "affected_pct": 1,
     "rejected_pct": 60,
-    "rescores": 10,
+    "rescores": 11,
     "kev_pct": 4,
     "exploit_pct": 20
    }

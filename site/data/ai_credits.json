@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T09:02:55Z",
+ "generated_at": "2026-12-27T09:26:01Z",
  "kinds": {
   "llm": {
    "headline": {
@@ -404,19 +404,19 @@
  },
  "baseline": {
   "from_month": "2024-10",
-  "credited": 82169,
-  "scored": 82104,
-  "high_or_critical": 34763,
+  "credited": 82368,
+  "scored": 82303,
+  "high_or_critical": 34860,
   "high_or_critical_pct": 42.3,
   "poc": 1097,
   "poc_pct": 1.3,
   "kev": 110,
   "kev_pct": 0.1,
   "severity": {
-   "critical": 7789,
-   "high": 26974,
-   "medium": 44467,
-   "low": 2874,
+   "critical": 7806,
+   "high": 27054,
+   "medium": 44566,
+   "low": 2877,
    "unscored": 65
   }
  },
@@ -424,7 +424,7 @@
   "llm": {
    "n": 568,
    "median_cvss": 7.5,
-   "median_epss_pctile": 35.7,
+   "median_epss_pctile": 36.2,
    "epss_scored": 568,
    "recent_days": 90,
    "recent_pct": 63.9,
@@ -441,7 +441,7 @@
   "vendor": {
    "n": 1119,
    "median_cvss": 6.8,
-   "median_epss_pctile": 28.7,
+   "median_epss_pctile": 29.1,
    "epss_scored": 1119,
    "recent_days": 90,
    "recent_pct": 53.6,
@@ -456,10 +456,10 @@
    }
   },
   "baseline": {
-   "n": 82169,
+   "n": 82368,
    "median_cvss": 6.9,
-   "median_epss_pctile": 29.9,
-   "epss_scored": 82098,
+   "median_epss_pctile": 30.0,
+   "epss_scored": 82245,
    "recent_days": 90,
    "recent_pct": 33.0,
    "poc_pct": 1.3,
@@ -468,7 +468,7 @@
    "cna_scored_pct": 90.4,
    "top_cwe": {
     "cwe": "CWE-79",
-    "n": 15077,
+    "n": 15105,
     "pct": 18.3
    }
   }
@@ -487,7 +487,7 @@
      "pct": 38.8
     },
     "baseline": {
-     "n": 7996,
+     "n": 8000,
      "pct": 9.7
     }
    },
@@ -503,7 +503,7 @@
      "pct": 17.2
     },
     "baseline": {
-     "n": 28121,
+     "n": 28168,
      "pct": 34.2
     }
    },
@@ -519,7 +519,7 @@
      "pct": 10.4
     },
     "baseline": {
-     "n": 21849,
+     "n": 21925,
      "pct": 26.6
     }
    },
@@ -535,7 +535,7 @@
      "pct": 7.4
     },
     "baseline": {
-     "n": 7222,
+     "n": 7250,
      "pct": 8.8
     }
    },
@@ -551,7 +551,7 @@
      "pct": 2.9
     },
     "baseline": {
-     "n": 1712,
+     "n": 1718,
      "pct": 2.1
     }
    },
@@ -567,7 +567,7 @@
      "pct": 12.5
     },
     "baseline": {
-     "n": 5718,
+     "n": 5734,
      "pct": 7.0
     }
    },
@@ -583,7 +583,7 @@
      "pct": 10.6
     },
     "baseline": {
-     "n": 8631,
+     "n": 8653,
      "pct": 10.5
     }
    },
@@ -776,9 +776,9 @@
   },
   {
    "year": 2026,
-   "published": 125554,
-   "with_credits": 57127,
-   "pct": 45.5
+   "published": 125808,
+   "with_credits": 57327,
+   "pct": 45.6
   }
  ],
  "board": [

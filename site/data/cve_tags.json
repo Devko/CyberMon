@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T09:02:55Z",
+ "generated_at": "2026-12-27T09:26:01Z",
  "schema_tags": [
   "unsupported-when-assigned",
   "disputed",
@@ -206,7 +206,7 @@
   },
   {
    "year": 2026,
-   "published": 125554,
+   "published": 125808,
    "counts": {
     "unsupported-when-assigned": 710,
     "disputed": 94,
@@ -232,21 +232,21 @@
      "cna": "VulDB",
      "n": 524,
      "share_pct": 35.3,
-     "cna_published": 19627,
+     "cna_published": 19632,
      "rate_pct": 2.7
     },
     {
      "cna": "VulnCheck",
      "n": 403,
      "share_pct": 27.2,
-     "cna_published": 16672,
+     "cna_published": 16799,
      "rate_pct": 2.4
     },
     {
      "cna": "mitre",
      "n": 115,
      "share_pct": 7.8,
-     "cna_published": 28905,
+     "cna_published": 28928,
      "rate_pct": 0.4
     },
     {
@@ -274,7 +274,7 @@
      "cna": "TR-CERT",
      "n": 32,
      "share_pct": 2.2,
-     "cna_published": 957,
+     "cna_published": 960,
      "rate_pct": 3.3
     },
     {
@@ -326,14 +326,14 @@
      "cna": "mitre",
      "n": 472,
      "share_pct": 79.2,
-     "cna_published": 28905,
+     "cna_published": 28928,
      "rate_pct": 1.6
     },
     {
      "cna": "VulDB",
      "n": 94,
      "share_pct": 15.8,
-     "cna_published": 19627,
+     "cna_published": 19632,
      "rate_pct": 0.5
     },
     {
@@ -355,11 +355,11 @@
  },
  "severity": {
   "all": {
-   "critical": 24914,
-   "high": 93093,
-   "medium": 109782,
-   "low": 10434,
-   "unscored": 29249
+   "critical": 24937,
+   "high": 93186,
+   "medium": 109895,
+   "low": 10439,
+   "unscored": 29269
   },
   "unsupported-when-assigned": {
    "tagged": {
@@ -370,10 +370,10 @@
     "unscored": 44
    },
    "same_cnas_untagged": {
-    "critical": 12215,
-    "high": 33386,
-    "medium": 50738,
-    "low": 3664,
+    "critical": 12236,
+    "high": 33465,
+    "medium": 50822,
+    "low": 3668,
     "unscored": 10098
    }
   },
@@ -386,10 +386,10 @@
     "unscored": 161
    },
    "same_cnas_untagged": {
-    "critical": 7583,
-    "high": 18251,
-    "medium": 31108,
-    "low": 2754,
+    "critical": 7601,
+    "high": 18317,
+    "medium": 31175,
+    "low": 2758,
     "unscored": 9124
    }
   }
@@ -398,7 +398,7 @@
   "private_tags": [
    {
     "tag": "x_open-source",
-    "n": 6425
+    "n": 6456
    },
    {
     "tag": "x_freeware",
