@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:26:01Z",
+ "generated_at": "2026-12-28T10:21:32Z",
  "window_years": 3,
  "min_cves": 100,
  "cnas": [
@@ -402,11 +402,11 @@
   {
    "cna": "VulnCheck",
    "org": "VulnCheck",
-   "n": 16767,
+   "n": 16831,
    "avg_cvss": 7.1,
    "median_cvss": 7.1,
    "pct_geq_9": 11.2,
-   "pct_geq_7": 56.1
+   "pct_geq_7": 56.2
   },
   {
    "cna": "AMZN",
@@ -454,24 +454,6 @@
    "pct_geq_7": 56.8
   },
   {
-   "cna": "mitre",
-   "org": "mitre",
-   "n": 2035,
-   "avg_cvss": 6.2,
-   "median_cvss": 6.4,
-   "pct_geq_9": 10.5,
-   "pct_geq_7": 41.1
-  },
-  {
-   "cna": "apache",
-   "org": "apache",
-   "n": 686,
-   "avg_cvss": 6.7,
-   "median_cvss": 7.0,
-   "pct_geq_9": 10.5,
-   "pct_geq_7": 50.1
-  },
-  {
    "cna": "suse",
    "org": "suse",
    "n": 228,
@@ -479,6 +461,24 @@
    "median_cvss": 7.5,
    "pct_geq_9": 10.5,
    "pct_geq_7": 61.0
+  },
+  {
+   "cna": "mitre",
+   "org": "mitre",
+   "n": 2058,
+   "avg_cvss": 6.2,
+   "median_cvss": 6.4,
+   "pct_geq_9": 10.4,
+   "pct_geq_7": 41.2
+  },
+  {
+   "cna": "apache",
+   "org": "apache",
+   "n": 692,
+   "avg_cvss": 6.7,
+   "median_cvss": 7.0,
+   "pct_geq_9": 10.4,
+   "pct_geq_7": 50.1
   },
   {
    "cna": "siemens",
@@ -580,15 +580,6 @@
    "pct_geq_7": 47.3
   },
   {
-   "cna": "Patchstack",
-   "org": "Patchstack",
-   "n": 18853,
-   "avg_cvss": 6.7,
-   "median_cvss": 6.5,
-   "pct_geq_9": 8.2,
-   "pct_geq_7": 46.6
-  },
-  {
    "cna": "PostgreSQL",
    "org": "PostgreSQL",
    "n": 291,
@@ -605,6 +596,15 @@
    "median_cvss": 5.3,
    "pct_geq_9": 8.2,
    "pct_geq_7": 16.3
+  },
+  {
+   "cna": "Patchstack",
+   "org": "Patchstack",
+   "n": 18925,
+   "avg_cvss": 6.7,
+   "median_cvss": 6.5,
+   "pct_geq_9": 8.1,
+   "pct_geq_7": 46.5
   },
   {
    "cna": "CIRCL",
@@ -807,11 +807,11 @@
   {
    "cna": "VulDB",
    "org": "VulDB",
-   "n": 16848,
+   "n": 16936,
    "avg_cvss": 6.1,
    "median_cvss": 5.3,
    "pct_geq_9": 4.3,
-   "pct_geq_7": 14.8
+   "pct_geq_7": 14.9
   },
   {
    "cna": "Checkmk",

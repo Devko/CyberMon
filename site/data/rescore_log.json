@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:26:01Z",
+ "generated_at": "2026-12-28T10:21:32Z",
  "weeks": [
   {
    "week": "2026-W29",
@@ -299,8 +299,8 @@
   ]
  },
  "catalog": {
-  "state_size": 434683,
-  "corpus_release": "cve_2026-12-27_0900Z",
+  "state_size": 435021,
+  "corpus_release": "cve_2026-12-28_0900Z",
   "totals": {
    "rescore": 257,
    "version_shift": 37,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:26:01Z",
+ "generated_at": "2026-12-28T10:21:32Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -159,12 +159,12 @@
   },
   {
    "year": 2026,
-   "published": 125808,
-   "named": 122213,
-   "ai": 3884,
+   "published": 126146,
+   "named": 122551,
+   "ai": 3885,
    "by_category": {
     "frameworks": 335,
-    "serving": 460,
+    "serving": 461,
     "platforms": 226,
     "apps": 2863
    },
@@ -198,7 +198,7 @@
   ]
  },
  "cwe": {
-  "n": 5109,
+  "n": 5110,
   "no_cwe": 8,
   "no_cwe_pct": 0.2,
   "baseline_no_cwe_pct": 10.3,
@@ -285,20 +285,20 @@
   }
  },
  "exploited": {
-  "n": 5109,
-  "baseline_n": 237618,
+  "n": 5110,
+  "baseline_n": 237955,
   "kev": 12,
   "kev_pct": 0.2,
   "kev_baseline_pct": 0.3,
-  "kev_expected": 14.2,
+  "kev_expected": 14.1,
   "poc": 32,
   "poc_pct": 0.6,
   "poc_baseline_pct": 1.5,
-  "poc_expected": 74.8,
+  "poc_expected": 74.6,
   "nuclei": 138,
   "nuclei_pct": 2.7,
   "nuclei_baseline_pct": 0.8,
-  "nuclei_expected": 43.4,
+  "nuclei_expected": 43.3,
   "kev_cves": [
    {
     "cve": "CVE-2025-3248",
@@ -534,7 +534,7 @@
  ],
  "product_count": 152,
  "cnas": {
-  "n": 5109,
+  "n": 5110,
   "cna_count": 43,
   "top": [
    {
@@ -554,7 +554,7 @@
    },
    {
     "cna": "VulDB",
-    "n": 524,
+    "n": 525,
     "pct": 10.3
    },
    {
@@ -563,14 +563,14 @@
     "pct": 6.0
    }
   ],
-  "top3_pct": 66.9
+  "top3_pct": 66.8
  },
  "headline": {
   "latest_year": 2025,
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3884,
+  "current_ai": 3885,
   "current_share_pct": 3.1,
   "lead_label": "OpenClaw",
   "lead_n": 680,

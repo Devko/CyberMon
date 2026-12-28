@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:26:01Z",
+ "generated_at": "2026-12-28T10:21:32Z",
  "years": [
   {
    "year": 1999,
@@ -221,9 +221,9 @@
    "year": 2026,
    "cna_count": 446,
    "newcomer_count": 96,
-   "top5_share": 45.5,
+   "top5_share": 45.6,
    "top10_share": 65.9,
-   "hhi": 558.0
+   "hhi": 558.2
   }
  ],
  "rejection_leaderboard": {
@@ -406,7 +406,7 @@
    },
    {
     "cna": "mitre",
-    "total": 29209,
+    "total": 29232,
     "rejected": 281,
     "rejected_rate_pct": 1.0
    },
@@ -448,7 +448,7 @@
    },
    {
     "cna": "VulnCheck",
-    "total": 16929,
+    "total": 16993,
     "rejected": 130,
     "rejected_rate_pct": 0.8
    },
@@ -556,7 +556,7 @@
    },
    {
     "cna": "apache",
-    "total": 3029,
+    "total": 3064,
     "rejected": 8,
     "rejected_rate_pct": 0.3
    },
@@ -604,7 +604,7 @@
    },
    {
     "cna": "VulDB",
-    "total": 19677,
+    "total": 19765,
     "rejected": 45,
     "rejected_rate_pct": 0.2
    },
@@ -664,7 +664,7 @@
    },
    {
     "cna": "Patchstack",
-    "total": 21414,
+    "total": 21486,
     "rejected": 32,
     "rejected_rate_pct": 0.1
    },
@@ -724,7 +724,7 @@
    },
    {
     "cna": "WPScan",
-    "total": 6160,
+    "total": 6210,
     "rejected": 2,
     "rejected_rate_pct": 0.0
    },
@@ -1739,14 +1739,14 @@
     "year": 2026,
     "cna_count": 445,
     "top5_share": 45.9,
-    "top10_share": 64.7,
-    "hhi": 571.2
+    "top10_share": 64.8,
+    "hhi": 571.8
    }
   ]
  },
  "projection": {
   "year": 2026,
   "newcomers": 97,
-  "elapsed": 0.989
+  "elapsed": 0.992
  }
 }

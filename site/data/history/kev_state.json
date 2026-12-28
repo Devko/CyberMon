@@ -20544,7 +20544,7 @@
    "vendor": "GitLab"
   }
  },
- "last_observed": "2026-12-27",
+ "last_observed": "2026-12-28",
  "removed": {
   "CVE-2021-4043": {
    "added": "2024-09-30",
