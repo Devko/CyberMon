@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28T10:21:32Z",
+ "generated_at": "2026-12-29T09:59:35Z",
  "min_n": 10,
  "catalog": {
-  "total": 1065,
-  "cohort": 1031,
+  "total": 1067,
+  "cohort": 1033,
   "excluded": {
    "fabricated": 3,
    "spam_list": 16,
@@ -127,12 +127,12 @@
   },
   {
    "year": 2026,
-   "n": 127,
+   "n": 129,
    "median_days": 23.0,
    "p25_days": 7.0,
-   "p75_days": 62.5,
+   "p75_days": 62.0,
    "pct_negative": 0.0,
-   "pct_over_365d": 8.7
+   "pct_over_365d": 8.5
   }
  ],
  "volume_by_year": [
@@ -203,8 +203,8 @@
   },
   {
    "year": 2026,
-   "breaches": 127,
-   "records": 779891363
+   "breaches": 129,
+   "records": 780276337
   }
  ],
  "class_shares": {
@@ -363,28 +363,28 @@
    },
    {
     "year": 2026,
-    "n": 127,
+    "n": 129,
     "shares": {
      "Email addresses": 100.0,
-     "Passwords": 17.3,
-     "Names": 77.2,
-     "Usernames": 22.8,
-     "Phone numbers": 63.8,
-     "IP addresses": 15.0
+     "Passwords": 17.8,
+     "Names": 76.7,
+     "Usernames": 23.3,
+     "Phone numbers": 63.6,
+     "IP addresses": 14.7
     }
    }
   ]
  },
  "headline": {
-  "trend_n": 1024,
-  "median_days": 130.0,
-  "pct_over_365d": 34.5,
+  "trend_n": 1026,
+  "median_days": 128.0,
+  "pct_over_365d": 34.4,
   "latest_year": 2025,
   "median_days_latest": 194.0
  },
  "projection": {
   "year": 2026,
-  "breaches": 128,
-  "elapsed": 0.992
+  "breaches": 130,
+  "elapsed": 0.995
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:21:32Z",
+ "generated_at": "2026-12-29T09:59:35Z",
  "min_n": 10,
  "model_eras": [
   {
@@ -96,13 +96,13 @@
   },
   {
    "year": 2026,
-   "graded": 270,
-   "n_below_1pct": 138,
-   "n_1_to_10pct": 68,
+   "graded": 273,
+   "n_below_1pct": 139,
+   "n_1_to_10pct": 70,
    "n_above_10pct": 64,
-   "pct_below_1pct": 51.1,
-   "pct_1_to_10pct": 25.2,
-   "pct_above_10pct": 23.7,
+   "pct_below_1pct": 50.9,
+   "pct_1_to_10pct": 25.6,
+   "pct_above_10pct": 23.4,
    "ungradeable": 113,
    "pending": 0
   }
@@ -157,11 +157,11 @@
    },
    {
     "model": "v5",
-    "n": 167,
+    "n": 170,
     "counts": {
      "<0.1%": 0,
-     "0.1-1%": 87,
-     "1-10%": 50,
+     "0.1-1%": 88,
+     "1-10%": 52,
      "\u226510%": 30
     }
    }
@@ -176,7 +176,7 @@
    },
    {
     "bucket": "25-50",
-    "n": 249,
+    "n": 250,
     "pct": 16.6
    },
    {
@@ -186,8 +186,8 @@
    },
    {
     "bucket": "75-90",
-    "n": 203,
-    "pct": 13.5
+    "n": 205,
+    "pct": 13.6
    },
    {
     "bucket": "90-99",
@@ -200,16 +200,16 @@
     "pct": 18.9
    }
   ],
-  "n": 1504,
+  "n": 1507,
   "bottom_half": {
-   "n": 460,
+   "n": 461,
    "pct": 30.6
   },
-  "median_percentile": 82.0
+  "median_percentile": 81.9
  },
  "catalog": {
-  "total": 1867,
-  "graded": 1504,
+  "total": 1870,
+  "graded": 1507,
   "ungradeable": {
    "pre_epss": 0,
    "listed_before_publication": 256,
@@ -218,7 +218,7 @@
   "pending_backfill": 0
  },
  "headline": {
-  "graded": 1504,
+  "graded": 1507,
   "pct_below_1pct": 33.6,
   "latest_year": 2025,
   "graded_latest": 184,
@@ -17025,6 +17025,33 @@
    "score_date": "2026-12-22",
    "epss": 0.00457,
    "percentile": 0.41187,
+   "model": "v5",
+   "reason": null
+  },
+  {
+   "cve": "CVE-2026-139968",
+   "date_added": "2026-12-28",
+   "score_date": "2026-12-27",
+   "epss": 0.02231,
+   "percentile": 0.83817,
+   "model": "v5",
+   "reason": null
+  },
+  {
+   "cve": "CVE-2026-152654",
+   "date_added": "2026-12-28",
+   "score_date": "2026-12-27",
+   "epss": 0.01991,
+   "percentile": 0.81847,
+   "model": "v5",
+   "reason": null
+  },
+  {
+   "cve": "CVE-2026-155261",
+   "date_added": "2026-12-28",
+   "score_date": "2026-12-27",
+   "epss": 0.00584,
+   "percentile": 0.49234,
    "model": "v5",
    "reason": null
   }

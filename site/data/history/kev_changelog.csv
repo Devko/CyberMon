@@ -4553,3 +4553,6 @@ observed_date,cve,change_type,field,old,new,granularity
 2026-12-25,CVE-2026-20122,field_changed,product,Catalyst SD-WAN Manger,Catalyst SD-WAN Manager,daily
 2026-12-25,CVE-2026-48710,text_changed,shortDescription,,,daily
 2026-12-25,CVE-2026-96951,text_changed,notes,,,daily
+2026-12-29,CVE-2026-139968,added,,,,daily
+2026-12-29,CVE-2026-152654,added,,,,daily
+2026-12-29,CVE-2026-155261,added,,,,daily

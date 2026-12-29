@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:21:32Z",
+ "generated_at": "2026-12-29T09:59:35Z",
  "hero": {
   "matched": {
    "dated_cves": 28160,
@@ -272,7 +272,7 @@
  "arming": {
   "horizon_days": 90,
   "ingestion_allowance_days": 365,
-  "observed_through": "2026-09-29",
+  "observed_through": "2026-09-30",
   "min_n": 30,
   "years": [
    {
@@ -495,7 +495,7 @@
  },
  "kev_preempt": {
   "cutoff": "2023-01-01",
-  "total_kev": 1867,
+  "total_kev": 1870,
   "trend": {
    "with_poc_date": 142,
    "preempted": 77,
@@ -544,7 +544,7 @@
    },
    {
     "year": 2026,
-    "total_added": 383,
+    "total_added": 386,
     "with_poc_date": 34,
     "preempted": 20,
     "pct_preempted": 58.8
@@ -608,11 +608,11 @@
    "disclosure_dated_cves": 3276
   },
   "nuclei": {
-   "templates": 5058,
-   "cves": 5058
+   "templates": 5064,
+   "cves": 5064
   },
   "exploit_cves": 28872,
-  "union_cves": 32955,
+  "union_cves": 32961,
   "dated_cves": 28160,
   "matched_in_corpus": 28826
  }

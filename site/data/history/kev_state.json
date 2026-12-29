@@ -18244,6 +18244,17 @@
    "ransom": "Unknown",
    "vendor": "Microsoft"
   },
+  "CVE-2026-139968": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-28",
+   "desc": "ad7a68f1597b",
+   "due": "2026-12-31",
+   "name": "Six Apart Movable Type Code Injection Vulnerability",
+   "notes": "55fa6e6c30ee",
+   "product": "Movable Type",
+   "ransom": "Unknown",
+   "vendor": "Six Apart"
+  },
   "CVE-2026-140097": {
    "action": "ba0d649eb29b",
    "added": "2026-12-11",
@@ -18453,6 +18464,17 @@
    "ransom": "Unknown",
    "vendor": "Acronis"
   },
+  "CVE-2026-152654": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-28",
+   "desc": "ae55565e8e85",
+   "due": "2026-12-31",
+   "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "notes": "0674e8aab30e",
+   "product": "SMA1000 Appliances",
+   "ransom": "Unknown",
+   "vendor": "SonicWall"
+  },
   "CVE-2026-15409": {
    "action": "ba0d649eb29b",
    "added": "2026-07-14",
@@ -18518,6 +18540,17 @@
    "product": "MiCollab",
    "ransom": "Unknown",
    "vendor": "Mitel"
+  },
+  "CVE-2026-155261": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-28",
+   "desc": "76df2676ccf5",
+   "due": "2026-12-31",
+   "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "notes": "0aac2c78e83a",
+   "product": "Rocket Terminal Emulator",
+   "ransom": "Unknown",
+   "vendor": "Rocket Software"
   },
   "CVE-2026-156441": {
    "action": "ba0d649eb29b",
@@ -20544,7 +20577,7 @@
    "vendor": "GitLab"
   }
  },
- "last_observed": "2026-12-28",
+ "last_observed": "2026-12-29",
  "removed": {
   "CVE-2021-4043": {
    "added": "2024-09-30",

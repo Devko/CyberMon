@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:21:32Z",
+ "generated_at": "2026-12-29T09:59:35Z",
  "min_n": 10,
  "months": [
   {
@@ -833,18 +833,18 @@
   ]
  },
  "catalog": {
-  "entries": 1867,
+  "entries": 1870,
   "removed_total": 11,
-  "events_total": 4554,
+  "events_total": 4557,
   "edits_total": 2987,
-  "additions_excluded": 1567,
+  "additions_excluded": 1570,
   "first_observed": "2021-12-23",
-  "last_observed": "2026-12-28",
+  "last_observed": "2026-12-29",
   "backfill_captures": 53
  },
  "headline": {
   "edits_total": 2987,
-  "edits_per_100_entries": 160.0,
+  "edits_per_100_entries": 159.7,
   "pct_flag_flips": 4.2
  },
  "flag_lag": {

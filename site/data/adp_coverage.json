@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:21:32Z",
+ "generated_at": "2026-12-29T09:59:35Z",
  "min_n": 50,
  "months": [
   {
@@ -22,10 +22,10 @@
   },
   {
    "month": "2024-08",
-   "enriched": 5939,
-   "ssvc": 5939,
-   "cvss": 1647,
-   "cwe": 1586,
+   "enriched": 5932,
+   "ssvc": 5932,
+   "cvss": 1643,
+   "cwe": 1581,
    "legacy": 240,
    "backfill": false
   },
@@ -40,19 +40,19 @@
   },
   {
    "month": "2024-10",
-   "enriched": 10571,
-   "ssvc": 10571,
-   "cvss": 1402,
-   "cwe": 1304,
+   "enriched": 10570,
+   "ssvc": 10570,
+   "cvss": 1401,
+   "cwe": 1303,
    "legacy": 4137,
    "backfill": false
   },
   {
    "month": "2024-11",
-   "enriched": 8242,
-   "ssvc": 8242,
-   "cvss": 1529,
-   "cwe": 1241,
+   "enriched": 8209,
+   "ssvc": 8209,
+   "cvss": 1496,
+   "cwe": 1208,
    "legacy": 2964,
    "backfill": false
   },
@@ -103,11 +103,11 @@
   },
   {
    "month": "2025-05",
-   "enriched": 6803,
-   "ssvc": 6803,
-   "cvss": 3112,
-   "cwe": 2613,
-   "legacy": 3256,
+   "enriched": 6802,
+   "ssvc": 6802,
+   "cvss": 3111,
+   "cwe": 2612,
+   "legacy": 3255,
    "backfill": false
   },
   {
@@ -274,28 +274,28 @@
   },
   {
    "month": "2026-12",
-   "enriched": 18178,
-   "ssvc": 18177,
-   "cvss": 2621,
-   "cwe": 1810,
-   "legacy": 520,
+   "enriched": 19580,
+   "ssvc": 19579,
+   "cvss": 2756,
+   "cwe": 1950,
+   "legacy": 567,
    "backfill": false
   }
  ],
  "adds": {
-  "total": 245463,
-  "ssvc": 245461,
+  "total": 246823,
+  "ssvc": 246821,
   "pct_ssvc": 100.0,
-  "cvss": 49594,
-  "pct_cvss": 20.2,
-  "cwe": 46723,
+  "cvss": 49690,
+  "pct_cvss": 20.1,
+  "cwe": 46823,
   "pct_cwe": 19.0
  },
  "providers": [
   {
    "provider": "CISA-ADP",
-   "n": 245463,
-   "pct": 56.4
+   "n": 246823,
+   "pct": 56.7
   },
   {
    "provider": "redhat-SADP",
@@ -304,13 +304,13 @@
   }
  ],
  "headline": {
-  "total_published": 435021,
-  "total_cisa": 245463,
-  "pct_cisa": 56.4,
+  "total_published": 435577,
+  "total_cisa": 246823,
+  "pct_cisa": 56.7,
   "first_month": "2024-06",
   "last_month": "2026-12",
-  "peak_month": "2026-11",
-  "peak_enriched": 18453,
+  "peak_month": "2026-12",
+  "peak_enriched": 19580,
   "sole_enricher": "CISA-ADP",
   "backfill_month_count": 3
  }

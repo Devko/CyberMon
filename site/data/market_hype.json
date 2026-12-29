@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:21:32Z",
+ "generated_at": "2026-12-29T09:59:35Z",
  "window_months": 60,
  "sources": [
   "gdelt",
@@ -1491,8 +1491,8 @@
      },
      {
       "month": "2026-10",
-      "n": 38,
-      "index": 36.9
+      "n": 39,
+      "index": 37.9
      },
      {
       "month": "2026-11",
@@ -1528,8 +1528,8 @@
     },
     "edgar": {
      "latest_month": "2026-11",
-     "pct_change": 9.9,
-     "n_latest_12m": 588,
+     "pct_change": 10.1,
+     "n_latest_12m": 589,
      "n_prior_12m": 535
     }
    },
@@ -13257,8 +13257,8 @@
      },
      {
       "month": "2026-10",
-      "n": 786,
-      "index": 34.0
+      "n": 787,
+      "index": 34.1
      },
      {
       "month": "2026-11",
@@ -13295,7 +13295,7 @@
     "edgar": {
      "latest_month": "2026-11",
      "pct_change": 15.9,
-     "n_latest_12m": 14596,
+     "n_latest_12m": 14597,
      "n_prior_12m": 12596
     }
    },
@@ -14786,8 +14786,8 @@
      },
      {
       "month": "2026-10",
-      "n": 78,
-      "index": 39.8
+      "n": 79,
+      "index": 40.3
      },
      {
       "month": "2026-11",
@@ -14823,8 +14823,8 @@
     },
     "edgar": {
      "latest_month": "2026-11",
-     "pct_change": 42.2,
-     "n_latest_12m": 1105,
+     "pct_change": 42.3,
+     "n_latest_12m": 1106,
      "n_prior_12m": 777
     }
    },

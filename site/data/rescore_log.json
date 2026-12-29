@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:21:32Z",
+ "generated_at": "2026-12-29T09:59:35Z",
  "weeks": [
   {
    "week": "2026-W29",
@@ -192,13 +192,21 @@
    "first_score": 3,
    "version_shift": 0,
    "score_removed": 0
+  },
+  {
+   "week": "2026-W53",
+   "rescore_up": 0,
+   "rescore_down": 1,
+   "first_score": 0,
+   "version_shift": 0,
+   "score_removed": 0
   }
  ],
  "magnitude": {
   "min_n": 30,
-  "n": 257,
+  "n": 258,
   "up": 136,
-  "down": 121,
+  "down": 122,
   "buckets": [
    {
     "bucket": "<=-4.0",
@@ -210,7 +218,7 @@
    },
    {
     "bucket": "-1.9..-0.1",
-    "n": 92
+    "n": 93
    },
    {
     "bucket": "+0.1..+1.9",
@@ -232,9 +240,9 @@
   "cnas": [
    {
     "cna": "VulnCheck",
-    "rescores": 78,
+    "rescores": 79,
     "up": 27,
-    "down": 51
+    "down": 52
    },
    {
     "cna": "redhat",
@@ -299,15 +307,15 @@
   ]
  },
  "catalog": {
-  "state_size": 435021,
-  "corpus_release": "cve_2026-12-28_0900Z",
+  "state_size": 435577,
+  "corpus_release": "cve_2026-12-29_0900Z",
   "totals": {
-   "rescore": 257,
+   "rescore": 258,
    "version_shift": 37,
    "first_score": 6116,
    "score_removed": 8
   },
-  "events_total": 6418,
+  "events_total": 6419,
   "first_observed": "2026-07-15"
  }
 }

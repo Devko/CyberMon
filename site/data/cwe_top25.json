@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:21:32Z",
+ "generated_at": "2026-12-29T09:59:35Z",
  "official_year": 2025,
  "official_years": [
   2023,
@@ -13,7 +13,7 @@
  "window_years": 5,
  "min_n": 2000,
  "measured_total": 120201,
- "kev_total": 1652,
+ "kev_total": 1655,
  "ranks": [
   {
    "cwe": "CWE-79",
@@ -103,7 +103,7 @@
    "measured_rank": 16,
    "measured_n": 1734,
    "measured_share": 1.4,
-   "kev_n": 73
+   "kev_n": 74
   },
   {
    "cwe": "CWE-120",
@@ -202,7 +202,7 @@
    "measured_rank": 27,
    "measured_n": 946,
    "measured_share": 0.8,
-   "kev_n": 47
+   "kev_n": 48
   },
   {
    "cwe": "CWE-918",

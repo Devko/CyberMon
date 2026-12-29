@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:21:32Z",
+ "generated_at": "2026-12-29T09:59:35Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -159,14 +159,14 @@
   },
   {
    "year": 2026,
-   "published": 126146,
-   "named": 122551,
-   "ai": 3885,
+   "published": 126702,
+   "named": 123050,
+   "ai": 3888,
    "by_category": {
     "frameworks": 335,
     "serving": 461,
     "platforms": 226,
-    "apps": 2863
+    "apps": 2866
    },
    "top_product": {
     "label": "OpenClaw",
@@ -198,10 +198,10 @@
   ]
  },
  "cwe": {
-  "n": 5110,
+  "n": 5113,
   "no_cwe": 8,
   "no_cwe_pct": 0.2,
-  "baseline_no_cwe_pct": 10.3,
+  "baseline_no_cwe_pct": 10.2,
   "top": [
    {
     "cwe": "CWE-918",
@@ -213,7 +213,7 @@
    {
     "cwe": "CWE-22",
     "name": "Path traversal",
-    "n": 389,
+    "n": 390,
     "pct": 7.6,
     "baseline_pct": 2.7
    },
@@ -255,7 +255,7 @@
    {
     "cwe": "CWE-79",
     "name": "Cross-site scripting",
-    "n": 164,
+    "n": 165,
     "pct": 3.2,
     "baseline_pct": 10.9
    },
@@ -285,20 +285,20 @@
   }
  },
  "exploited": {
-  "n": 5110,
-  "baseline_n": 237955,
+  "n": 5113,
+  "baseline_n": 238508,
   "kev": 12,
   "kev_pct": 0.2,
   "kev_baseline_pct": 0.3,
-  "kev_expected": 14.1,
+  "kev_expected": 14.2,
   "poc": 32,
   "poc_pct": 0.6,
   "poc_baseline_pct": 1.5,
-  "poc_expected": 74.6,
+  "poc_expected": 74.4,
   "nuclei": 138,
   "nuclei_pct": 2.7,
   "nuclei_baseline_pct": 0.8,
-  "nuclei_expected": 43.3,
+  "nuclei_expected": 43.4,
   "kev_cves": [
    {
     "cve": "CVE-2025-3248",
@@ -463,25 +463,25 @@
    "key": "mcp_sdk",
    "label": "Model Context Protocol SDKs and tools",
    "category": "apps",
-   "n": 118,
-   "all_years": 118,
+   "n": 119,
+   "all_years": 119,
    "first_year": 2025,
    "kev": 0,
    "poc": 0,
    "top_cna": "GitHub_M",
-   "top_cna_pct": 70.3
+   "top_cna_pct": 69.7
   },
   {
    "key": "claw_family",
    "label": "Other OpenClaw-style agents (NemoClaw, PicoClaw, GoClaw, NanoClaw)",
    "category": "apps",
-   "n": 105,
-   "all_years": 105,
+   "n": 106,
+   "all_years": 106,
    "first_year": 2026,
    "kev": 0,
    "poc": 0,
    "top_cna": "VulDB",
-   "top_cna_pct": 61.0
+   "top_cna_pct": 60.4
   },
   {
    "key": "mlflow",
@@ -534,7 +534,7 @@
  ],
  "product_count": 152,
  "cnas": {
-  "n": 5110,
+  "n": 5113,
   "cna_count": 43,
   "top": [
    {
@@ -544,8 +544,8 @@
    },
    {
     "cna": "VulnCheck",
-    "n": 1274,
-    "pct": 24.9
+    "n": 1277,
+    "pct": 25.0
    },
    {
     "cna": "@huntr_ai",
@@ -563,14 +563,14 @@
     "pct": 6.0
    }
   ],
-  "top3_pct": 66.8
+  "top3_pct": 66.9
  },
  "headline": {
   "latest_year": 2025,
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3885,
+  "current_ai": 3888,
   "current_share_pct": 3.1,
   "lead_label": "OpenClaw",
   "lead_n": 680,

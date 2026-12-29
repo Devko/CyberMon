@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:21:32Z",
+ "generated_at": "2026-12-29T09:59:35Z",
  "min_n": 10,
  "min_vendor_entries": 5,
  "years": [
@@ -35,9 +35,9 @@
   },
   {
    "year": 2026,
-   "total": 383,
-   "security": 64,
-   "pct_security": 16.7
+   "total": 386,
+   "security": 65,
+   "pct_security": 16.8
   }
  ],
  "vendors": [
@@ -172,6 +172,16 @@
    "median_gap_days": 8.0
   },
   {
+   "vendor": "SonicWall",
+   "entries": 21,
+   "dated_entries": 21,
+   "security_entries": 21,
+   "pct_security": 100.0,
+   "first_added": "2021-11-03",
+   "last_added": "2026-12-28",
+   "median_gap_days": 35.5
+  },
+  {
    "vendor": "Mitel",
    "entries": 20,
    "dated_entries": 20,
@@ -180,16 +190,6 @@
    "first_added": "2022-03-25",
    "last_added": "2026-12-18",
    "median_gap_days": 0.0
-  },
-  {
-   "vendor": "SonicWall",
-   "entries": 20,
-   "dated_entries": 20,
-   "security_entries": 20,
-   "pct_security": 100.0,
-   "first_added": "2021-11-03",
-   "last_added": "2026-11-06",
-   "median_gap_days": 25.0
   },
   {
    "vendor": "Synacor",
@@ -614,20 +614,20 @@
  ],
  "ransomware": {
   "security": {
-   "total": 234,
+   "total": 235,
    "known": 79,
-   "pct_known": 33.8
+   "pct_known": 33.6
   },
   "other": {
-   "total": 1633,
+   "total": 1635,
    "known": 287,
    "pct_known": 17.6
   }
  },
  "catalog": {
-  "total": 1867,
-  "security": 234,
-  "pct_security": 12.5,
+  "total": 1870,
+  "security": 235,
+  "pct_security": 12.6,
   "classifier_version": 2,
   "classifier_rules": 35
  }
