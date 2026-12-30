@@ -6694,6 +6694,17 @@
    "ransom": "Unknown",
    "vendor": "Sophos"
   },
+  "CVE-2020-15175": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-29",
+   "desc": "6b73743b21ac",
+   "due": "2027-01-01",
+   "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "notes": "815a35fa7768",
+   "product": "GLPI",
+   "ransom": "Unknown",
+   "vendor": "GLPI Project / Teclib"
+  },
   "CVE-2020-15415": {
    "action": "af6aa6680722",
    "added": "2024-09-30",
@@ -18431,6 +18442,17 @@
    "ransom": "Unknown",
    "vendor": "Fortinet"
   },
+  "CVE-2026-149358": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-29",
+   "desc": "55d10e8bd240",
+   "due": "2027-01-01",
+   "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "notes": "b3987c75c1c9",
+   "product": "boss Supervisors",
+   "ransom": "Unknown",
+   "vendor": "CAREL"
+  },
   "CVE-2026-151754": {
    "action": "ba0d649eb29b",
    "added": "2026-12-17",
@@ -18584,6 +18606,17 @@
    "product": "Endpoint Manager (EPM)",
    "ransom": "Unknown",
    "vendor": "Ivanti"
+  },
+  "CVE-2026-161211": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-29",
+   "desc": "9186190cbeb3",
+   "due": "2027-01-01",
+   "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "notes": "1b35ff0eed1b",
+   "product": "Nu.Validator",
+   "ransom": "Unknown",
+   "vendor": "Validator"
   },
   "CVE-2026-16232": {
    "action": "ba0d649eb29b",
@@ -19652,6 +19685,17 @@
    "ransom": "Known",
    "vendor": "Check Point"
   },
+  "CVE-2026-52728": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-29",
+   "desc": "8451315371de",
+   "due": "2027-01-01",
+   "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "notes": "53d135f5996f",
+   "product": "GenericObject",
+   "ransom": "Unknown",
+   "vendor": "pluginsGLPI"
+  },
   "CVE-2026-5281": {
    "action": "f09df147152e",
    "added": "2026-04-01",
@@ -20577,7 +20621,7 @@
    "vendor": "GitLab"
   }
  },
- "last_observed": "2026-12-29",
+ "last_observed": "2026-12-30",
  "removed": {
   "CVE-2021-4043": {
    "added": "2024-09-30",

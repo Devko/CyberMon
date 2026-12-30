@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:59:35Z",
+ "generated_at": "2026-12-30T09:52:21Z",
  "thresholds": {
   "lo": 0.001,
   "mid": 0.01,
@@ -177,16 +177,16 @@
    },
    {
     "week": "2026-W53",
-    "crossed_lo": 7,
-    "crossed_mid": 21,
-    "crossed_hi": 8,
-    "days": 1
+    "crossed_lo": 22,
+    "crossed_mid": 86,
+    "crossed_hi": 13,
+    "days": 2
    }
   ]
  },
  "gap": {
   "min_days": 3,
-  "trend_days": 115,
+  "trend_days": 116,
   "prob_moved_pct": 1.2,
   "pct_moved_pct": 97.5,
   "days": [
@@ -764,6 +764,11 @@
     "date": "2026-12-28",
     "prob_moved": 0.9,
     "pct_moved": 97.1
+   },
+   {
+    "date": "2026-12-29",
+    "prob_moved": 1.0,
+    "pct_moved": 98.7
    }
   ]
  },
@@ -914,10 +919,10 @@
  },
  "catalog": {
   "state_model_version": "v2026.06.15",
-  "state_score_date": "2026-12-28",
-  "state_size": 435181,
-  "days_observed": 137,
-  "trend_days": 115,
+  "state_score_date": "2026-12-29",
+  "state_size": 435683,
+  "days_observed": 138,
+  "trend_days": 116,
   "resets_quarantined": 0,
   "gaps_quarantined": 9,
   "anomalies_quarantined": 13,
@@ -1039,9 +1044,9 @@
    }
   ],
   "crossed_totals": {
-   "lo": 2099,
-   "mid": 7073,
-   "hi": 2028
+   "lo": 2114,
+   "mid": 7138,
+   "hi": 2033
   },
   "first_observed": "2026-07-18"
  }

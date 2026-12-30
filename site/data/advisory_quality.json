@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:59:35Z",
+ "generated_at": "2026-12-30T09:52:21Z",
  "min_n": 500,
  "years": [
   {
@@ -185,11 +185,11 @@
   {
    "year": 2018,
    "n": 16510,
-   "missing_cwe": 13974,
+   "missing_cwe": 13973,
    "pct_missing_cwe": 84.6,
-   "missing_cvss": 14765,
-   "pct_missing_cvss": 89.4,
-   "missing_affected": 8884,
+   "missing_cvss": 14729,
+   "pct_missing_cvss": 89.2,
+   "missing_affected": 8882,
    "pct_missing_affected": 53.8
   },
   {
@@ -235,7 +235,7 @@
   {
    "year": 2023,
    "n": 28847,
-   "missing_cwe": 7079,
+   "missing_cwe": 7078,
    "pct_missing_cwe": 24.5,
    "missing_cvss": 5688,
    "pct_missing_cvss": 19.7,
@@ -245,11 +245,11 @@
   {
    "year": 2024,
    "n": 39923,
-   "missing_cwe": 5363,
+   "missing_cwe": 5362,
    "pct_missing_cwe": 13.4,
    "missing_cvss": 2213,
    "pct_missing_cvss": 5.5,
-   "missing_affected": 2133,
+   "missing_affected": 2134,
    "pct_missing_affected": 5.3
   },
   {
@@ -264,12 +264,12 @@
   },
   {
    "year": 2026,
-   "n": 126702,
-   "missing_cwe": 11367,
-   "pct_missing_cwe": 9.0,
-   "missing_cvss": 8282,
-   "pct_missing_cvss": 6.5,
-   "missing_affected": 3446,
+   "n": 127488,
+   "missing_cwe": 11668,
+   "pct_missing_cwe": 9.2,
+   "missing_cvss": 8402,
+   "pct_missing_cvss": 6.6,
+   "missing_affected": 3447,
    "pct_missing_affected": 2.7
   }
  ]

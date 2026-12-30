@@ -4556,3 +4556,7 @@ observed_date,cve,change_type,field,old,new,granularity
 2026-12-29,CVE-2026-139968,added,,,,daily
 2026-12-29,CVE-2026-152654,added,,,,daily
 2026-12-29,CVE-2026-155261,added,,,,daily
+2026-12-30,CVE-2020-15175,added,,,,daily
+2026-12-30,CVE-2026-149358,added,,,,daily
+2026-12-30,CVE-2026-161211,added,,,,daily
+2026-12-30,CVE-2026-52728,added,,,,daily

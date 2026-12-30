@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:59:35Z",
+ "generated_at": "2026-12-30T09:52:21Z",
  "window_months": 60,
  "sources": [
   "gdelt",
@@ -3010,8 +3010,8 @@
      },
      {
       "month": "2026-08",
-      "n": 3,
-      "index": 27.3
+      "n": 4,
+      "index": 36.4
      },
      {
       "month": "2026-09",
@@ -3020,13 +3020,13 @@
      },
      {
       "month": "2026-10",
-      "n": 2,
-      "index": 18.2
+      "n": 3,
+      "index": 27.3
      },
      {
       "month": "2026-11",
-      "n": 1,
-      "index": 9.1
+      "n": 3,
+      "index": 27.3
      }
     ]
    },
@@ -3057,8 +3057,8 @@
     },
     "edgar": {
      "latest_month": "2026-11",
-     "pct_change": 28.3,
-     "n_latest_12m": 59,
+     "pct_change": 37.0,
+     "n_latest_12m": 63,
      "n_prior_12m": 46
     }
    },
@@ -3955,8 +3955,8 @@
      },
      {
       "month": "2026-11",
-      "n": 40,
-      "index": 93.0
+      "n": 41,
+      "index": 95.3
      }
     ],
     "wiki": [
@@ -4569,8 +4569,8 @@
     },
     "arxiv": {
      "latest_month": "2026-11",
-     "pct_change": 77.0,
-     "n_latest_12m": 324,
+     "pct_change": 77.6,
+     "n_latest_12m": 325,
      "n_prior_12m": 183
     },
     "wiki": {
@@ -4588,8 +4588,8 @@
    },
    "divergence": {
     "gdelt_index_avg3m": 32.8,
-    "arxiv_index_avg3m": 86.0,
-    "research_vs_media_index": 53.2,
+    "arxiv_index_avg3m": 86.8,
+    "research_vs_media_index": 54.0,
     "direction": "research_leads"
    }
   },
@@ -13257,7 +13257,7 @@
      },
      {
       "month": "2026-10",
-      "n": 787,
+      "n": 788,
       "index": 34.1
      },
      {
@@ -13295,7 +13295,7 @@
     "edgar": {
      "latest_month": "2026-11",
      "pct_change": 15.9,
-     "n_latest_12m": 14597,
+     "n_latest_12m": 14598,
      "n_prior_12m": 12596
     }
    },

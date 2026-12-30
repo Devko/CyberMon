@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T09:59:35Z",
+ "generated_at": "2026-12-30T09:52:21Z",
  "matched": {
-  "total_kev": 1870,
-  "matched_cve": 1870,
-  "unmatched_cve": 0
+  "total_kev": 1874,
+  "matched_cve": 1873,
+  "unmatched_cve": 1
  },
  "launch_backfill": {
   "date_added_before": "2023-01-01",
@@ -40,12 +40,12 @@
   },
   {
    "year": 2026,
-   "n": 386,
-   "median_days": 9.5,
+   "n": 389,
+   "median_days": 9.0,
    "p25_days": 1.0,
-   "p75_days": 138.5,
+   "p75_days": 140.0,
    "pct_negative": 1.8,
-   "pct_over_365d": 18.1
+   "pct_over_365d": 18.3
   }
  ],
  "latency_buckets": [
@@ -56,8 +56,8 @@
   },
   {
    "bucket": "0-7d",
-   "n": 408,
-   "pct": 40.6
+   "n": 410,
+   "pct": 40.7
   },
   {
    "bucket": "8-30d",
@@ -67,17 +67,17 @@
   {
    "bucket": "31-90d",
    "n": 98,
-   "pct": 9.8
+   "pct": 9.7
   },
   {
    "bucket": "91-365d",
    "n": 125,
-   "pct": 12.5
+   "pct": 12.4
   },
   {
    "bucket": "1-3y",
    "n": 88,
-   "pct": 8.8
+   "pct": 8.7
   },
   {
    "bucket": "3-5y",
@@ -86,8 +86,8 @@
   },
   {
    "bucket": "5-10y",
-   "n": 49,
-   "pct": 4.9
+   "n": 50,
+   "pct": 5.0
   },
   {
    "bucket": "10y+",
@@ -182,14 +182,14 @@
   },
   {
    "year": 2026,
-   "n": 386,
-   "over_1y": 70,
-   "pct_over_1y": 18.1,
+   "n": 389,
+   "over_1y": 71,
+   "pct_over_1y": 18.3,
    "buckets": [
     {
      "bucket": "1-3y",
      "n": 30,
-     "pct": 7.8
+     "pct": 7.7
     },
     {
      "bucket": "3-5y",
@@ -198,8 +198,8 @@
     },
     {
      "bucket": "5-10y",
-     "n": 8,
-     "pct": 2.1
+     "n": 9,
+     "pct": 2.3
     },
     {
      "bucket": "10y+",
@@ -211,9 +211,9 @@
  ],
  "oldest_recent": {
   "window_days": 365,
-  "since": "2025-12-30",
-  "until": "2026-12-29",
-  "n_listed": 386,
+  "since": "2025-12-31",
+  "until": "2026-12-30",
+  "n_listed": 389,
   "n_over_10y": 15,
   "entries": [
    {
@@ -316,7 +316,7 @@
   },
   {
    "year": 2026,
-   "n": 386,
+   "n": 389,
    "median_days": 3.0,
    "p25_days": 3.0,
    "p75_days": 14.0

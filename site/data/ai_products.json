@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:59:35Z",
+ "generated_at": "2026-12-30T09:52:21Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -32,7 +32,7 @@
   {
    "year": 2018,
    "published": 16510,
-   "named": 8642,
+   "named": 8645,
    "ai": 2,
    "by_category": {
     "frameworks": 2,
@@ -159,18 +159,18 @@
   },
   {
    "year": 2026,
-   "published": 126702,
-   "named": 123050,
-   "ai": 3888,
+   "published": 127488,
+   "named": 123826,
+   "ai": 3899,
    "by_category": {
     "frameworks": 335,
-    "serving": 461,
-    "platforms": 226,
-    "apps": 2866
+    "serving": 464,
+    "platforms": 227,
+    "apps": 2873
    },
    "top_product": {
     "label": "OpenClaw",
-    "n": 680
+    "n": 682
    }
   }
  ],
@@ -193,20 +193,20 @@
    },
    {
     "year": 2026,
-    "pct": 76.0
+    "pct": 76.1
    }
   ]
  },
  "cwe": {
-  "n": 5113,
+  "n": 5124,
   "no_cwe": 8,
   "no_cwe_pct": 0.2,
-  "baseline_no_cwe_pct": 10.2,
+  "baseline_no_cwe_pct": 10.4,
   "top": [
    {
     "cwe": "CWE-918",
     "name": "Server-side request forgery (SSRF)",
-    "n": 399,
+    "n": 401,
     "pct": 7.8,
     "baseline_pct": 1.6
    },
@@ -235,13 +235,13 @@
     "cwe": "CWE-863",
     "name": "Incorrect authorization",
     "n": 238,
-    "pct": 4.7,
+    "pct": 4.6,
     "baseline_pct": 2.1
    },
    {
     "cwe": "CWE-862",
     "name": "Missing authorization",
-    "n": 229,
+    "n": 231,
     "pct": 4.5,
     "baseline_pct": 5.1
    },
@@ -255,14 +255,14 @@
    {
     "cwe": "CWE-79",
     "name": "Cross-site scripting",
-    "n": 165,
+    "n": 166,
     "pct": 3.2,
-    "baseline_pct": 10.9
+    "baseline_pct": 10.8
    },
    {
     "cwe": "CWE-78",
     "name": "OS command injection",
-    "n": 153,
+    "n": 156,
     "pct": 3.0,
     "baseline_pct": 2.1
    },
@@ -285,20 +285,20 @@
   }
  },
  "exploited": {
-  "n": 5113,
-  "baseline_n": 238508,
+  "n": 5124,
+  "baseline_n": 239283,
   "kev": 12,
   "kev_pct": 0.2,
   "kev_baseline_pct": 0.3,
   "kev_expected": 14.2,
   "poc": 32,
   "poc_pct": 0.6,
-  "poc_baseline_pct": 1.5,
-  "poc_expected": 74.4,
+  "poc_baseline_pct": 1.4,
+  "poc_expected": 74.2,
   "nuclei": 138,
   "nuclei_pct": 2.7,
   "nuclei_baseline_pct": 0.8,
-  "nuclei_expected": 43.4,
+  "nuclei_expected": 43.3,
   "kev_cves": [
    {
     "cve": "CVE-2025-3248",
@@ -355,8 +355,8 @@
    "key": "openclaw",
    "label": "OpenClaw",
    "category": "apps",
-   "n": 680,
-   "all_years": 680,
+   "n": 682,
+   "all_years": 682,
    "first_year": 2026,
    "kev": 0,
    "poc": 0,
@@ -487,13 +487,13 @@
    "key": "mlflow",
    "label": "MLflow",
    "category": "platforms",
-   "n": 103,
-   "all_years": 104,
+   "n": 104,
+   "all_years": 105,
    "first_year": 2022,
    "kev": 1,
    "poc": 0,
    "top_cna": "@huntr_ai",
-   "top_cna_pct": 46.6
+   "top_cna_pct": 46.2
   },
   {
    "key": "lollms",
@@ -534,18 +534,18 @@
  ],
  "product_count": 152,
  "cnas": {
-  "n": 5113,
+  "n": 5124,
   "cna_count": 43,
   "top": [
    {
     "cna": "GitHub_M",
     "n": 1370,
-    "pct": 26.8
+    "pct": 26.7
    },
    {
     "cna": "VulnCheck",
-    "n": 1277,
-    "pct": 25.0
+    "n": 1288,
+    "pct": 25.1
    },
    {
     "cna": "@huntr_ai",
@@ -555,7 +555,7 @@
    {
     "cna": "VulDB",
     "n": 525,
-    "pct": 10.3
+    "pct": 10.2
    },
    {
     "cna": "ibm",
@@ -570,10 +570,10 @@
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3888,
+  "current_ai": 3899,
   "current_share_pct": 3.1,
   "lead_label": "OpenClaw",
-  "lead_n": 680,
+  "lead_n": 682,
   "lead_pct": 13.3
  }
 }

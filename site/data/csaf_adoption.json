@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-29T09:59:35Z",
+ "generated_at": "2026-12-30T09:52:21Z",
  "current_year": 2026,
  "lister": {
   "name": "CSAF Lister des Bundesamts f\u00fcr Sicherheit in der Informationstechnik",
   "url": "https://wid.cert-bund.de/.well-known/csaf-aggregator/aggregator.json",
-  "last_updated": "2026-12-29T10:37:08.341+00:00",
+  "last_updated": "2026-12-30T10:06:57.106+00:00",
   "listed": 15,
   "providers": 14,
   "publishers": 1
@@ -23,8 +23,8 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-29",
-   "documents": 183256,
+   "measured_on": "2026-12-30",
+   "documents": 184840,
    "undated": 0,
    "by_year": [
     {
@@ -113,7 +113,7 @@
     },
     {
      "year": 2020,
-     "n": 6669
+     "n": 6670
     },
     {
      "year": 2021,
@@ -129,7 +129,7 @@
     },
     {
      "year": 2024,
-     "n": 13448
+     "n": 13445
     },
     {
      "year": 2025,
@@ -137,14 +137,14 @@
     },
     {
      "year": 2026,
-     "n": 67239
+     "n": 68825
     }
    ],
    "first_year": 1999,
    "last_year": 2026,
    "mix": {
-    "vex": 148561,
-    "advisory": 34695,
+    "vex": 150134,
+    "advisory": 34706,
     "other": 0,
     "unsampled": 0
    },
@@ -179,8 +179,8 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-29",
-   "documents": 15752,
+   "measured_on": "2026-12-30",
+   "documents": 15768,
    "undated": 0,
    "by_year": [
     {
@@ -237,7 +237,7 @@
     },
     {
      "year": 2026,
-     "n": 5404
+     "n": 5420
     }
    ],
    "first_year": 2013,
@@ -245,7 +245,7 @@
    "mix": {
     "vex": 0,
     "advisory": 0,
-    "other": 15752,
+    "other": 15768,
     "unsampled": 0
    },
    "sample_n": 30,
@@ -272,7 +272,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-29",
+   "measured_on": "2026-12-30",
    "documents": 4195,
    "undated": 0,
    "by_year": [
@@ -384,7 +384,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-29",
+   "measured_on": "2026-12-30",
    "documents": 898,
    "undated": 0,
    "by_year": [
@@ -484,7 +484,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-29",
+   "measured_on": "2026-12-30",
    "documents": 300,
    "undated": 0,
    "by_year": [
@@ -561,7 +561,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-29",
+   "measured_on": "2026-12-30",
    "documents": 105,
    "undated": 0,
    "by_year": [
@@ -610,7 +610,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-29",
+   "measured_on": "2026-12-30",
    "documents": 83,
    "undated": 0,
    "by_year": [
@@ -673,73 +673,73 @@
    }
   },
   {
+   "name": "SICK PSIRT",
+   "category": "vendor",
+   "role": "csaf_trusted_provider",
+   "kind": "provider",
+   "status": "measured",
+   "detail": "",
+   "measured_on": "2026-12-30",
+   "documents": 78,
+   "undated": 0,
    "by_year": [
     {
-     "n": 2,
-     "year": 2019
+     "year": 2019,
+     "n": 2
     },
     {
-     "n": 5,
-     "year": 2020
+     "year": 2020,
+     "n": 5
     },
     {
-     "n": 4,
-     "year": 2021
+     "year": 2021,
+     "n": 4
     },
     {
-     "n": 15,
-     "year": 2022
+     "year": 2022,
+     "n": 15
     },
     {
-     "n": 11,
-     "year": 2023
+     "year": 2023,
+     "n": 11
     },
     {
-     "n": 7,
-     "year": 2024
+     "year": 2024,
+     "n": 7
     },
     {
-     "n": 14,
-     "year": 2025
+     "year": 2025,
+     "n": 14
     },
     {
-     "n": 20,
-     "year": 2026
+     "year": 2026,
+     "n": 20
     }
    ],
-   "category": "vendor",
-   "detail": "robots.txt",
-   "documents": 78,
+   "first_year": 2019,
+   "last_year": 2026,
+   "mix": {
+    "vex": 0,
+    "advisory": 78,
+    "other": 0,
+    "unsampled": 0
+   },
+   "sample_n": 30,
    "fields": {
     "cvss": 96.7,
     "cwe": 93.3,
     "product_tree": 100.0,
     "remediation": 83.3
    },
-   "first_year": 2019,
-   "kind": "provider",
-   "last_year": 2026,
-   "measured_on": "2026-12-28",
-   "mix": {
-    "advisory": 78,
-    "other": 0,
-    "unsampled": 0,
-    "vex": 0
-   },
-   "name": "SICK PSIRT",
-   "role": "csaf_trusted_provider",
    "sample_groups": {
     "advisory": {
+     "n": 30,
      "cvss": 29,
      "cwe": 28,
-     "n": 30,
      "product_tree": 30,
      "remediation": 25
     }
-   },
-   "sample_n": 30,
-   "status": "carried",
-   "undated": 0
+   }
   },
   {
    "name": "Stackable Product Security Team",
@@ -748,7 +748,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-29",
+   "measured_on": "2026-12-30",
    "documents": 26,
    "undated": 0,
    "by_year": [
@@ -787,61 +787,61 @@
    }
   },
   {
+   "name": "Open-Xchange GmbH",
+   "category": "vendor",
+   "role": "csaf_trusted_provider",
+   "kind": "provider",
+   "status": "measured",
+   "detail": "",
+   "measured_on": "2026-12-30",
+   "documents": 24,
+   "undated": 0,
    "by_year": [
     {
-     "n": 2,
-     "year": 2022
+     "year": 2022,
+     "n": 2
     },
     {
-     "n": 7,
-     "year": 2023
+     "year": 2023,
+     "n": 7
     },
     {
-     "n": 8,
-     "year": 2024
+     "year": 2024,
+     "n": 8
     },
     {
-     "n": 4,
-     "year": 2025
+     "year": 2025,
+     "n": 4
     },
     {
-     "n": 3,
-     "year": 2026
+     "year": 2026,
+     "n": 3
     }
    ],
-   "category": "vendor",
-   "detail": "robots.txt",
-   "documents": 24,
+   "first_year": 2022,
+   "last_year": 2026,
+   "mix": {
+    "vex": 0,
+    "advisory": 24,
+    "other": 0,
+    "unsampled": 0
+   },
+   "sample_n": 24,
    "fields": {
     "cvss": 100.0,
     "cwe": 100.0,
     "product_tree": 100.0,
     "remediation": 100.0
    },
-   "first_year": 2022,
-   "kind": "provider",
-   "last_year": 2026,
-   "measured_on": "2026-12-27",
-   "mix": {
-    "advisory": 24,
-    "other": 0,
-    "unsampled": 0,
-    "vex": 0
-   },
-   "name": "Open-Xchange GmbH",
-   "role": "csaf_trusted_provider",
    "sample_groups": {
     "advisory": {
+     "n": 24,
      "cvss": 24,
      "cwe": 24,
-     "n": 24,
      "product_tree": 24,
      "remediation": 24
     }
-   },
-   "sample_n": 24,
-   "status": "carried",
-   "undated": 0
+   }
   },
   {
    "name": "KUNBUS PSIRT",
@@ -850,7 +850,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-29",
+   "measured_on": "2026-12-30",
    "documents": 11,
    "undated": 0,
    "by_year": [
@@ -910,7 +910,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-29",
+   "measured_on": "2026-12-30",
    "documents": 6,
    "undated": 0,
    "by_year": [
@@ -966,7 +966,7 @@
    "kind": "provider",
    "status": "measured",
    "detail": "",
-   "measured_on": "2026-12-29",
+   "measured_on": "2026-12-30",
    "documents": 1,
    "undated": 0,
    "by_year": [
@@ -1155,7 +1155,7 @@
   },
   {
    "year": 2020,
-   "n": 7273,
+   "n": 7274,
    "providers": 7
   },
   {
@@ -1175,7 +1175,7 @@
   },
   {
    "year": 2024,
-   "n": 16770,
+   "n": 16767,
    "providers": 12
   },
   {
@@ -1185,26 +1185,26 @@
   },
   {
    "year": 2026,
-   "n": 73598,
+   "n": 75200,
    "providers": 13
   }
  ],
  "totals": {
   "listed": 15,
   "measured": 13,
-  "carried": 2,
+  "carried": 0,
   "unmeasured": 2,
-  "documents": 204735,
+  "documents": 206335,
   "undated": 0,
   "mix": {
-   "vex": 148806,
-   "advisory": 39938,
-   "other": 15991,
+   "vex": 150379,
+   "advisory": 39949,
+   "other": 16007,
    "unsampled": 0
   },
-  "vex_pct": 72.7,
+  "vex_pct": 72.9,
   "top_name": "Red Hat Product Security",
-  "top_share_pct": 89.5,
+  "top_share_pct": 89.6,
   "vex_top_name": "Red Hat Product Security",
   "vex_top_share_pct": 99.8,
   "providers_with_vex": 6,

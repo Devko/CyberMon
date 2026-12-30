@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:59:35Z",
+ "generated_at": "2026-12-30T09:52:21Z",
  "min_n": 500,
  "window": {
   "start_year": 2016,
@@ -59,17 +59,17 @@
   },
   {
    "year": 2018,
-   "n_tagged": 2536,
+   "n_tagged": 2537,
    "n_published": 16510,
    "pct_tagged": 15.4,
    "shares": {
     "CWE-79": 6.9,
-    "CWE-89": 2.1,
+    "CWE-89": 2.0,
     "CWE-352": 1.7,
     "CWE-862": 0.3,
     "CWE-787": 1.9,
     "CWE-20": 8.4,
-    "CWE-125": 2.1,
+    "CWE-125": 2.0,
     "CWE-22": 8.1,
     "other": 68.6
    }
@@ -144,7 +144,7 @@
   },
   {
    "year": 2023,
-   "n_tagged": 21768,
+   "n_tagged": 21769,
    "n_published": 28847,
    "pct_tagged": 75.5,
    "shares": {
@@ -161,7 +161,7 @@
   },
   {
    "year": 2024,
-   "n_tagged": 34560,
+   "n_tagged": 34561,
    "n_published": 39923,
    "pct_tagged": 86.6,
    "shares": {

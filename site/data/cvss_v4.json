@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:59:35Z",
+ "generated_at": "2026-12-30T09:52:21Z",
  "since_month": "2023-11",
  "container": "cna",
  "classes": [
@@ -235,10 +235,10 @@
   },
   {
    "month": "2026-03",
-   "published": 6235,
+   "published": 6236,
    "v4_only": 975,
    "both": 1342,
-   "v3_only": 2949,
+   "v3_only": 2950,
    "neither": 969
   },
   {
@@ -307,11 +307,11 @@
   },
   {
    "month": "2026-12",
-   "published": 19643,
-   "v4_only": 2201,
-   "both": 5687,
-   "v3_only": 7465,
-   "neither": 4290
+   "published": 20428,
+   "v4_only": 2284,
+   "both": 5948,
+   "v3_only": 7570,
+   "neither": 4626
   }
  ],
  "years": [
@@ -347,44 +347,44 @@
   },
   {
    "year": 2026,
-   "published": 126702,
-   "v4_only": 14672,
-   "both": 27464,
-   "v3_only": 57575,
-   "neither": 26991,
-   "neither_adp": 18709,
-   "v4_cnas": 305
+   "published": 127488,
+   "v4_only": 14755,
+   "both": 27725,
+   "v3_only": 57681,
+   "neither": 27327,
+   "neither_adp": 18925,
+   "v4_cnas": 306
   }
  ],
  "adopters": {
   "window_from": "2023-11",
   "min_v4": 50,
-  "window_published": 219890,
-  "window_v4": 58144,
+  "window_published": 220676,
+  "window_v4": 58488,
   "adopter_count": 345,
   "top_share_pct": 79.7,
   "cnas": [
    {
     "cna": "VulnCheck",
-    "published": 17003,
-    "v4": 16920,
+    "published": 17219,
+    "v4": 17136,
     "v4_only": 1164,
     "v4_share_pct": 99.5,
     "v4_only_share_pct": 6.8
    },
    {
     "cna": "VulDB",
-    "published": 17229,
-    "v4": 15842,
+    "published": 17252,
+    "v4": 15865,
     "v4_only": 2,
-    "v4_share_pct": 91.9,
+    "v4_share_pct": 92.0,
     "v4_only_share_pct": 0.0
    },
    {
     "cna": "GitHub_M",
-    "published": 19700,
-    "v4": 6214,
-    "v4_only": 6210,
+    "published": 19761,
+    "v4": 6234,
+    "v4_only": 6230,
     "v4_share_pct": 31.5,
     "v4_only_share_pct": 31.5
    },
@@ -398,11 +398,11 @@
    },
    {
     "cna": "Joomla",
-    "published": 903,
-    "v4": 785,
-    "v4_only": 785,
-    "v4_share_pct": 86.9,
-    "v4_only_share_pct": 86.9
+    "published": 930,
+    "v4": 812,
+    "v4_only": 812,
+    "v4_share_pct": 87.3,
+    "v4_only_share_pct": 87.3
    },
    {
     "cna": "INCIBE",
@@ -421,20 +421,20 @@
     "v4_only_share_pct": 21.7
    },
    {
+    "cna": "CERT-PL",
+    "published": 709,
+    "v4": 657,
+    "v4_only": 657,
+    "v4_share_pct": 92.7,
+    "v4_only_share_pct": 92.7
+   },
+   {
     "cna": "siemens",
     "published": 769,
     "v4": 649,
     "v4_only": 0,
     "v4_share_pct": 84.4,
     "v4_only_share_pct": 0.0
-   },
-   {
-    "cna": "CERT-PL",
-    "published": 699,
-    "v4": 647,
-    "v4_only": 647,
-    "v4_share_pct": 92.6,
-    "v4_only_share_pct": 92.6
    },
    {
     "cna": "EEF",
@@ -487,13 +487,13 @@
   ]
  },
  "compare": {
-  "n": 38003,
+  "n": 38264,
   "median_delta": 0.2,
-  "same_band": 26943,
-  "v4_higher": 6026,
-  "v4_lower": 5034,
-  "same_band_pct": 70.9,
-  "v4_higher_pct": 15.9,
+  "same_band": 27155,
+  "v4_higher": 6064,
+  "v4_lower": 5045,
+  "same_band_pct": 71.0,
+  "v4_higher_pct": 15.8,
   "v4_lower_pct": 13.2,
   "bins": [
    {
@@ -506,13 +506,13 @@
     "center": -2.5,
     "lo": -2.7,
     "hi": -2.3,
-    "n": 308
+    "n": 310
    },
    {
     "center": -2.0,
     "lo": -2.2,
     "hi": -1.8,
-    "n": 406
+    "n": 407
    },
    {
     "center": -1.5,
@@ -524,49 +524,49 @@
     "center": -1.0,
     "lo": -1.2,
     "hi": -0.8,
-    "n": 5358
+    "n": 5370
    },
    {
     "center": -0.5,
     "lo": -0.7,
     "hi": -0.3,
-    "n": 7285
+    "n": 7327
    },
    {
     "center": 0.0,
     "lo": -0.2,
     "hi": 0.2,
-    "n": 5060
+    "n": 5117
    },
    {
     "center": 0.5,
     "lo": 0.3,
     "hi": 0.7,
-    "n": 6213
+    "n": 6258
    },
    {
     "center": 1.0,
     "lo": 0.8,
     "hi": 1.2,
-    "n": 5775
+    "n": 5831
    },
    {
     "center": 1.5,
     "lo": 1.3,
     "hi": 1.7,
-    "n": 4577
+    "n": 4615
    },
    {
     "center": 2.0,
     "lo": 1.8,
     "hi": 2.2,
-    "n": 654
+    "n": 656
    },
    {
     "center": 2.5,
     "lo": 2.3,
     "hi": 2.7,
-    "n": 1527
+    "n": 1533
    },
    {
     "center": 3.0,
@@ -578,20 +578,20 @@
   "min_n": 100,
   "cnas": [
    {
+    "cna": "VulnCheck",
+    "n": 15973,
+    "median_delta": 0.6,
+    "same_band_pct": 77.5,
+    "v4_higher_pct": 17.4,
+    "v4_lower_pct": 5.1
+   },
+   {
     "cna": "VulDB",
-    "n": 15864,
+    "n": 15887,
     "median_delta": -0.4,
     "same_band_pct": 61.8,
     "v4_higher_pct": 14.0,
     "v4_lower_pct": 24.2
-   },
-   {
-    "cna": "VulnCheck",
-    "n": 15757,
-    "median_delta": 0.6,
-    "same_band_pct": 77.4,
-    "v4_higher_pct": 17.4,
-    "v4_lower_pct": 5.2
    },
    {
     "cna": "icscert",
@@ -647,10 +647,10 @@
   "current_year": 2026,
   "current_month": "2026-12",
   "v4_share_current_pct": 33.3,
-  "v4_current": 42136,
-  "published_current": 126702,
+  "v4_current": 42480,
+  "published_current": 127488,
   "latest_year": 2025,
   "v4_share_latest_pct": 25.8,
-  "v4_cnas_current": 305
+  "v4_cnas_current": 306
  }
 }

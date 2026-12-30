@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:59:35Z",
+ "generated_at": "2026-12-30T09:52:21Z",
  "universe": {
   "edition": "2026-11",
   "rule_version": 1,
@@ -9,14 +9,14 @@
  },
  "observed": {
   "first": "2026-12-25",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "refresh_days": 7,
   "max_age_days": 14
  },
  "scorecard_dates": {
   "max_age_days": 45,
   "first": "2026-11-16",
-  "last": "2026-12-29"
+  "last": "2026-12-30"
  },
  "ecosystems": [
   {
@@ -96,7 +96,7 @@
     "github_packages": 248,
     "repos": 192,
     "scored": 159,
-    "old_results": 13,
+    "old_results": 12,
     "median_score": 5.4,
     "checks": {
      "Maintained": [
@@ -106,7 +106,7 @@
       },
       {
        "label": "0",
-       "n": 51
+       "n": 50
       },
       {
        "label": "1\u20134",
@@ -118,7 +118,7 @@
       },
       {
        "label": "8\u201310",
-       "n": 81
+       "n": 82
       }
      ],
      "Code-Review": [
@@ -128,11 +128,11 @@
       },
       {
        "label": "0",
-       "n": 25
+       "n": 24
       },
       {
        "label": "1\u20134",
-       "n": 70
+       "n": 71
       },
       {
        "label": "5\u20137",
