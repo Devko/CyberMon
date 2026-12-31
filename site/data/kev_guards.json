@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:52:21Z",
+ "generated_at": "2026-12-31T09:51:00Z",
  "min_n": 10,
  "min_vendor_entries": 5,
  "years": [
@@ -35,9 +35,9 @@
   },
   {
    "year": 2026,
-   "total": 390,
+   "total": 398,
    "security": 65,
-   "pct_security": 16.7
+   "pct_security": 16.3
   }
  ],
  "vendors": [
@@ -342,6 +342,16 @@
    "median_gap_days": 48.0
   },
   {
+   "vendor": "Broadcom",
+   "entries": 9,
+   "dated_entries": 9,
+   "security_entries": 0,
+   "pct_security": 0.0,
+   "first_added": "2025-04-28",
+   "last_added": "2026-12-30",
+   "median_gap_days": 55.0
+  },
+  {
    "vendor": "IBM",
    "entries": 9,
    "dated_entries": 9,
@@ -350,6 +360,16 @@
    "first_added": "2021-11-03",
    "last_added": "2026-11-09",
    "median_gap_days": 82.5
+  },
+  {
+   "vendor": "PaperCut",
+   "entries": 9,
+   "dated_entries": 9,
+   "security_entries": 0,
+   "pct_security": 0.0,
+   "first_added": "2023-04-21",
+   "last_added": "2026-12-30",
+   "median_gap_days": 60.5
   },
   {
    "vendor": "Progress",
@@ -380,16 +400,6 @@
    "first_added": "2021-11-03",
    "last_added": "2023-03-07",
    "median_gap_days": 18.5
-  },
-  {
-   "vendor": "Broadcom",
-   "entries": 8,
-   "dated_entries": 8,
-   "security_entries": 0,
-   "pct_security": 0.0,
-   "first_added": "2025-04-28",
-   "last_added": "2026-12-15",
-   "median_gap_days": 71.0
   },
   {
    "vendor": "Drupal",
@@ -582,16 +592,6 @@
    "median_gap_days": 185.0
   },
   {
-   "vendor": "PaperCut",
-   "entries": 5,
-   "dated_entries": 5,
-   "security_entries": 0,
-   "pct_security": 0.0,
-   "first_added": "2023-04-21",
-   "last_added": "2026-08-31",
-   "median_gap_days": 199.5
-  },
-  {
    "vendor": "Plex",
    "entries": 5,
    "dated_entries": 5,
@@ -619,13 +619,13 @@
    "pct_known": 33.6
   },
   "other": {
-   "total": 1639,
+   "total": 1647,
    "known": 287,
-   "pct_known": 17.5
+   "pct_known": 17.4
   }
  },
  "catalog": {
-  "total": 1874,
+  "total": 1882,
   "security": 235,
   "pct_security": 12.5,
   "classifier_version": 2,

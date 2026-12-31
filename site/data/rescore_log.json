@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:52:21Z",
+ "generated_at": "2026-12-31T09:51:00Z",
  "weeks": [
   {
    "week": "2026-W29",
@@ -195,34 +195,34 @@
   },
   {
    "week": "2026-W53",
-   "rescore_up": 2,
-   "rescore_down": 2,
-   "first_score": 37,
+   "rescore_up": 7,
+   "rescore_down": 7,
+   "first_score": 90,
    "version_shift": 0,
    "score_removed": 0
   }
  ],
  "magnitude": {
   "min_n": 30,
-  "n": 261,
-  "up": 138,
-  "down": 123,
+  "n": 271,
+  "up": 143,
+  "down": 128,
   "buckets": [
    {
     "bucket": "<=-4.0",
-    "n": 6
+    "n": 8
    },
    {
     "bucket": "-3.9..-2.0",
-    "n": 23
+    "n": 25
    },
    {
     "bucket": "-1.9..-0.1",
-    "n": 94
+    "n": 95
    },
    {
     "bucket": "+0.1..+1.9",
-    "n": 90
+    "n": 95
    },
    {
     "bucket": "+2.0..+3.9",
@@ -233,15 +233,15 @@
     "n": 12
    }
   ],
-  "median_delta": 0.2
+  "median_delta": 0.1
  },
  "cna_board": {
   "min_events": 3,
   "cnas": [
    {
     "cna": "VulnCheck",
-    "rescores": 80,
-    "up": 28,
+    "rescores": 83,
+    "up": 31,
     "down": 52
    },
    {
@@ -282,9 +282,15 @@
    },
    {
     "cna": "GitHub_M",
-    "rescores": 5,
+    "rescores": 6,
     "up": 2,
-    "down": 3
+    "down": 4
+   },
+   {
+    "cna": "AMD",
+    "rescores": 5,
+    "up": 1,
+    "down": 4
    },
    {
     "cna": "ENISA",
@@ -307,15 +313,15 @@
   ]
  },
  "catalog": {
-  "state_size": 436363,
-  "corpus_release": "cve_2026-12-30_0900Z",
+  "state_size": 436858,
+  "corpus_release": "cve_2026-12-31_0900Z",
   "totals": {
-   "rescore": 261,
+   "rescore": 271,
    "version_shift": 37,
-   "first_score": 6153,
+   "first_score": 6206,
    "score_removed": 8
   },
-  "events_total": 6459,
+  "events_total": 6522,
   "first_observed": "2026-07-15"
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:52:21Z",
+ "generated_at": "2026-12-31T09:51:00Z",
  "min_n": 10,
  "model_eras": [
   {
@@ -96,13 +96,13 @@
   },
   {
    "year": 2026,
-   "graded": 275,
-   "n_below_1pct": 140,
-   "n_1_to_10pct": 70,
+   "graded": 283,
+   "n_below_1pct": 146,
+   "n_1_to_10pct": 72,
    "n_above_10pct": 65,
-   "pct_below_1pct": 50.9,
-   "pct_1_to_10pct": 25.5,
-   "pct_above_10pct": 23.6,
+   "pct_below_1pct": 51.6,
+   "pct_1_to_10pct": 25.4,
+   "pct_above_10pct": 23.0,
    "ungradeable": 113,
    "pending": 2
   }
@@ -157,11 +157,11 @@
    },
    {
     "model": "v5",
-    "n": 172,
+    "n": 180,
     "counts": {
      "<0.1%": 0,
-     "0.1-1%": 89,
-     "1-10%": 52,
+     "0.1-1%": 95,
+     "1-10%": 54,
      "\u226510%": 31
     }
    }
@@ -172,44 +172,44 @@
    {
     "bucket": "0-25",
     "n": 211,
-    "pct": 14.0
+    "pct": 13.9
    },
    {
     "bucket": "25-50",
-    "n": 250,
-    "pct": 16.6
+    "n": 251,
+    "pct": 16.5
    },
    {
     "bucket": "50-75",
-    "n": 215,
-    "pct": 14.2
+    "n": 222,
+    "pct": 14.6
    },
    {
     "bucket": "75-90",
     "n": 205,
-    "pct": 13.6
+    "pct": 13.5
    },
    {
     "bucket": "90-99",
     "n": 342,
-    "pct": 22.7
+    "pct": 22.5
    },
    {
     "bucket": "99-100",
     "n": 286,
-    "pct": 19.0
+    "pct": 18.9
    }
   ],
-  "n": 1509,
+  "n": 1517,
   "bottom_half": {
-   "n": 461,
-   "pct": 30.6
+   "n": 462,
+   "pct": 30.5
   },
-  "median_percentile": 81.9
+  "median_percentile": 81.7
  },
  "catalog": {
-  "total": 1874,
-  "graded": 1509,
+  "total": 1882,
+  "graded": 1517,
   "ungradeable": {
    "pre_epss": 0,
    "listed_before_publication": 256,
@@ -218,8 +218,8 @@
   "pending_backfill": 2
  },
  "headline": {
-  "graded": 1509,
-  "pct_below_1pct": 33.7,
+  "graded": 1517,
+  "pct_below_1pct": 33.9,
   "latest_year": 2025,
   "graded_latest": 184,
   "pct_below_1pct_latest": 59.2
@@ -17070,6 +17070,78 @@
    "score_date": "2026-12-28",
    "epss": 0.00685,
    "percentile": 0.54222,
+   "model": "v5",
+   "reason": null
+  },
+  {
+   "cve": "CVE-2026-107101",
+   "date_added": "2026-12-30",
+   "score_date": "2026-12-29",
+   "epss": 0.00808,
+   "percentile": 0.58687,
+   "model": "v5",
+   "reason": null
+  },
+  {
+   "cve": "CVE-2026-107105",
+   "date_added": "2026-12-30",
+   "score_date": "2026-12-29",
+   "epss": 0.00798,
+   "percentile": 0.5838,
+   "model": "v5",
+   "reason": null
+  },
+  {
+   "cve": "CVE-2026-13403",
+   "date_added": "2026-12-30",
+   "score_date": "2026-12-29",
+   "epss": 0.00679,
+   "percentile": 0.53995,
+   "model": "v5",
+   "reason": null
+  },
+  {
+   "cve": "CVE-2026-149566",
+   "date_added": "2026-12-30",
+   "score_date": "2026-12-29",
+   "epss": 0.01263,
+   "percentile": 0.71404,
+   "model": "v5",
+   "reason": null
+  },
+  {
+   "cve": "CVE-2026-160616",
+   "date_added": "2026-12-30",
+   "score_date": "2026-12-29",
+   "epss": 0.0054,
+   "percentile": 0.46738,
+   "model": "v5",
+   "reason": null
+  },
+  {
+   "cve": "CVE-2026-160618",
+   "date_added": "2026-12-30",
+   "score_date": "2026-12-29",
+   "epss": 0.00613,
+   "percentile": 0.50757,
+   "model": "v5",
+   "reason": null
+  },
+  {
+   "cve": "CVE-2026-160619",
+   "date_added": "2026-12-30",
+   "score_date": "2026-12-29",
+   "epss": 0.01247,
+   "percentile": 0.71065,
+   "model": "v5",
+   "reason": null
+  },
+  {
+   "cve": "CVE-2026-94182",
+   "date_added": "2026-12-30",
+   "score_date": "2026-12-29",
+   "epss": 0.0076,
+   "percentile": 0.57079,
    "model": "v5",
    "reason": null
   }

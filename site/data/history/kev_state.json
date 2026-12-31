@@ -17705,6 +17705,28 @@
    "ransom": "Unknown",
    "vendor": "EG Secure Solutions"
   },
+  "CVE-2026-107101": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-30",
+   "desc": "31a499bef7d3",
+   "due": "2027-01-02",
+   "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "notes": "570131fb91dd",
+   "product": "Trellix HX Console",
+   "ransom": "Unknown",
+   "vendor": "Trellix"
+  },
+  "CVE-2026-107105": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-30",
+   "desc": "20e28976f541",
+   "due": "2027-01-02",
+   "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "notes": "eb03aae76fe3",
+   "product": "Trellix HX Console",
+   "ransom": "Unknown",
+   "vendor": "Trellix"
+  },
   "CVE-2026-109618": {
    "action": "ba0d649eb29b",
    "added": "2026-10-26",
@@ -18200,6 +18222,17 @@
    "ransom": "Unknown",
    "vendor": "Ivanti"
   },
+  "CVE-2026-13403": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-30",
+   "desc": "edf0683ff9f5",
+   "due": "2027-01-02",
+   "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "notes": "fba613b08d8f",
+   "product": "Trellix HX Console",
+   "ransom": "Unknown",
+   "vendor": "Trellix"
+  },
   "CVE-2026-134624": {
    "action": "ba0d649eb29b",
    "added": "2026-11-23",
@@ -18453,6 +18486,17 @@
    "ransom": "Unknown",
    "vendor": "CAREL"
   },
+  "CVE-2026-149566": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-30",
+   "desc": "30d1fe6d6351",
+   "due": "2027-01-02",
+   "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "notes": "2e4a2c14f5a6",
+   "product": "VMware vCenter",
+   "ransom": "Unknown",
+   "vendor": "Broadcom"
+  },
   "CVE-2026-151754": {
    "action": "ba0d649eb29b",
    "added": "2026-12-17",
@@ -18606,6 +18650,39 @@
    "product": "Endpoint Manager (EPM)",
    "ransom": "Unknown",
    "vendor": "Ivanti"
+  },
+  "CVE-2026-160616": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-30",
+   "desc": "6eb2d73dfad9",
+   "due": "2027-01-13",
+   "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "notes": "90006d19f606",
+   "product": "PaperCut NG/MF",
+   "ransom": "Unknown",
+   "vendor": "PaperCut"
+  },
+  "CVE-2026-160618": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-30",
+   "desc": "119eb9106f23",
+   "due": "2027-01-13",
+   "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "notes": "6b7dcd610428",
+   "product": "NG/MF",
+   "ransom": "Unknown",
+   "vendor": "PaperCut"
+  },
+  "CVE-2026-160619": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-30",
+   "desc": "2004ce75abd5",
+   "due": "2027-01-02",
+   "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "notes": "dedbd863fae2",
+   "product": "MF",
+   "ransom": "Unknown",
+   "vendor": "PaperCut"
   },
   "CVE-2026-161211": {
    "action": "ba0d649eb29b",
@@ -20543,6 +20620,17 @@
    "ransom": "Unknown",
    "vendor": "F5"
   },
+  "CVE-2026-94182": {
+   "action": "ba0d649eb29b",
+   "added": "2026-12-30",
+   "desc": "00a47886dcb3",
+   "due": "2027-01-02",
+   "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "notes": "29286912eb47",
+   "product": "PaperCut NG/MF",
+   "ransom": "Unknown",
+   "vendor": "PaperCut"
+  },
   "CVE-2026-9586": {
    "action": "ba0d649eb29b",
    "added": "2026-09-02",
@@ -20621,7 +20709,7 @@
    "vendor": "GitLab"
   }
  },
- "last_observed": "2026-12-30",
+ "last_observed": "2026-12-31",
  "removed": {
   "CVE-2021-4043": {
    "added": "2024-09-30",

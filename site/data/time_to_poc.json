@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:52:21Z",
+ "generated_at": "2026-12-31T09:51:00Z",
  "hero": {
   "matched": {
    "dated_cves": 28160,
@@ -272,7 +272,7 @@
  "arming": {
   "horizon_days": 90,
   "ingestion_allowance_days": 365,
-  "observed_through": "2026-10-01",
+  "observed_through": "2026-10-02",
   "min_n": 30,
   "years": [
    {
@@ -495,7 +495,7 @@
  },
  "kev_preempt": {
   "cutoff": "2023-01-01",
-  "total_kev": 1874,
+  "total_kev": 1882,
   "trend": {
    "with_poc_date": 142,
    "preempted": 77,
@@ -544,7 +544,7 @@
    },
    {
     "year": 2026,
-    "total_added": 390,
+    "total_added": 398,
     "with_poc_date": 34,
     "preempted": 20,
     "pct_preempted": 58.8

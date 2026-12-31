@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:52:21Z",
+ "generated_at": "2026-12-31T09:51:00Z",
  "classifier": {
   "version": 1,
   "reviewed": "2026-11-05",
@@ -159,14 +159,14 @@
   },
   {
    "year": 2026,
-   "published": 127488,
-   "named": 123826,
-   "ai": 3899,
+   "published": 127983,
+   "named": 124254,
+   "ai": 3906,
    "by_category": {
     "frameworks": 335,
     "serving": 464,
     "platforms": 227,
-    "apps": 2873
+    "apps": 2880
    },
    "top_product": {
     "label": "OpenClaw",
@@ -198,7 +198,7 @@
   ]
  },
  "cwe": {
-  "n": 5124,
+  "n": 5131,
   "no_cwe": 8,
   "no_cwe_pct": 0.2,
   "baseline_no_cwe_pct": 10.4,
@@ -236,7 +236,7 @@
     "name": "Incorrect authorization",
     "n": 238,
     "pct": 4.6,
-    "baseline_pct": 2.1
+    "baseline_pct": 2.2
    },
    {
     "cwe": "CWE-862",
@@ -285,20 +285,20 @@
   }
  },
  "exploited": {
-  "n": 5124,
-  "baseline_n": 239283,
+  "n": 5131,
+  "baseline_n": 239771,
   "kev": 12,
   "kev_pct": 0.2,
   "kev_baseline_pct": 0.3,
-  "kev_expected": 14.2,
+  "kev_expected": 14.5,
   "poc": 32,
   "poc_pct": 0.6,
   "poc_baseline_pct": 1.4,
-  "poc_expected": 74.2,
+  "poc_expected": 74.1,
   "nuclei": 138,
   "nuclei_pct": 2.7,
   "nuclei_baseline_pct": 0.8,
-  "nuclei_expected": 43.3,
+  "nuclei_expected": 43.2,
   "kev_cves": [
    {
     "cve": "CVE-2025-3248",
@@ -379,13 +379,13 @@
    "key": "mcp_servers",
    "label": "Named MCP servers",
    "category": "apps",
-   "n": 243,
-   "all_years": 243,
+   "n": 245,
+   "all_years": 245,
    "first_year": 2025,
    "kev": 0,
    "poc": 1,
    "top_cna": "GitHub_M",
-   "top_cna_pct": 40.7
+   "top_cna_pct": 40.4
   },
   {
    "key": "open_webui",
@@ -463,13 +463,13 @@
    "key": "mcp_sdk",
    "label": "Model Context Protocol SDKs and tools",
    "category": "apps",
-   "n": 119,
-   "all_years": 119,
+   "n": 120,
+   "all_years": 120,
    "first_year": 2025,
    "kev": 0,
    "poc": 0,
    "top_cna": "GitHub_M",
-   "top_cna_pct": 69.7
+   "top_cna_pct": 69.2
   },
   {
    "key": "claw_family",
@@ -534,7 +534,7 @@
  ],
  "product_count": 152,
  "cnas": {
-  "n": 5124,
+  "n": 5131,
   "cna_count": 43,
   "top": [
    {
@@ -544,18 +544,18 @@
    },
    {
     "cna": "VulnCheck",
-    "n": 1288,
-    "pct": 25.1
+    "n": 1291,
+    "pct": 25.2
    },
    {
     "cna": "@huntr_ai",
     "n": 772,
-    "pct": 15.1
+    "pct": 15.0
    },
    {
     "cna": "VulDB",
-    "n": 525,
-    "pct": 10.2
+    "n": 528,
+    "pct": 10.3
    },
    {
     "cna": "ibm",
@@ -570,7 +570,7 @@
   "latest_ai": 692,
   "latest_share_pct": 1.4,
   "current_year": 2026,
-  "current_ai": 3899,
+  "current_ai": 3906,
   "current_share_pct": 3.1,
   "lead_label": "OpenClaw",
   "lead_n": 682,
